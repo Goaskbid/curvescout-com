@@ -1,45 +1,3 @@
-09:48:08 rides in the catalogue: 9145
-09:48:08 reading the Geofabrik region index
-09:48:12 network coverage: cs-autopilot (1).yml checks du [ "$S" -ge 950 ] - site 926.3 MiB (du), at most 945 MiB for road growth
-09:48:12 network coverage: Pages package 1008445440 bytes of 1040000000 (exact tar), road files 334421022 bytes - road-file budget this run 352961424 bytes (18540402 bytes of room)
-09:48:13 network coverage rhone-alpes 44_4 44_5 45_3 45_4 45_5 46_3 46_4 46_6 46_5 45_6
-09:55:04 network (coverage): 3 squares written, 0 capped, 40 ways refused (access/class/direction), 5560 turn restrictions kept, 127 via-way restrictions not encoded
-09:55:07 network coverage alsace 47_7 48_7
-09:56:39 network (coverage): 2 squares written, 0 capped, 11 ways refused (access/class/direction), 1211 turn restrictions kept, 50 via-way restrictions not encoded
-09:56:39 saved on disk - committed and pushed with the next 2-hourly push
-09:56:39 network coverage nord-est 44_13 45_12 44_12
-10:03:17 network (coverage): 2 squares written, 0 capped, 131 ways refused (access/class/direction), 23621 turn restrictions kept, 933 via-way restrictions not encoded
-10:03:17 saved on disk - committed and pushed with the next 2-hourly push
-10:03:17 network coverage provence-alpes-cote-d-azur 42_5 42_6 43_4 43_5 43_6 44_4 44_5 44_6 43_7
-10:06:55 network (coverage): 2 squares written, 0 capped, 41 ways refused (access/class/direction), 2796 turn restrictions kept, 50 via-way restrictions not encoded
-10:06:55 saved on disk - committed and pushed with the next 2-hourly push
-10:06:55 network coverage bourgogne 46_3 46_4 47_3 47_4 47_5 48_3 46_5
-10:08:24 network (coverage): 1 squares written, 0 capped, 8 ways refused (access/class/direction), 1721 turn restrictions kept, 50 via-way restrictions not encoded
-10:08:25 saved on disk - committed and pushed with the next 2-hourly push
-10:08:25 network coverage lorraine 48_5 48_6 49_6 49_7 47_6 49_5
-10:10:07 network (coverage): 2 squares written, 0 capped, 15 ways refused (access/class/direction), 2843 turn restrictions kept, 61 via-way restrictions not encoded
-10:10:07 saved on disk - committed and pushed with the next 2-hourly push
-10:10:07 network coverage champagne-ardenne 47_5 48_3 48_4 48_5 49_4 49_3
-10:11:04 network (coverage): 2 squares written, 0 capped, 3 ways refused (access/class/direction), 1659 turn restrictions kept, 51 via-way restrictions not encoded
-10:11:05 saved on disk - committed and pushed with the next 2-hourly push
-10:11:05 network coverage corse 42_8 42_9 41_9 41_8
-10:11:26 network (coverage): 2 squares written, 0 capped, 1 ways refused (access/class/direction), 209 turn restrictions kept, 0 via-way restrictions not encoded
-10:11:27 saved on disk - committed and pushed with the next 2-hourly push
-10:11:27 network coverage rheinland-pfalz 49_6 49_7 50_7 50_6 49_8
-10:14:16 network (coverage): 2 squares written, 0 capped, 103 ways refused (access/class/direction), 8974 turn restrictions kept, 325 via-way restrictions not encoded
-10:14:16 saved on disk - committed and pushed with the next 2-hourly push
-10:14:16 network coverage languedoc-roussillon 43_2 43_3 43_4 44_3 44_4 42_2 42_3
-10:16:43 network (coverage): 2 squares written, 0 capped, 14 ways refused (access/class/direction), 2492 turn restrictions kept, 21 via-way restrictions not encoded
-10:16:44 saved on disk - committed and pushed with the next 2-hourly push
-10:16:44 network coverage hessen 51_8 51_9 51_10 50_9 50_8 49_8
-10:20:00 network (coverage): 3 squares written, 0 capped, 95 ways refused (access/class/direction), 10145 turn restrictions kept, 269 via-way restrictions not encoded
-10:20:00 saved on disk - committed and pushed with the next 2-hourly push
-10:20:00 network coverage centro 40_11 41_10 41_11 42_9 43_14 41_12 43_10 42_10 43_13 43_9 40_12 40_13
-10:23:44 network (coverage): 4 squares written, 0 capped, 240 ways refused (access/class/direction), 22965 turn restrictions kept, 742 via-way restrictions not encoded
-10:23:45 saved on disk - committed and pushed with the next 2-hourly push
-10:23:45 network coverage koeln-regbez 50_7 51_6 50_6
-10:25:31 network (coverage): 1 squares written, 0 capped, 72 ways refused (access/class/direction), 5782 turn restrictions kept, 98 via-way restrictions not encoded
-10:25:31 saved on disk - committed and pushed with the next 2-hourly push
 10:25:31 network coverage slovenia 45_14 45_15 46_14 46_15
 10:28:02 network (coverage): 2 squares written, 0 capped, 26 ways refused (access/class/direction), 2086 turn restrictions kept, 77 via-way restrictions not encoded
 10:28:02 saved on disk - committed and pushed with the next 2-hourly push
@@ -244,3 +202,99 @@
 11:39:59 network (coverage): 14 squares written, 26 capped, 417 ways refused (access/class/direction), 16690 turn restrictions kept, 143 via-way restrictions not encoded
 11:40:00 saved on disk - committed and pushed with the next 2-hourly push
 11:40:00 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
+11:40:05 network coverage INCOMPLETE - the rides follow {"regionsWanted":185,"untouched":0,"squaresCovered":665,"cappedSquares":103,"partlyCapped":9,"complete":false,"done":172,"empty":0,"retry":0,"failed":0,"capped":13}
+11:40:05 0 router builds planned (0 single regions, 0 border crossings), 0 rides not yet done, 0 rides fit no region
+11:40:06 second pass: 1532 rides without a stored road - routed in small boxes cut from their region
+11:40:10 downloading nord-pas-de-calais 231 MB
+11:41:39 == nord-pas-de-calais: 334 rides in 1 boxes
+11:42:34 nord-pas-de-calais 200/334 routed 193 refused 0
+11:42:39 nord-pas-de-calais second pass: 334 new roads, 0 refused · catalogue now 334 roads
+11:42:39 saved on disk - committed and pushed with the next 2-hourly push
+11:42:39 downloading sud 405 MB
+11:45:37 == sud: 133 rides in 3 boxes
+11:47:42 sud second pass: 133 new roads, 0 refused · catalogue now 467 roads
+11:47:42 saved on disk - committed and pushed with the next 2-hourly push
+11:47:42 downloading valencia 135 MB
+11:48:26 == valencia: 122 rides in 2 boxes
+11:49:16 valencia second pass: 122 new roads, 0 refused · catalogue now 589 roads
+11:49:16 saved on disk - committed and pushed with the next 2-hourly push
+11:49:16 downloading centro 370 MB
+11:51:32 == centro: 110 rides in 3 boxes
+11:53:59 centro second pass: 110 new roads, 0 refused · catalogue now 699 roads
+11:53:59 saved on disk - committed and pushed with the next 2-hourly push
+11:54:00 downloading england 1638 MB
+12:07:45 == england: 97 rides in 3 boxes
+12:13:02 england second pass: 97 new roads, 0 refused · catalogue now 796 roads
+12:13:02 saved on disk - committed and pushed with the next 2-hourly push
+12:13:03 downloading isole 207 MB
+12:14:37 == isole: 74 rides in 2 boxes
+12:15:44 isole second pass: 74 new roads, 0 refused · catalogue now 870 roads
+12:15:45 saved on disk - committed and pushed with the next 2-hourly push
+12:15:45 downloading cataluna 262 MB
+12:18:00 == cataluna: 65 rides in 1 boxes
+12:18:43 cataluna second pass: 65 new roads, 0 refused · catalogue now 935 roads
+12:18:43 saved on disk - committed and pushed with the next 2-hourly push
+12:18:43 downloading rheinland-pfalz 264 MB
+12:21:00 == rheinland-pfalz: 65 rides in 1 boxes
+12:21:30 rheinland-pfalz second pass: 65 new roads, 0 refused · catalogue now 1000 roads
+12:21:30 saved on disk - committed and pushed with the next 2-hourly push
+12:21:31 downloading hessen 332 MB
+12:23:29 == hessen: 60 rides in 1 boxes
+12:24:19 hessen second pass: 60 new roads, 0 refused · catalogue now 1060 roads
+12:24:19 saved on disk - committed and pushed with the next 2-hourly push
+12:24:19 downloading netherlands 1348 MB
+12:32:24 == netherlands: 53 rides in 2 boxes
+12:36:33 netherlands second pass: 53 new roads, 0 refused · catalogue now 1113 roads
+12:36:33 saved on disk - committed and pushed with the next 2-hourly push
+12:36:33 downloading bayern 819 MB
+12:43:18 == bayern: 49 rides in 2 boxes
+12:46:42 bayern second pass: 49 new roads, 0 refused · catalogue now 1162 roads
+12:46:42 saved on disk - committed and pushed with the next 2-hourly push
+12:46:43 downloading karlovarsky 29 MB
+12:47:05 downloading sachsen 258 MB
+12:49:23 downloading ustecky 107 MB
+12:50:35 == karlovarsky+sachsen+ustecky: 43 rides in 1 boxes
+12:51:36 karlovarsky+sachsen+ustecky second pass: 43 new roads, 0 refused · catalogue now 1205 roads
+12:51:36 saved on disk - committed and pushed with the next 2-hourly push
+12:51:37 downloading tohoku 299 MB
+12:53:49 == tohoku: 31 rides in 1 boxes
+12:54:13 tohoku second pass: 31 new roads, 0 refused · catalogue now 1236 roads
+12:54:14 saved on disk - committed and pushed with the next 2-hourly push
+12:54:14 downloading karlsruhe-regbez 148 MB
+12:55:33 downloading stuttgart-regbez 203 MB
+12:57:03 downloading unterfranken 100 MB
+12:57:46 == karlsruhe-regbez+stuttgart-regbez+unterfranken: 25 rides in 1 boxes
+12:58:57 karlsruhe-regbez+stuttgart-regbez+unterfranken second pass: 25 new roads, 0 refused · catalogue now 1261 roads
+12:58:57 saved on disk - committed and pushed with the next 2-hourly push
+12:58:58 downloading spain 1436 MB
+13:08:39 == spain: 23 rides in 5 boxes
+13:12:41 spain second pass: 23 new roads, 0 refused · catalogue now 1284 roads
+13:12:41 saved on disk - committed and pushed with the next 2-hourly push
+13:12:42 downloading czech-republic 910 MB
+13:19:40 == czech-republic: 23 rides in 2 boxes
+13:21:54 czech-republic second pass: 23 new roads, 0 refused · catalogue now 1307 roads
+13:21:54 saved on disk - committed and pushed with the next 2-hourly push
+13:21:55 downloading lorraine 164 MB
+13:23:00 downloading luxembourg 46 MB
+13:23:25 downloading rheinland-pfalz 264 MB
+13:25:01 == lorraine+luxembourg+rheinland-pfalz: 22 rides in 1 boxes
+13:25:30 lorraine+luxembourg+rheinland-pfalz second pass: 22 new roads, 0 refused · catalogue now 1329 roads
+13:25:30 saved on disk - committed and pushed with the next 2-hourly push
+13:25:31 downloading aragon 91 MB
+13:25:55 == aragon: 21 rides in 1 boxes
+13:26:13 aragon second pass: 21 new roads, 0 refused · catalogue now 1350 roads
+13:26:13 saved on disk - committed and pushed with the next 2-hourly push
+13:26:13 downloading baden-wuerttemberg 624 MB
+13:28:41 == baden-wuerttemberg: 18 rides in 1 boxes
+13:30:29 baden-wuerttemberg second pass: 18 new roads, 0 refused · catalogue now 1368 roads
+13:30:29 saved on disk - committed and pushed with the next 2-hourly push
+13:30:30 downloading hessen 332 MB
+13:34:47 downloading karlsruhe-regbez 148 MB
+13:35:21 downloading unterfranken 100 MB
+13:36:14 == hessen+karlsruhe-regbez+unterfranken: 14 rides in 1 boxes
+13:37:39 hessen+karlsruhe-regbez+unterfranken second pass: 14 new roads, 0 refused · catalogue now 1382 roads
+13:37:39 saved on disk - committed and pushed with the next 2-hourly push
+13:37:40 downloading lorraine 164 MB
+13:38:14 downloading rheinland-pfalz 264 MB
+13:39:09 downloading saarland 53 MB
+13:39:49 == lorraine+rheinland-pfalz+saarland: 12 rides in 1 boxes
