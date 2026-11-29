@@ -1,12 +1,300 @@
-21:28:21 rides in the catalogue: 9145
-21:28:21 reading the Geofabrik region index
-21:28:24 network coverage: cs-autopilot (1).yml checks du [ "$S" -ge 950 ] - site 944.8 MiB (du), at most 945 MiB for road growth
-21:28:24 network coverage: Pages package 1027932160 bytes of 1040000000 (exact tar), road files 346824279 bytes - road-file budget this run 346824279 bytes (0 bytes of room)
-21:29:12 restore: 0 road files got back 0 road pieces and 0 turn restrictions from dd055b4788 (+0 bytes), 178 files wait for room
-21:29:22 consistency: 18 road files had a node at two positions - 42 contradicting pieces dropped (netc-43_16 netc-43_19 netc-45_13 netc-45_14 netc-45_6 netc-46_4 netc-46_6 netc-47_1 netc-48_6 netc-48_7 netc-49_16 netc-49_17 netc-49_6 netc-49_8 netc-51_12 netc-51_5 netc-52_6 netc-53_16)
-21:29:25 network coverage: ukraine opened again for 44_30 44_31 45_31 (r92: Rhone-Alpes size limit / border squares)
-21:29:25 network coverage: turkey opened again for 35_29 35_30 35_31 40_25 42_29 42_30 42_31 (r92: Rhone-Alpes size limit / border squares)
-21:29:25 network coverage: nord-norge opened again for 65_10 66_9 66_10 66_11 67_9 67_10 67_11 68_9 68_10 68_11 68_12 68_20 68_24 68_25 69_8 69_9 69_10 69_11 69_12 69_13 69_14 70_8 70_9 70_10 70_11 70_12 70_13 70_14 70_15 70_16 70_17 71_8 71_9 71_10 71_11 71_12 71_13 71_14 71_15 71_16 71_17 71_18 71_19 71_20 71_21 71_22 71_24 71_26 71_29 71_30 71_31 69_30 69_29 69_28 (r92: Rhone-Alpes size limit / border squares)
-21:29:25 network coverage: 172 regions reopened to retire superseded road pieces (r100)
-21:29:25 network coverage nord-ovest 44_9 44_8 43_8 43_9
-21:31:08 network (coverage): 3 squares written, 0 capped, 434 ways refused (access/class/direction), 34303 turn restrictions kept, 1295 via-way restrictions not encoded
+22:19:22 network: size cap (330.8 MB) - 47_18 left out
+22:19:22 network: size cap (330.8 MB) - 47_16 left out
+22:19:23 network: size cap (330.8 MB) - 46_16 left out
+22:19:23 network: size cap (330.8 MB) - 47_17 left out
+22:19:23 network: size cap (330.8 MB) - 46_19 left out
+22:19:23 network: size cap (330.8 MB) - 47_20 left out
+22:19:23 network: size cap (330.8 MB) - 48_21 left out
+22:19:23 network: size cap (330.8 MB) - 47_21 left out
+22:19:23 network: size cap (330.8 MB) - 46_20 left out
+22:19:23 network: size cap (330.8 MB) - 45_17 refreshed without its new roads
+22:19:23 network: 45_17 - 10 superseded road pieces and 0 changed turn restrictions retired
+22:19:23 network: size cap (330.8 MB) - 46_21 refreshed without its new roads
+22:19:23 network: 46_21 - 7 superseded road pieces and 0 changed turn restrictions retired
+22:19:24 network: size cap (330.8 MB) - 48_19 refreshed without its new roads
+22:19:24 network: 48_19 - 15 superseded road pieces and 0 changed turn restrictions retired
+22:19:24 network: size cap (330.8 MB) - 48_20 left out
+22:19:24 network: size cap (330.8 MB) - 48_22 left out
+22:19:24 network: size cap (330.8 MB) - 47_22 left out
+22:19:24 network (coverage): 5 squares written, 19 capped, 90 ways refused (access/class/direction), 16803 turn restrictions kept, 232 via-way restrictions not encoded
+22:19:24 saved on disk - committed and pushed with the next 2-hourly push
+22:19:24 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
+22:19:24 network coverage la-rioja 42_-3
+22:19:30 network: size cap (330.8 MB) - 42_-3 left out
+22:19:30 network (coverage): 0 squares written, 1 capped, 7 ways refused (access/class/direction), 1018 turn restrictions kept, 7 via-way restrictions not encoded
+22:19:31 saved on disk - committed and pushed with the next 2-hourly push
+22:19:31 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
+22:19:31 network coverage hertfordshire 51_-1 51_0
+22:19:39 network: size cap (330.8 MB) - 51_-1 left out
+22:19:40 network: size cap (330.8 MB) - 51_0 left out
+22:19:40 network (coverage): 0 squares written, 2 capped, 13 ways refused (access/class/direction), 428 turn restrictions kept, 27 via-way restrictions not encoded
+22:19:40 saved on disk - committed and pushed with the next 2-hourly push
+22:19:40 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
+22:19:40 network coverage opolskie 50_17 50_18
+22:19:55 network: size cap (330.8 MB) - 50_18 left out
+22:19:55 network: size cap (330.8 MB) - 50_17 left out
+22:19:55 network (coverage): 0 squares written, 2 capped, 15 ways refused (access/class/direction), 946 turn restrictions kept, 55 via-way restrictions not encoded
+22:19:56 saved on disk - committed and pushed with the next 2-hourly push
+22:19:56 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
+22:19:56 network coverage hampshire 50_-2 51_-2 51_-1
+22:20:06 network: size cap (330.8 MB) - 50_-2 left out
+22:20:06 network: size cap (330.8 MB) - 51_-2 left out
+22:20:07 network: size cap (330.8 MB) - 51_-1 left out
+22:20:07 network (coverage): 0 squares written, 3 capped, 35 ways refused (access/class/direction), 913 turn restrictions kept, 37 via-way restrictions not encoded
+22:20:08 saved on disk - committed and pushed with the next 2-hourly push
+22:20:08 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
+22:20:08 network coverage guernsey-jersey 49_-4 49_-3 49_-2
+22:20:11 network: size cap (330.8 MB) - 49_-3 left out
+22:20:11 network (coverage): 0 squares written, 1 capped, 1 ways refused (access/class/direction), 41 turn restrictions kept, 4 via-way restrictions not encoded
+22:20:12 saved on disk - committed and pushed with the next 2-hourly push
+22:20:12 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
+22:20:12 network coverage bretagne 47_-6 47_-5 47_-4 47_-3 47_-2 48_-6 48_-5 48_-4 48_-3 48_-2 49_-4 49_-3
+22:21:03 network: size cap (330.8 MB) - 48_-4 left out
+22:21:04 network: size cap (330.8 MB) - 48_-5 left out
+22:21:04 network: size cap (330.8 MB) - 47_-5 left out
+22:21:04 network: size cap (330.8 MB) - 47_-3 left out
+22:21:04 network: size cap (330.8 MB) - 48_-2 left out
+22:21:05 network: size cap (330.8 MB) - 47_-4 left out
+22:21:05 network: size cap (330.8 MB) - 48_-3 left out
+22:21:06 network: size cap (330.8 MB) - 47_-2 left out
+22:21:06 network: size cap (330.8 MB) - 48_-6 left out
+22:21:06 network (coverage): 0 squares written, 9 capped, 25 ways refused (access/class/direction), 6992 turn restrictions kept, 69 via-way restrictions not encoded
+22:21:06 saved on disk - committed and pushed with the next 2-hourly push
+22:21:06 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
+22:21:06 network coverage schleswig-holstein 53_9 53_10 54_7 54_8 54_9 54_10 54_11
+22:21:37 network: size cap (330.8 MB) - 54_9 left out
+22:21:37 network: size cap (330.8 MB) - 53_10 left out
+22:21:38 network: size cap (330.8 MB) - 53_9 left out
+22:21:38 network: size cap (330.8 MB) - 54_10 left out
+22:21:38 network: size cap (330.8 MB) - 54_11 left out
+22:21:38 network: size cap (330.8 MB) - 54_8 left out
+22:21:38 network (coverage): 0 squares written, 6 capped, 49 ways refused (access/class/direction), 4467 turn restrictions kept, 67 via-way restrictions not encoded
+22:21:38 saved on disk - committed and pushed with the next 2-hourly push
+22:21:38 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
+22:21:38 network coverage berkshire 51_-2 51_-1
+22:21:46 network: size cap (330.8 MB) - 51_-1 left out
+22:21:47 network: size cap (330.8 MB) - 51_-2 refreshed without its new roads
+22:21:47 network: 51_-2 - 31 superseded road pieces and 0 changed turn restrictions retired
+22:21:47 network (coverage): 1 squares written, 2 capped, 45 ways refused (access/class/direction), 471 turn restrictions kept, 49 via-way restrictions not encoded
+22:21:47 saved on disk - committed and pushed with the next 2-hourly push
+22:21:47 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
+22:21:47 network coverage norfolk 52_0 52_1 53_0 53_1
+22:21:58 network: size cap (330.8 MB) - 52_0 left out
+22:21:58 network: size cap (330.8 MB) - 52_1 left out
+22:21:58 network (coverage): 0 squares written, 2 capped, 63 ways refused (access/class/direction), 285 turn restrictions kept, 34 via-way restrictions not encoded
+22:21:58 saved on disk - committed and pushed with the next 2-hourly push
+22:21:58 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
+22:21:58 network coverage bedfordshire 51_-1 52_-1
+22:22:04 network: size cap (330.8 MB) - 52_-1 left out
+22:22:05 network: size cap (330.8 MB) - 51_-1 left out
+22:22:05 network (coverage): 0 squares written, 2 capped, 9 ways refused (access/class/direction), 156 turn restrictions kept, 8 via-way restrictions not encoded
+22:22:05 saved on disk - committed and pushed with the next 2-hourly push
+22:22:05 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
+22:22:05 network coverage cambridgeshire 52_-1 52_0
+22:22:15 network: size cap (330.8 MB) - 52_-1 left out
+22:22:15 network: size cap (330.8 MB) - 52_0 left out
+22:22:15 network (coverage): 0 squares written, 2 capped, 15 ways refused (access/class/direction), 376 turn restrictions kept, 21 via-way restrictions not encoded
+22:22:16 saved on disk - committed and pushed with the next 2-hourly push
+22:22:16 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
+22:22:16 network coverage buckinghamshire 51_-1
+22:22:24 network: size cap (330.8 MB) - 51_-1 left out
+22:22:24 network (coverage): 0 squares written, 1 capped, 19 ways refused (access/class/direction), 355 turn restrictions kept, 57 via-way restrictions not encoded
+22:22:24 saved on disk - committed and pushed with the next 2-hourly push
+22:22:24 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
+22:22:24 network coverage montenegro 41_18 41_19 42_18 42_19 42_20 43_18 43_19
+22:22:32 network: size cap (330.8 MB) - 42_18 left out
+22:22:32 network: size cap (330.8 MB) - 42_19 left out
+22:22:32 network: size cap (330.8 MB) - 43_18 refreshed without its new roads
+22:22:32 network: 43_18 - 2 superseded road pieces and 0 changed turn restrictions retired
+22:22:32 network: size cap (330.8 MB) - 43_19 refreshed without its new roads
+22:22:32 network: 43_19 - 9 superseded road pieces and 0 changed turn restrictions retired
+22:22:32 network: size cap (330.8 MB) - 41_19 refreshed without its new roads
+22:22:32 network: 41_19 - 5 superseded road pieces and 0 changed turn restrictions retired
+22:22:32 network: size cap (330.8 MB) - 42_20 refreshed without its new roads
+22:22:32 network: 42_20 - 2 superseded road pieces and 0 changed turn restrictions retired
+22:22:32 network (coverage): 4 squares written, 6 capped, 22 ways refused (access/class/direction), 326 turn restrictions kept, 36 via-way restrictions not encoded
+22:22:33 saved on disk - committed and pushed with the next 2-hourly push
+22:22:33 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
+22:22:33 network coverage slovakia 47_18 48_18 48_19 48_20 48_21 48_22 49_18 49_19 49_20 49_21 49_22 48_17 47_17
+22:23:14 network: size cap (330.8 MB) - 48_17 left out
+22:23:14 network: size cap (330.8 MB) - 47_18 left out
+22:23:15 network: size cap (330.8 MB) - 49_20 left out
+22:23:15 network: size cap (330.8 MB) - 48_20 left out
+22:23:15 network: size cap (330.8 MB) - 47_17 left out
+22:23:15 network: size cap (330.8 MB) - 49_18 left out
+22:23:15 network: size cap (330.8 MB) - 48_18 left out
+22:23:15 network: size cap (330.8 MB) - 48_19 left out
+22:23:16 network: size cap (330.8 MB) - 48_21 left out
+22:23:16 network: size cap (330.8 MB) - 49_21 left out
+22:23:16 network: size cap (330.8 MB) - 49_19 left out
+22:23:16 network: size cap (330.8 MB) - 48_22 left out
+22:23:16 network: size cap (330.8 MB) - 49_22 left out
+22:23:16 network (coverage): 0 squares written, 13 capped, 60 ways refused (access/class/direction), 7455 turn restrictions kept, 300 via-way restrictions not encoded
+22:23:16 saved on disk - committed and pushed with the next 2-hourly push
+22:23:16 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
+22:23:16 network coverage mecklenburg-vorpommern 53_10 53_11 53_12 53_13 53_14 54_11 54_12 54_13 54_14
+22:23:35 network: size cap (330.8 MB) - 54_12 left out
+22:23:35 network: size cap (330.8 MB) - 54_11 left out
+22:23:35 network: size cap (330.8 MB) - 53_11 left out
+22:23:36 network: size cap (330.8 MB) - 53_12 left out
+22:23:36 network: size cap (330.8 MB) - 53_10 refreshed without its new roads
+22:23:36 network: 53_10 - 13 superseded road pieces and 0 changed turn restrictions retired
+22:23:36 network: size cap (330.8 MB) - 54_13 left out
+22:23:36 network: size cap (330.8 MB) - 53_14 refreshed without its new roads
+22:23:36 network: 53_14 - 3 superseded road pieces and 0 changed turn restrictions retired
+22:23:36 network: size cap (330.8 MB) - 53_13 left out
+22:23:36 network: size cap (330.8 MB) - 54_14 refreshed without its new roads
+22:23:36 network: 54_14 - 1 superseded road pieces and 0 changed turn restrictions retired
+22:23:36 network (coverage): 3 squares written, 9 capped, 26 ways refused (access/class/direction), 1573 turn restrictions kept, 48 via-way restrictions not encoded
+22:23:37 saved on disk - committed and pushed with the next 2-hourly push
+22:23:37 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
+22:23:37 network coverage dorset 50_-3 50_-2
+22:23:43 network: size cap (330.8 MB) - 50_-2 left out
+22:23:43 network: size cap (330.8 MB) - 50_-3 left out
+22:23:43 network (coverage): 0 squares written, 2 capped, 7 ways refused (access/class/direction), 349 turn restrictions kept, 10 via-way restrictions not encoded
+22:23:44 saved on disk - committed and pushed with the next 2-hourly push
+22:23:44 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
+22:23:44 network coverage valencia 38_-1 38_0 39_0 39_1 40_1 40_-1 40_0 39_-2 39_-1
+22:24:06 network: size cap (330.8 MB) - 38_-1 left out
+22:24:06 network: size cap (330.8 MB) - 39_-1 left out
+22:24:06 network: size cap (330.8 MB) - 38_0 left out
+22:24:06 network: size cap (330.8 MB) - 39_-2 refreshed without its new roads
+22:24:06 network: 39_-2 - 29 superseded road pieces and 0 changed turn restrictions retired
+22:24:06 network: size cap (330.8 MB) - 40_0 left out
+22:24:06 network: size cap (330.8 MB) - 40_-1 left out
+22:24:06 network: size cap (330.8 MB) - 39_0 left out
+22:24:06 network (coverage): 1 squares written, 7 capped, 44 ways refused (access/class/direction), 6462 turn restrictions kept, 67 via-way restrictions not encoded
+22:24:07 saved on disk - committed and pushed with the next 2-hourly push
+22:24:07 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
+22:24:07 network coverage oxfordshire 51_-2
+22:24:13 network: size cap (330.8 MB) - 51_-2 left out
+22:24:13 network (coverage): 0 squares written, 1 capped, 28 ways refused (access/class/direction), 231 turn restrictions kept, 13 via-way restrictions not encoded
+22:24:14 saved on disk - committed and pushed with the next 2-hourly push
+22:24:14 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
+22:24:14 network coverage wiltshire 51_-3 51_-2
+22:24:21 network: size cap (330.8 MB) - 51_-2 left out
+22:24:21 network: size cap (330.8 MB) - 51_-3 left out
+22:24:21 network (coverage): 0 squares written, 2 capped, 12 ways refused (access/class/direction), 822 turn restrictions kept, 102 via-way restrictions not encoded
+22:24:22 saved on disk - committed and pushed with the next 2-hourly push
+22:24:22 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
+22:24:22 network coverage slaskie 49_18 49_19 50_18 50_19
+22:25:00 network: size cap (330.8 MB) - 50_18 left out
+22:25:00 network: size cap (330.8 MB) - 49_18 left out
+22:25:00 network: size cap (330.8 MB) - 50_19 left out
+22:25:00 network: size cap (330.8 MB) - 49_19 left out
+22:25:00 network (coverage): 0 squares written, 4 capped, 59 ways refused (access/class/direction), 5600 turn restrictions kept, 335 via-way restrictions not encoded
+22:25:01 saved on disk - committed and pushed with the next 2-hourly push
+22:25:01 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
+22:25:01 network coverage cantabria 43_-5 43_-4
+22:25:09 network: size cap (330.8 MB) - 43_-4 left out
+22:25:09 network: size cap (330.8 MB) - 43_-5 left out
+22:25:09 network (coverage): 0 squares written, 2 capped, 9 ways refused (access/class/direction), 1710 turn restrictions kept, 61 via-way restrictions not encoded
+22:25:09 saved on disk - committed and pushed with the next 2-hourly push
+22:25:09 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
+22:25:09 network coverage northamptonshire 52_-2 52_-1
+22:25:15 network: size cap (330.8 MB) - 52_-1 left out
+22:25:16 network: size cap (330.8 MB) - 52_-2 left out
+22:25:16 network (coverage): 0 squares written, 2 capped, 44 ways refused (access/class/direction), 705 turn restrictions kept, 20 via-way restrictions not encoded
+22:25:16 saved on disk - committed and pushed with the next 2-hourly push
+22:25:16 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
+22:25:16 network coverage gloucestershire 51_-3 51_-2
+22:25:24 network: size cap (330.8 MB) - 51_-3 left out
+22:25:24 network: size cap (330.8 MB) - 51_-2 left out
+22:25:24 network (coverage): 0 squares written, 2 capped, 21 ways refused (access/class/direction), 485 turn restrictions kept, 70 via-way restrictions not encoded
+22:25:25 saved on disk - committed and pushed with the next 2-hourly push
+22:25:25 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
+22:25:25 network coverage wielkopolskie 51_16 51_17 51_18 52_15 52_16 52_17 52_18 53_16 53_17
+22:25:51 network: size cap (330.8 MB) - 52_17 left out
+22:25:51 network: size cap (330.8 MB) - 52_15 left out
+22:25:51 network: size cap (330.8 MB) - 52_16 left out
+22:25:51 network: size cap (330.8 MB) - 53_16 left out
+22:25:51 network: size cap (330.8 MB) - 52_18 left out
+22:25:52 network: size cap (330.8 MB) - 51_17 left out
+22:25:52 network: size cap (330.8 MB) - 51_16 left out
+22:25:52 network: size cap (330.8 MB) - 53_17 left out
+22:25:52 network: size cap (330.8 MB) - 51_18 left out
+22:25:52 network (coverage): 0 squares written, 9 capped, 77 ways refused (access/class/direction), 3740 turn restrictions kept, 233 via-way restrictions not encoded
+22:25:52 saved on disk - committed and pushed with the next 2-hourly push
+22:25:52 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
+22:25:52 network coverage lincolnshire 52_-1 52_0 53_-1 53_0
+22:26:00 network: size cap (330.8 MB) - 53_-1 left out
+22:26:01 network: size cap (330.8 MB) - 52_-1 left out
+22:26:01 network: size cap (330.8 MB) - 53_0 left out
+22:26:01 network: size cap (330.8 MB) - 52_0 left out
+22:26:01 network (coverage): 0 squares written, 4 capped, 5 ways refused (access/class/direction), 352 turn restrictions kept, 90 via-way restrictions not encoded
+22:26:01 saved on disk - committed and pushed with the next 2-hourly push
+22:26:01 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
+22:26:01 network coverage warwickshire 52_-2
+22:26:08 network: size cap (330.8 MB) - 52_-2 left out
+22:26:08 network (coverage): 0 squares written, 1 capped, 18 ways refused (access/class/direction), 261 turn restrictions kept, 22 via-way restrictions not encoded
+22:26:08 saved on disk - committed and pushed with the next 2-hourly push
+22:26:08 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
+22:26:08 network coverage serbia 42_21 42_22 43_19 43_20 43_21 43_22 44_19 44_20 44_21 44_22 45_19 45_20 45_21
+22:26:40 network: size cap (330.8 MB) - 45_20 left out
+22:26:40 network: size cap (330.8 MB) - 44_20 left out
+22:26:41 network: size cap (330.8 MB) - 44_19 left out
+22:26:41 network: size cap (330.8 MB) - 45_19 left out
+22:26:41 network: size cap (330.8 MB) - 43_19 left out
+22:26:41 network: size cap (330.8 MB) - 43_21 left out
+22:26:41 network: size cap (330.8 MB) - 42_21 left out
+22:26:41 network: size cap (330.8 MB) - 44_21 left out
+22:26:41 network: size cap (330.8 MB) - 42_22 left out
+22:26:41 network: size cap (330.8 MB) - 45_21 left out
+22:26:41 network: size cap (330.8 MB) - 43_22 left out
+22:26:41 network: size cap (330.8 MB) - 43_20 left out
+22:26:42 network: size cap (330.8 MB) - 44_22 left out
+22:26:42 network (coverage): 0 squares written, 13 capped, 276 ways refused (access/class/direction), 4449 turn restrictions kept, 110 via-way restrictions not encoded
+22:26:42 saved on disk - committed and pushed with the next 2-hourly push
+22:26:42 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
+22:26:42 network coverage leicestershire 52_-2 52_-1
+22:26:50 network: size cap (330.8 MB) - 52_-2 left out
+22:26:50 network: size cap (330.8 MB) - 52_-1 left out
+22:26:50 network (coverage): 0 squares written, 2 capped, 19 ways refused (access/class/direction), 310 turn restrictions kept, 92 via-way restrictions not encoded
+22:26:51 saved on disk - committed and pushed with the next 2-hourly push
+22:26:51 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
+22:26:51 network coverage somerset 50_-3 51_-4 51_-3
+22:27:02 network: size cap (330.8 MB) - 51_-3 left out
+22:27:02 network: size cap (330.8 MB) - 51_-4 left out
+22:27:02 network: size cap (330.8 MB) - 50_-3 left out
+22:27:02 network (coverage): 0 squares written, 3 capped, 13 ways refused (access/class/direction), 353 turn restrictions kept, 15 via-way restrictions not encoded
+22:27:03 saved on disk - committed and pushed with the next 2-hourly push
+22:27:03 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
+22:27:03 network coverage malopolskie 49_19 49_20 49_21 50_19 50_20
+22:27:29 network: size cap (330.8 MB) - 50_20 left out
+22:27:29 network: size cap (330.8 MB) - 50_19 left out
+22:27:29 network: size cap (330.8 MB) - 49_19 left out
+22:27:29 network: size cap (330.8 MB) - 49_20 left out
+22:27:29 network: size cap (330.8 MB) - 49_21 left out
+22:27:29 network (coverage): 0 squares written, 5 capped, 89 ways refused (access/class/direction), 2257 turn restrictions kept, 218 via-way restrictions not encoded
+22:27:30 saved on disk - committed and pushed with the next 2-hourly push
+22:27:30 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
+22:27:30 network coverage zachodniopomorskie 52_14 52_15 53_14 53_15 53_16 54_14 54_15 54_16
+22:27:44 network: size cap (330.8 MB) - 52_15 left out
+22:27:44 network: size cap (330.8 MB) - 52_14 left out
+22:27:44 network: size cap (330.8 MB) - 53_14 left out
+22:27:44 network: size cap (330.8 MB) - 53_16 left out
+22:27:44 network: size cap (330.8 MB) - 54_16 left out
+22:27:44 network: size cap (330.8 MB) - 54_15 left out
+22:27:44 network: size cap (330.8 MB) - 53_15 left out
+22:27:44 network: size cap (330.8 MB) - 54_14 refreshed without its new roads
+22:27:44 network: 54_14 - 1 superseded road pieces and 0 changed turn restrictions retired
+22:27:44 network (coverage): 1 squares written, 8 capped, 141 ways refused (access/class/direction), 1933 turn restrictions kept, 86 via-way restrictions not encoded
+22:27:44 saved on disk - committed and pushed with the next 2-hourly push
+22:27:44 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
+22:27:45 network coverage west-midlands 52_-3 52_-2
+22:27:58 network: size cap (330.8 MB) - 52_-2 left out
+22:27:58 network: size cap (330.8 MB) - 52_-3 left out
+22:27:58 network (coverage): 0 squares written, 2 capped, 83 ways refused (access/class/direction), 2550 turn restrictions kept, 397 via-way restrictions not encoded
+22:27:59 saved on disk - committed and pushed with the next 2-hourly push
+22:27:59 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
+22:27:59 network coverage worcestershire 52_-3
+22:28:05 network: size cap (330.8 MB) - 52_-3 left out
+22:28:05 network (coverage): 0 squares written, 1 capped, 9 ways refused (access/class/direction), 80 turn restrictions kept, 6 via-way restrictions not encoded
+22:28:06 saved on disk - committed and pushed with the next 2-hourly push
+22:28:06 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
+22:28:06 network coverage devon 50_-5 50_-4 51_-5 51_-4
+22:28:16 network: size cap (330.8 MB) - 50_-4 left out
+22:28:16 network: size cap (330.8 MB) - 50_-5 left out
+22:28:16 network: size cap (330.8 MB) - 51_-4 left out
+22:28:16 network: size cap (330.8 MB) - 51_-5 left out
+22:28:16 network (coverage): 0 squares written, 4 capped, 18 ways refused (access/class/direction), 712 turn restrictions kept, 78 via-way restrictions not encoded
