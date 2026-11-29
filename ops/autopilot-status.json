@@ -1,14 +1,11 @@
 {
-  "at": "2026-11-28T14:12:55Z",
-  "run": "46153426806",
+  "at": "2026-11-29T00:41:31Z",
+  "run": "46207550363",
   "log": [
-    "upload: CurveScout-r91-part-1.zip 23301787 bytes",
-    "upload: CurveScout-r91-part-2.zip 23357927 bytes",
-    "upload: CurveScout-r91-part-3.zip 23293060 bytes",
-    "upload: CurveScout-r91-part-4.zip 19646038 bytes",
-    "upload: CurveScout-roads-r91-coverage.zip 331618 bytes",
-    "deployed CurveScout-r91-part-1.zip+CurveScout-r91-part-2.zip+CurveScout-r91-part-3.zip+CurveScout-r91-part-4.zip -> curvescout-app-r91-20261128, site 874 MB",
-    "road zip -> release roads-202611281412",
+    "upload: CurveScout-r92.zip 3209264 bytes",
+    "upload: CurveScout-roads-r92-coverage.zip 339714 bytes",
+    "deployed CurveScout-r92.zip -> curvescout-app-r92-20261128, site 907 MB",
+    "road zip -> release roads-202611290041",
     "road job started"
   ]
 }
