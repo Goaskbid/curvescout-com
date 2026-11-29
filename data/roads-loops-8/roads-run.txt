@@ -1,6 +1,3 @@
-00:42:31 network coverage: pomorskie opened again for 54_19 (r92: Rhone-Alpes size limit / border squares)
-00:42:31 network coverage: malta opened again for 36_14 (r92: Rhone-Alpes size limit / border squares)
-00:42:31 network coverage: northumberland opened again for 55_-3 (r92: Rhone-Alpes size limit / border squares)
 00:42:31 network coverage: isle-of-man opened again for 53_-5 53_-4 (r92: Rhone-Alpes size limit / border squares)
 00:42:31 network coverage: tunisia opened again for 37_8 36_11 (r92: Rhone-Alpes size limit / border squares)
 00:42:31 network coverage: andalucia opened again for 36_-8 (r92: Rhone-Alpes size limit / border squares)
@@ -298,3 +295,6 @@
 01:44:24 network (coverage): 2 squares written, 78 capped, 237 ways refused (access/class/direction), 3252 turn restrictions kept, 130 via-way restrictions not encoded
 01:44:24 saved on disk - committed and pushed with the next 2-hourly push
 01:44:24 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
+01:44:29 network coverage INCOMPLETE - the rides follow {"regionsWanted":185,"untouched":0,"squaresCovered":608,"complete":false,"done":146,"empty":0,"retry":0,"failed":0,"capped":39}
+01:44:29 0 router builds planned (0 single regions, 0 border crossings), 0 rides not yet done, 0 rides fit no region
+01:44:29 second pass: 0 rides without a stored road - routed in small boxes cut from their region
