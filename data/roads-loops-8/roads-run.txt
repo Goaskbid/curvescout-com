@@ -1,28 +1,6 @@
-09:34:42 rides in the catalogue: 9145
-09:34:42 reading the Geofabrik region index
-09:34:47 network coverage: Pages package 1008343040 bytes of 1040000000 (exact tar), road files 334306694 bytes - road-file budget this run 363866502 bytes (29559808 bytes of room)
-09:34:50 network coverage: nord-ovest border squares worked again (r93): 44_9 44_8 43_8 43_9
-09:34:50 network coverage: franche-comte border squares worked again (r93): 47_6 46_6 46_5
-09:34:50 network coverage: rhone-alpes border squares worked again (r93): 46_6 46_5 45_6
-09:34:50 network coverage: alsace border squares worked again (r93): 47_7 48_7
-09:34:50 network coverage: nord-est border squares worked again (r93): 45_12 44_12
-09:34:50 network coverage: provence-alpes-cote-d-azur border squares worked again (r93): 44_6 43_7
-09:34:50 network coverage: bourgogne border squares worked again (r93): 46_5
-09:34:50 network coverage: lorraine border squares worked again (r93): 47_6 49_5
-09:34:50 network coverage: champagne-ardenne border squares worked again (r93): 49_4 49_3
-09:34:50 network coverage: corse border squares worked again (r93): 41_9 41_8
-09:34:50 network coverage: rheinland-pfalz border squares worked again (r93): 50_6 49_8
-09:34:50 network coverage: languedoc-roussillon border squares worked again (r93): 42_2 42_3
-09:34:50 network coverage: hessen border squares worked again (r93): 50_9 50_8 49_8
-09:34:50 network coverage: centro border squares worked again (r93): 41_12 43_10 42_10 43_13 43_9 40_12 40_13
-09:34:50 network coverage: koeln-regbez border squares worked again (r93): 50_6
-09:34:50 network coverage: slovenia border squares worked again (r93): 46_14 46_15
-09:34:50 network coverage: midi-pyrenees border squares worked again (r93): 42_1
-09:34:50 network coverage: plzensky border squares worked again (r93): 49_12 49_13
-09:34:50 network coverage: picardie border squares worked again (r93): 50_1 49_3
-09:34:50 network coverage: belgium border squares worked again (r93): 51_2 51_3
-09:34:50 network coverage: 20 regions reopened for their border squares (pass 3)
-09:34:50 network coverage nord-ovest 44_9 44_8 43_8 43_9
-09:38:20 network (coverage): 3 squares written, 0 capped, 187 ways refused (access/class/direction), 23855 turn restrictions kept, 1295 via-way restrictions not encoded
-09:38:25 network coverage franche-comte 47_5 47_6 46_6 46_5
-09:39:39 network (coverage): 3 squares written, 0 capped, 0 ways refused (access/class/direction), 1025 turn restrictions kept, 9 via-way restrictions not encoded
+09:48:08 rides in the catalogue: 9145
+09:48:08 reading the Geofabrik region index
+09:48:12 network coverage: cs-autopilot (1).yml checks du [ "$S" -ge 950 ] - site 926.3 MiB (du), at most 945 MiB for road growth
+09:48:12 network coverage: Pages package 1008445440 bytes of 1040000000 (exact tar), road files 334421022 bytes - road-file budget this run 352961424 bytes (18540402 bytes of room)
+09:48:13 network coverage rhone-alpes 44_4 44_5 45_3 45_4 45_5 46_3 46_4 46_6 46_5 45_6
+09:55:04 network (coverage): 3 squares written, 0 capped, 40 ways refused (access/class/direction), 5560 turn restrictions kept, 127 via-way restrictions not encoded
