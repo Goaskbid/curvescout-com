@@ -1,26 +1,11 @@
-22:29:19 rides in the catalogue: 9145
-22:29:19 reading the Geofabrik region index
-22:29:22 network coverage: cs-autopilot (1).yml checks du [ "$S" -ge 950 ] - site 944.4 MiB (du), at most 945 MiB for road growth
-22:29:22 network coverage: Pages package 1027594240 bytes of 1040000000 (exact tar), road files 346824214 bytes - road-file budget this run 346824214 bytes (0 bytes of room)
-22:29:25 network coverage: 172 regions reopened to retire superseded road pieces (r100)
-22:29:25 network coverage nord-ovest 44_9 44_8 43_8 43_9
-22:31:51 network (coverage): 3 squares written, 0 capped, 434 ways refused (access/class/direction), 34303 turn restrictions kept, 1295 via-way restrictions not encoded
-22:31:54 network coverage franche-comte 47_5 47_6 46_6 46_5
-22:32:15 network: 47_5 - 10 superseded road pieces and 0 changed turn restrictions retired
-22:32:15 network: 46_5 - 6 superseded road pieces and 0 changed turn restrictions retired
-22:32:15 network (coverage): 4 squares written, 0 capped, 5 ways refused (access/class/direction), 1171 turn restrictions kept, 9 via-way restrictions not encoded
-22:32:16 saved on disk - committed and pushed with the next 2-hourly push
-22:32:16 network coverage rhone-alpes 44_4 44_5 45_3 45_4 45_5 46_3 46_4 46_6 46_5 45_6
-22:33:12 network: 44_4 - 4 superseded road pieces and 0 changed turn restrictions retired
-22:33:13 network: 44_5 - 1 superseded road pieces and 0 changed turn restrictions retired
-22:33:13 network: 46_5 - 4 superseded road pieces and 0 changed turn restrictions retired
-22:33:13 network: 46_4 - 4 superseded road pieces and 0 changed turn restrictions retired
-22:33:14 network: 45_3 - 4 superseded road pieces and 0 changed turn restrictions retired
-22:33:14 network: 46_3 - 1 superseded road pieces and 0 changed turn restrictions retired
-22:33:14 network (coverage): 10 squares written, 0 capped, 78 ways refused (access/class/direction), 6813 turn restrictions kept, 127 via-way restrictions not encoded
-22:33:15 saved on disk - committed and pushed with the next 2-hourly push
-22:33:15 network coverage alsace 47_7 48_7
-22:33:43 network (coverage): 2 squares written, 0 capped, 18 ways refused (access/class/direction), 1427 turn restrictions kept, 50 via-way restrictions not encoded
-22:33:43 saved on disk - committed and pushed with the next 2-hourly push
-22:33:43 network coverage nord-est 44_13 45_12 44_12
-22:35:44 network (coverage): 2 squares written, 0 capped, 383 ways refused (access/class/direction), 32262 turn restrictions kept, 933 via-way restrictions not encoded
+22:37:02 rides in the catalogue: 9145
+22:37:02 reading the Geofabrik region index
+22:37:05 network coverage: cs-autopilot (1).yml checks du [ "$S" -ge 950 ] - site 944.4 MiB (du), at most 945 MiB for road growth
+22:37:05 network coverage: Pages package 1027563520 bytes of 1040000000 (exact tar), road files 346821757 bytes - road-file budget this run 346821757 bytes (0 bytes of room)
+23:07:08 zopfli: batch failed - spawnSync python3 ETIMEDOUT
+23:07:08 zopfli: 0 road files recompressed, 0 bytes saved, 0 already smallest, 3366 files next run
+23:07:11 network coverage provence-alpes-cote-d-azur 42_5 42_6 43_4 43_5 43_6 44_4 44_5 44_6 43_7
+23:08:03 network: 44_4 - 1 superseded road pieces and 0 changed turn restrictions retired
+23:08:04 network: 43_4 - 2 superseded road pieces and 0 changed turn restrictions retired
+23:08:04 network: 44_5 - 1 superseded road pieces and 0 changed turn restrictions retired
+23:08:04 network (coverage): 7 squares written, 0 capped, 154 ways refused (access/class/direction), 3456 turn restrictions kept, 50 via-way restrictions not encoded
