@@ -1,300 +1,65 @@
-00:42:31 network coverage: isle-of-man opened again for 53_-5 53_-4 (r92: Rhone-Alpes size limit / border squares)
-00:42:31 network coverage: tunisia opened again for 37_8 36_11 (r92: Rhone-Alpes size limit / border squares)
-00:42:31 network coverage: andalucia opened again for 36_-8 (r92: Rhone-Alpes size limit / border squares)
-00:42:31 network coverage: podlaskie opened again for 54_22 (r92: Rhone-Alpes size limit / border squares)
-00:42:31 network coverage: kaliningrad opened again for 55_19 55_20 (r92: Rhone-Alpes size limit / border squares)
-00:42:31 network coverage: bulgaria opened again for 42_28 (r92: Rhone-Alpes size limit / border squares)
-00:42:31 network coverage: lithuania opened again for 55_21 55_20 55_22 (r92: Rhone-Alpes size limit / border squares)
-00:42:31 network coverage: latvia opened again for 56_19 57_20 57_27 56_27 (r92: Rhone-Alpes size limit / border squares)
-00:42:31 network coverage: belarus opened again for 55_30 55_29 55_28 (r92: Rhone-Alpes size limit / border squares)
-00:42:31 network coverage: estonia opened again for 57_21 59_21 57_27 58_27 59_27 (r92: Rhone-Alpes size limit / border squares)
-00:42:31 network coverage: trondelag opened again for 63_7 64_7 64_8 65_8 65_9 65_10 (r92: Rhone-Alpes size limit / border squares)
-00:42:31 network coverage: faroe-islands opened again for 61_-9 61_-8 61_-6 62_-9 62_-6 (r92: Rhone-Alpes size limit / border squares)
-00:42:31 network coverage: morocco opened again for 35_-8 (r92: Rhone-Alpes size limit / border squares)
-00:42:31 network coverage: nord-norge opened again for 65_10 66_9 66_10 66_11 67_9 67_10 67_11 68_9 68_10 68_11 68_12 68_20 68_24 68_25 69_8 69_9 69_10 69_11 69_12 69_13 69_14 70_8 70_9 70_10 70_11 70_12 70_13 70_14 70_15 70_16 70_17 71_8 71_9 71_10 71_11 71_12 71_13 71_14 71_15 71_16 71_17 71_18 71_19 71_20 71_21 71_22 71_24 71_26 71_29 71_30 71_31 69_30 69_29 69_28 (r92: Rhone-Alpes size limit / border squares)
-00:42:31 network coverage: svalbard-janmayen opened again for 70_-11 70_-10 70_-9 70_-8 70_-7 70_-6 70_-5 70_-4 71_-10 71_-9 71_-8 71_-7 71_-6 71_-5 71_-4 71_-3 71_-2 71_-1 71_0 71_1 71_2 71_3 71_4 71_5 71_6 71_7 71_8 (r92: Rhone-Alpes size limit / border squares)
-00:42:31 network coverage nord-ovest 44_9 44_8 43_8 43_9
-00:43:21 network (coverage): 3 squares written, 0 capped, 187 ways refused (access/class/direction), 23850 turn restrictions kept, 1295 via-way restrictions not encoded
-00:43:25 network coverage franche-comte 47_5 47_6 46_6 46_5
-00:43:38 network (coverage): 3 squares written, 0 capped, 0 ways refused (access/class/direction), 1025 turn restrictions kept, 9 via-way restrictions not encoded
-00:43:38 saved on disk - committed and pushed with the next 2-hourly push
-00:43:38 network coverage rhone-alpes 44_4 44_5 45_3 45_4 45_5 46_3 46_4 46_6 46_5 45_6
-00:46:15 network (coverage): 10 squares written, 0 capped, 40 ways refused (access/class/direction), 5555 turn restrictions kept, 127 via-way restrictions not encoded
-00:46:16 saved on disk - committed and pushed with the next 2-hourly push
-00:46:16 network coverage alsace 47_7 48_7
-00:46:56 network (coverage): 2 squares written, 0 capped, 11 ways refused (access/class/direction), 1211 turn restrictions kept, 50 via-way restrictions not encoded
-00:46:56 saved on disk - committed and pushed with the next 2-hourly push
-00:46:56 network coverage nord-est 44_13 45_12 44_12
-00:47:52 network (coverage): 2 squares written, 0 capped, 131 ways refused (access/class/direction), 23625 turn restrictions kept, 933 via-way restrictions not encoded
-00:47:53 saved on disk - committed and pushed with the next 2-hourly push
-00:47:53 network coverage provence-alpes-cote-d-azur 42_5 42_6 43_4 43_5 43_6 44_4 44_5 44_6 43_7
-00:49:26 network (coverage): 2 squares written, 0 capped, 41 ways refused (access/class/direction), 2793 turn restrictions kept, 50 via-way restrictions not encoded
-00:49:27 saved on disk - committed and pushed with the next 2-hourly push
-00:49:27 network coverage bourgogne 46_3 46_4 47_3 47_4 47_5 48_3 46_5
-00:50:22 network (coverage): 1 squares written, 0 capped, 8 ways refused (access/class/direction), 1718 turn restrictions kept, 50 via-way restrictions not encoded
-00:50:22 saved on disk - committed and pushed with the next 2-hourly push
-00:50:22 network coverage lorraine 48_5 48_6 49_6 49_7 47_6 49_5
-00:50:38 network (coverage): 2 squares written, 0 capped, 15 ways refused (access/class/direction), 2843 turn restrictions kept, 61 via-way restrictions not encoded
-00:50:38 saved on disk - committed and pushed with the next 2-hourly push
-00:50:38 network coverage champagne-ardenne 47_5 48_3 48_4 48_5 49_4 49_3
-00:50:49 network (coverage): 2 squares written, 0 capped, 3 ways refused (access/class/direction), 1659 turn restrictions kept, 51 via-way restrictions not encoded
-00:50:50 saved on disk - committed and pushed with the next 2-hourly push
-00:50:50 network coverage corse 42_8 42_9 41_9 41_8
-00:50:59 network (coverage): 2 squares written, 0 capped, 1 ways refused (access/class/direction), 209 turn restrictions kept, 0 via-way restrictions not encoded
-00:51:00 saved on disk - committed and pushed with the next 2-hourly push
-00:51:00 network coverage rheinland-pfalz 49_6 49_7 50_7 50_6 49_8
-00:51:27 network (coverage): 2 squares written, 0 capped, 104 ways refused (access/class/direction), 8973 turn restrictions kept, 325 via-way restrictions not encoded
-00:51:27 saved on disk - committed and pushed with the next 2-hourly push
-00:51:27 network coverage languedoc-roussillon 43_2 43_3 43_4 44_3 44_4 42_2 42_3
-00:52:22 network (coverage): 2 squares written, 0 capped, 14 ways refused (access/class/direction), 2492 turn restrictions kept, 21 via-way restrictions not encoded
-00:52:23 saved on disk - committed and pushed with the next 2-hourly push
-00:52:23 network coverage hessen 51_8 51_9 51_10 50_9 50_8 49_8
-00:52:52 network (coverage): 3 squares written, 0 capped, 95 ways refused (access/class/direction), 10146 turn restrictions kept, 269 via-way restrictions not encoded
-00:52:53 saved on disk - committed and pushed with the next 2-hourly push
-00:52:53 network coverage centro 40_11 41_10 41_11 42_9 43_14 41_12 43_10 42_10 43_13 43_9 40_12 40_13
-00:53:26 network (coverage): 4 squares written, 0 capped, 240 ways refused (access/class/direction), 22965 turn restrictions kept, 742 via-way restrictions not encoded
-00:53:26 saved on disk - committed and pushed with the next 2-hourly push
-00:53:26 network coverage koeln-regbez 50_7 51_6 50_6
-00:53:46 network (coverage): 1 squares written, 0 capped, 72 ways refused (access/class/direction), 5782 turn restrictions kept, 98 via-way restrictions not encoded
-00:53:47 saved on disk - committed and pushed with the next 2-hourly push
-00:53:47 network coverage slovenia 45_14 45_15 46_14 46_15
-00:54:38 network (coverage): 2 squares written, 0 capped, 26 ways refused (access/class/direction), 2087 turn restrictions kept, 77 via-way restrictions not encoded
-00:54:39 saved on disk - committed and pushed with the next 2-hourly push
-00:54:39 network coverage midi-pyrenees 43_-1 43_0 43_1 43_2 43_3 44_1 44_2 44_3 42_1
-00:55:37 network (coverage): 1 squares written, 0 capped, 16 ways refused (access/class/direction), 2814 turn restrictions kept, 32 via-way restrictions not encoded
-00:55:37 saved on disk - committed and pushed with the next 2-hourly push
-00:55:37 network coverage plzensky 49_12 49_13
-00:56:09 network (coverage): 2 squares written, 0 capped, 13 ways refused (access/class/direction), 432 turn restrictions kept, 39 via-way restrictions not encoded
-00:56:09 saved on disk - committed and pushed with the next 2-hourly push
-00:56:09 network coverage picardie 49_1 49_2 50_1 49_3
-00:56:22 network (coverage): 2 squares written, 0 capped, 6 ways refused (access/class/direction), 1956 turn restrictions kept, 46 via-way restrictions not encoded
-00:56:23 saved on disk - committed and pushed with the next 2-hourly push
-00:56:23 network coverage belgium 51_2 51_3
-01:01:09 network (coverage): 2 squares written, 0 capped, 112 ways refused (access/class/direction), 5127 turn restrictions kept, 163 via-way restrictions not encoded
-01:01:09 saved on disk - committed and pushed with the next 2-hourly push
-01:01:09 network coverage arnsberg-regbez 51_7 51_8 50_8
-01:03:19 network (coverage): 1 squares written, 0 capped, 17 ways refused (access/class/direction), 3892 turn restrictions kept, 129 via-way restrictions not encoded
-01:03:19 saved on disk - committed and pushed with the next 2-hourly push
-01:03:19 network coverage karlovarsky 50_13 50_12
-01:03:36 network (coverage): 1 squares written, 0 capped, 16 ways refused (access/class/direction), 143 turn restrictions kept, 3 via-way restrictions not encoded
-01:03:36 saved on disk - committed and pushed with the next 2-hourly push
-01:03:36 network coverage thueringen 51_10 51_11 50_11 50_10 50_12
-01:05:01 network (coverage): 3 squares written, 0 capped, 17 ways refused (access/class/direction), 3021 turn restrictions kept, 52 via-way restrictions not encoded
-01:05:01 saved on disk - committed and pushed with the next 2-hourly push
-01:05:01 network coverage jihocesky 49_14 49_13 48_14
-01:05:34 network (coverage): 2 squares written, 0 capped, 23 ways refused (access/class/direction), 884 turn restrictions kept, 35 via-way restrictions not encoded
-01:05:34 saved on disk - committed and pushed with the next 2-hourly push
-01:05:34 network coverage noord-brabant 51_5
-01:07:23 network (coverage): 1 squares written, 0 capped, 4 ways refused (access/class/direction), 1583 turn restrictions kept, 83 via-way restrictions not encoded
-01:07:23 saved on disk - committed and pushed with the next 2-hourly push
-01:07:23 network coverage croatia 42_16 42_17 42_18 43_14 43_15 43_16 43_17 44_13 44_14 44_15 44_16 45_14 45_15 45_16 45_17 45_18 45_19 46_17 45_13 46_15 46_16 42_15
-01:08:12 network (coverage): 3 squares written, 0 capped, 155 ways refused (access/class/direction), 3634 turn restrictions kept, 42 via-way restrictions not encoded
-01:08:12 saved on disk - committed and pushed with the next 2-hourly push
-01:08:12 network coverage cataluna 40_1 40_2 41_2 41_3 42_3
-01:09:56 network (coverage): 3 squares written, 0 capped, 36 ways refused (access/class/direction), 13845 turn restrictions kept, 173 via-way restrictions not encoded
-01:09:56 saved on disk - committed and pushed with the next 2-hourly push
-01:09:56 network coverage stredocesky 49_14 50_13 50_14 50_15 49_13 49_15
-01:10:35 network (coverage): 2 squares written, 0 capped, 47 ways refused (access/class/direction), 2285 turn restrictions kept, 276 via-way restrictions not encoded
-01:10:35 saved on disk - committed and pushed with the next 2-hourly push
-01:10:35 network coverage sachsen 50_13 50_14 51_12 51_13 51_14 50_12
-01:12:14 network (coverage): 1 squares written, 0 capped, 52 ways refused (access/class/direction), 4653 turn restrictions kept, 125 via-way restrictions not encoded
-01:12:15 saved on disk - committed and pushed with the next 2-hourly push
-01:12:15 network coverage zeeland 51_4 51_3
-01:12:29 network (coverage): 2 squares written, 0 capped, 33 ways refused (access/class/direction), 744 turn restrictions kept, 20 via-way restrictions not encoded
-01:12:30 saved on disk - committed and pushed with the next 2-hourly push
-01:12:30 network coverage gelderland 51_6 52_5 52_6 51_5
-01:13:26 network (coverage): 1 squares written, 0 capped, 5 ways refused (access/class/direction), 1793 turn restrictions kept, 106 via-way restrictions not encoded
-01:13:27 saved on disk - committed and pushed with the next 2-hourly push
-01:13:27 network coverage vysocina 49_16 49_15
-01:13:45 network (coverage): 1 squares written, 0 capped, 1 ways refused (access/class/direction), 572 turn restrictions kept, 66 via-way restrictions not encoded
-01:13:45 saved on disk - committed and pushed with the next 2-hourly push
-01:13:45 network coverage zuid-holland 52_3 52_4 51_4 51_3
-01:14:47 network (coverage): 2 squares written, 0 capped, 17 ways refused (access/class/direction), 2441 turn restrictions kept, 149 via-way restrictions not encoded
-01:14:47 saved on disk - committed and pushed with the next 2-hourly push
-01:14:47 network coverage jihomoravsky 49_16 49_17 48_17
-01:15:14 network (coverage): 1 squares written, 0 capped, 22 ways refused (access/class/direction), 1111 turn restrictions kept, 58 via-way restrictions not encoded
-01:15:15 saved on disk - committed and pushed with the next 2-hourly push
-01:15:15 network coverage niedersachsen 51_9 51_10 52_6 52_7 52_8 52_9 52_10 53_6 53_7 53_8 53_9 53_10 53_11 54_7
-01:17:46 network (coverage): 0 squares written, 0 capped, 90 ways refused (access/class/direction), 10945 turn restrictions kept, 169 via-way restrictions not encoded
-01:17:46 saved on disk - committed and pushed with the next 2-hourly push
-01:17:46 network coverage pardubicky 49_16 50_16 49_15
-01:17:57 network (coverage): 1 squares written, 0 capped, 25 ways refused (access/class/direction), 793 turn restrictions kept, 91 via-way restrictions not encoded
-01:17:57 saved on disk - committed and pushed with the next 2-hourly push
-01:17:57 network coverage navarra 42_-3 43_-2 42_-2
-01:18:08 network (coverage): 1 squares written, 0 capped, 0 ways refused (access/class/direction), 970 turn restrictions kept, 14 via-way restrictions not encoded
-01:18:08 saved on disk - committed and pushed with the next 2-hourly push
-01:18:08 network coverage islas-baleares 38_0 38_1 38_2 38_3 39_0 39_1 39_2 39_3 39_4 40_2 40_3 40_4
-01:18:17 network (coverage): 0 squares written, 0 capped, 0 ways refused (access/class/direction), 1634 turn restrictions kept, 5 via-way restrictions not encoded
-01:18:18 saved on disk - committed and pushed with the next 2-hourly push
-01:18:18 network coverage sud 41_18 39_16 40_14 39_18 40_18 40_17 42_14 41_16 40_13 39_15 38_16 41_17 38_17 39_17 42_15 37_16
-01:20:14 network (coverage): 14 squares written, 0 capped, 165 ways refused (access/class/direction), 24809 turn restrictions kept, 1149 via-way restrictions not encoded
-01:20:15 saved on disk - committed and pushed with the next 2-hourly push
-01:20:15 network coverage isole 35_11 35_13 36_13 37_11 38_7 38_10 38_11 39_7 39_10 39_11 39_12 39_13 39_14 40_7 40_10 40_11 41_7 41_10 40_12 38_15 39_15 37_15 39_9 41_9 40_8 36_14 36_15 38_14 38_13 37_12 38_12 39_8 41_8 37_13 38_8 38_9 36_11 36_12 35_12
-01:20:38 network (coverage): 16 squares written, 0 capped, 137 ways refused (access/class/direction), 12058 turn restrictions kept, 166 via-way restrictions not encoded
-01:20:38 saved on disk - committed and pushed with the next 2-hourly push
-01:20:38 network coverage hungary 45_17 45_18 46_17 46_18 46_19 46_20 46_21 47_18 47_19 47_20 47_21 47_22 48_19 48_20 48_21 48_22 47_16 47_17 46_16
-01:21:09 network (coverage): 3 squares written, 0 capped, 69 ways refused (access/class/direction), 13526 turn restrictions kept, 232 via-way restrictions not encoded
-01:21:09 saved on disk - committed and pushed with the next 2-hourly push
-01:21:09 network coverage guernsey-jersey 49_-4 49_-3 49_-2
-01:21:12 network (coverage): 0 squares written, 0 capped, 1 ways refused (access/class/direction), 37 turn restrictions kept, 4 via-way restrictions not encoded
-01:21:12 saved on disk - committed and pushed with the next 2-hourly push
-01:21:12 network coverage bretagne 47_-6 47_-5 47_-4 47_-3 47_-2 48_-6 48_-5 48_-4 48_-3 48_-2 49_-4 49_-3
-01:22:57 network (coverage): 0 squares written, 0 capped, 14 ways refused (access/class/direction), 5577 turn restrictions kept, 69 via-way restrictions not encoded
-01:22:57 saved on disk - committed and pushed with the next 2-hourly push
-01:22:57 network coverage montenegro 41_18 41_19 42_18 42_19 42_20 43_18 43_19
-01:23:03 network (coverage): 0 squares written, 0 capped, 19 ways refused (access/class/direction), 283 turn restrictions kept, 36 via-way restrictions not encoded
-01:23:03 saved on disk - committed and pushed with the next 2-hourly push
-01:23:03 network coverage castilla-y-leon 40_-7 40_-6 40_-5 41_-7 41_-6 41_-5 41_-4 42_-7 42_-6 42_-5 42_-4 43_-5 41_-3
-01:24:45 network (coverage): 1 squares written, 0 capped, 28 ways refused (access/class/direction), 14437 turn restrictions kept, 170 via-way restrictions not encoded
-01:24:46 saved on disk - committed and pushed with the next 2-hourly push
-01:24:46 network coverage cornwall 49_-7 49_-6 50_-7 50_-6 50_-5
-01:24:51 network (coverage): 0 squares written, 0 capped, 5 ways refused (access/class/direction), 118 turn restrictions kept, 5 via-way restrictions not encoded
-01:24:51 saved on disk - committed and pushed with the next 2-hourly push
-01:24:51 network coverage north-yorkshire 53_-2 54_-1 54_-3 54_-2
-01:25:26 network (coverage): 2 squares written, 0 capped, 12 ways refused (access/class/direction), 417 turn restrictions kept, 40 via-way restrictions not encoded
-01:25:27 saved on disk - committed and pushed with the next 2-hourly push
-01:25:27 network coverage pomorskie 53_17 53_18 53_19 54_16 54_17 54_18 54_19
-01:25:38 network (coverage): 1 squares written, 0 capped, 102 ways refused (access/class/direction), 1449 turn restrictions kept, 114 via-way restrictions not encoded
-01:25:38 saved on disk - committed and pushed with the next 2-hourly push
-01:25:38 network coverage malta 35_14 36_14
-01:25:43 network (coverage): 1 squares written, 0 capped, 12 ways refused (access/class/direction), 245 turn restrictions kept, 5 via-way restrictions not encoded
-01:25:43 saved on disk - committed and pushed with the next 2-hourly push
-01:25:43 network coverage durham 54_-2
-01:25:48 network (coverage): 1 squares written, 0 capped, 1 ways refused (access/class/direction), 221 turn restrictions kept, 31 via-way restrictions not encoded
-01:25:48 saved on disk - committed and pushed with the next 2-hourly push
-01:25:48 network coverage tyne-and-wear 54_-2
-01:25:52 network (coverage): 1 squares written, 0 capped, 18 ways refused (access/class/direction), 397 turn restrictions kept, 61 via-way restrictions not encoded
-01:25:52 saved on disk - committed and pushed with the next 2-hourly push
-01:25:52 network coverage northumberland 55_-2 55_-3
-01:26:01 network (coverage): 1 squares written, 0 capped, 4 ways refused (access/class/direction), 52 turn restrictions kept, 9 via-way restrictions not encoded
-01:26:02 saved on disk - committed and pushed with the next 2-hourly push
-01:26:02 network coverage isle-of-man 53_-5 53_-4 54_-5
-01:26:05 network (coverage): 0 squares written, 0 capped, 2 ways refused (access/class/direction), 18 turn restrictions kept, 0 via-way restrictions not encoded
-01:26:06 saved on disk - committed and pushed with the next 2-hourly push
-01:26:06 network coverage tunisia 35_8 35_9 35_10 35_11 36_8 36_9 36_10 37_8 37_9 37_10 37_11 36_11
-01:26:34 network (coverage): 1 squares written, 0 capped, 7 ways refused (access/class/direction), 378 turn restrictions kept, 20 via-way restrictions not encoded
-01:26:34 saved on disk - committed and pushed with the next 2-hourly push
-01:26:34 network coverage andalucia 36_-8 36_-7 36_-6 36_-5 36_-4 36_-3 36_-2 37_-8 37_-7 37_-6 37_-5 37_-4 37_-3 37_-2 38_-7 38_-6 38_-5 38_-4 38_-3
-01:29:09 network (coverage): 0 squares written, 0 capped, 153 ways refused (access/class/direction), 14157 turn restrictions kept, 75 via-way restrictions not encoded
-01:29:09 saved on disk - committed and pushed with the next 2-hourly push
-01:29:09 network coverage podlaskie 52_22 52_23 53_21 53_22 53_23 54_23 54_22
-01:29:22 network (coverage): 1 squares written, 0 capped, 57 ways refused (access/class/direction), 677 turn restrictions kept, 75 via-way restrictions not encoded
-01:29:22 saved on disk - committed and pushed with the next 2-hourly push
-01:29:22 network coverage kaliningrad 55_19 55_20
-01:29:38 network (coverage): 1 squares written, 0 capped, 29 ways refused (access/class/direction), 2932 turn restrictions kept, 55 via-way restrictions not encoded
-01:29:38 saved on disk - committed and pushed with the next 2-hourly push
-01:29:38 network coverage bulgaria 41_23 41_24 41_25 41_26 42_22 42_23 42_24 42_25 42_26 42_27 42_28 43_22 43_23 43_24 43_25 43_26 43_27 43_28
-01:29:57 network (coverage): 0 squares written, 0 capped, 57 ways refused (access/class/direction), 8696 turn restrictions kept, 1359 via-way restrictions not encoded
-01:29:57 saved on disk - committed and pushed with the next 2-hourly push
-01:29:57 network coverage lithuania 54_23 54_24 54_25 55_23 55_24 55_25 55_26 56_21 56_22 56_23 56_24 56_25 55_21 55_20 55_22
-01:32:45 network (coverage): 3 squares written, 0 capped, 127 ways refused (access/class/direction), 4807 turn restrictions kept, 36 via-way restrictions not encoded
-01:32:46 saved on disk - committed and pushed with the next 2-hourly push
-01:32:46 network coverage latvia 55_26 55_27 56_19 56_20 56_21 56_22 56_23 56_24 56_25 56_26 57_20 57_21 57_22 57_23 57_24 57_25 57_26 57_27 56_27
-01:34:22 network (coverage): 2 squares written, 0 capped, 118 ways refused (access/class/direction), 3935 turn restrictions kept, 18 via-way restrictions not encoded
-01:34:22 saved on disk - committed and pushed with the next 2-hourly push
-01:34:22 network coverage belarus 51_23 51_24 51_26 51_27 51_28 51_29 51_30 52_23 52_24 52_25 52_26 52_27 52_28 52_29 52_30 52_31 53_23 53_24 53_25 53_26 53_27 53_28 53_29 53_30 53_31 54_24 54_25 54_26 54_27 54_28 54_29 54_30 54_31 55_26 55_27 55_30 55_29 55_28
-01:35:54 network (coverage): 3 squares written, 0 capped, 408 ways refused (access/class/direction), 7307 turn restrictions kept, 43 via-way restrictions not encoded
-01:35:54 saved on disk - committed and pushed with the next 2-hourly push
-01:35:54 network coverage ukraine 44_30 44_31 45_28 45_29 45_30 45_31 46_29 46_30 46_31 47_24 47_25 47_29 47_30 47_31 48_22 48_23 48_24 48_25 48_26 48_27 48_28 48_29 48_30 48_31 49_22 49_23 49_24 49_25 49_26 49_27 49_28 49_29 49_30 49_31 50_23 50_24 50_25 50_26 50_27 50_28 50_29 50_30 50_31 51_23 51_24 51_25 51_26 51_27 51_28 51_29 51_30 51_31
-01:38:10 network (coverage): 49 squares written, 0 capped, 729 ways refused (access/class/direction), 27623 turn restrictions kept, 110 via-way restrictions not encoded
-01:38:10 saved on disk - committed and pushed with the next 2-hourly push
-01:38:10 network coverage estonia 57_21 57_26 58_21 58_22 58_23 58_24 58_25 58_26 59_21 59_22 59_23 59_24 59_25 59_26 57_27 58_27 59_27
-01:38:42 network (coverage): 3 squares written, 0 capped, 12 ways refused (access/class/direction), 1270 turn restrictions kept, 7 via-way restrictions not encoded
-01:38:43 saved on disk - committed and pushed with the next 2-hourly push
-01:38:43 network coverage trondelag 62_9 62_10 62_11 63_7 63_8 63_9 63_10 63_11 63_12 64_7 64_8 64_9 64_10 64_11 64_12 64_13 65_8 65_9 65_10 65_11
-01:39:22 network (coverage): 0 squares written, 0 capped, 8 ways refused (access/class/direction), 101 turn restrictions kept, 3 via-way restrictions not encoded
-01:39:23 saved on disk - committed and pushed with the next 2-hourly push
-01:39:23 network coverage faroe-islands 61_-9 61_-8 61_-7 61_-6 62_-9 62_-8 62_-7 62_-6
-01:39:27 network (coverage): 0 squares written, 0 capped, 0 ways refused (access/class/direction), 46 turn restrictions kept, 2 via-way restrictions not encoded
-01:39:27 saved on disk - committed and pushed with the next 2-hourly push
-01:39:27 network coverage turkey 35_29 35_30 35_31 36_27 36_28 36_29 36_30 36_31 37_27 37_28 37_29 37_30 37_31 38_26 38_27 38_28 38_29 38_30 38_31 39_26 39_27 39_28 39_29 39_30 39_31 40_25 40_26 40_27 40_28 40_29 40_30 40_31 41_26 41_27 41_28 41_29 41_30 41_31 42_29 42_30 42_31
-01:41:14 network (coverage): 34 squares written, 0 capped, 221 ways refused (access/class/direction), 5154 turn restrictions kept, 1117 via-way restrictions not encoded
-01:41:15 saved on disk - committed and pushed with the next 2-hourly push
-01:41:15 network coverage morocco 35_-8 35_-7 35_-6 35_-5 35_-4 35_-3
-01:42:24 network (coverage): 0 squares written, 0 capped, 65 ways refused (access/class/direction), 1042 turn restrictions kept, 42 via-way restrictions not encoded
-01:42:24 saved on disk - committed and pushed with the next 2-hourly push
-01:42:24 network coverage finland 59_19 59_20 59_21 59_22 59_23 59_24 60_19 60_20 60_21 60_22 60_23 60_24 60_25 60_26 61_19 61_20 61_21 61_22 61_23 61_24 61_25 61_26 61_27 62_19 62_20 62_21 62_22 62_23 62_24 62_25 62_26 62_27 62_28 62_29 63_20 63_21 63_22 63_23 63_24 63_25 63_26 63_27 63_28 64_22 64_23 64_24 64_25 64_26 64_27 64_28 65_23 65_24 65_25 65_26 65_27 65_28 66_23 66_24 66_25 66_26 66_27 67_23 67_24 67_25 67_26 67_27 67_28 68_21 68_22 68_23 68_24 68_25 68_26 68_27 69_21 69_25 69_26 69_27 69_29 60_27 61_29 62_30 65_29 66_29 68_28 64_29 63_30 67_29 66_28 61_28 63_29 69_28
-01:44:24 network: size cap (318.0 MB) - 60_25 left out
-01:44:24 network: size cap (318.0 MB) - 60_27 left out
-01:44:24 network: size cap (318.0 MB) - 60_26 left out
-01:44:24 network: size cap (318.0 MB) - 61_28 left out
-01:44:24 network: size cap (318.0 MB) - 60_24 left out
-01:44:24 network: size cap (318.0 MB) - 60_23 left out
-01:44:24 network: size cap (318.0 MB) - 60_22 left out
-01:44:24 network: size cap (318.0 MB) - 69_29 left out
-01:44:24 network: size cap (318.0 MB) - 69_27 left out
-01:44:24 network: size cap (318.0 MB) - 61_23 left out
-01:44:24 network: size cap (318.0 MB) - 63_23 left out
-01:44:24 network: size cap (318.0 MB) - 62_21 left out
-01:44:24 network: size cap (318.0 MB) - 61_22 left out
-01:44:24 network: size cap (318.0 MB) - 61_27 left out
-01:44:24 network: size cap (318.0 MB) - 61_26 left out
-01:44:24 network: size cap (318.0 MB) - 61_21 left out
-01:44:24 network: size cap (318.0 MB) - 63_22 left out
-01:44:24 network: size cap (318.0 MB) - 63_21 left out
-01:44:24 network: size cap (318.0 MB) - 60_21 left out
-01:44:24 network: size cap (318.0 MB) - 66_27 left out
-01:44:24 network: size cap (318.0 MB) - 66_26 left out
-01:44:24 network: size cap (318.0 MB) - 63_25 left out
-01:44:24 network: size cap (318.0 MB) - 61_25 left out
-01:44:24 network: size cap (318.0 MB) - 61_24 left out
-01:44:24 network: size cap (318.0 MB) - 62_25 left out
-01:44:24 network: size cap (318.0 MB) - 62_22 left out
-01:44:24 network: size cap (318.0 MB) - 62_26 left out
-01:44:24 network: size cap (318.0 MB) - 68_27 left out
-01:44:24 network: size cap (318.0 MB) - 65_24 left out
-01:44:24 network: size cap (318.0 MB) - 65_25 left out
-01:44:24 network: size cap (318.0 MB) - 64_25 left out
-01:44:24 network: size cap (318.0 MB) - 69_28 left out
-01:44:24 network: size cap (318.0 MB) - 68_28 left out
-01:44:24 network: size cap (318.0 MB) - 64_28 left out
-01:44:24 network: size cap (318.0 MB) - 67_23 left out
-01:44:24 network: size cap (318.0 MB) - 67_24 left out
-01:44:24 network: size cap (318.0 MB) - 66_25 left out
-01:44:24 network: size cap (318.0 MB) - 68_26 left out
-01:44:24 network: size cap (318.0 MB) - 63_24 left out
-01:44:24 network: size cap (318.0 MB) - 67_26 left out
-01:44:24 network: size cap (318.0 MB) - 67_27 left out
-01:44:24 network: size cap (318.0 MB) - 64_23 left out
-01:44:24 network: size cap (318.0 MB) - 61_29 left out
-01:44:24 network: size cap (318.0 MB) - 62_23 left out
-01:44:24 network: size cap (318.0 MB) - 62_27 left out
-01:44:24 network: size cap (318.0 MB) - 63_28 left out
-01:44:24 network: size cap (318.0 MB) - 66_23 left out
-01:44:24 network: size cap (318.0 MB) - 68_23 left out
-01:44:24 network: size cap (318.0 MB) - 62_24 left out
-01:44:24 network: size cap (318.0 MB) - 64_26 left out
-01:44:24 network: size cap (318.0 MB) - 62_28 left out
-01:44:24 network: size cap (318.0 MB) - 62_29 left out
-01:44:24 network: size cap (318.0 MB) - 63_27 left out
-01:44:24 network: size cap (318.0 MB) - 63_26 left out
-01:44:24 network: size cap (318.0 MB) - 65_29 left out
-01:44:24 network: size cap (318.0 MB) - 66_29 left out
-01:44:24 network: size cap (318.0 MB) - 66_28 left out
-01:44:24 network: size cap (318.0 MB) - 63_29 left out
-01:44:24 network: size cap (318.0 MB) - 64_27 left out
-01:44:24 network: size cap (318.0 MB) - 68_22 left out
-01:44:24 network: size cap (318.0 MB) - 59_23 left out
-01:44:24 network: size cap (318.0 MB) - 68_24 left out
-01:44:24 network: size cap (318.0 MB) - 62_30 left out
-01:44:24 network: size cap (318.0 MB) - 64_24 left out
-01:44:24 network: size cap (318.0 MB) - 63_30 left out
-01:44:24 network: size cap (318.0 MB) - 67_25 left out
-01:44:24 network: size cap (318.0 MB) - 65_28 left out
-01:44:24 network: size cap (318.0 MB) - 65_27 left out
-01:44:24 network: size cap (318.0 MB) - 65_26 left out
-01:44:24 network: size cap (318.0 MB) - 64_29 left out
-01:44:24 network: size cap (318.0 MB) - 60_19 left out
-01:44:24 network: size cap (318.0 MB) - 60_20 left out
-01:44:24 network: size cap (318.0 MB) - 67_28 left out
-01:44:24 network: size cap (318.0 MB) - 66_24 left out
-01:44:24 network: size cap (318.0 MB) - 68_21 left out
-01:44:24 network: size cap (318.0 MB) - 59_22 left out
-01:44:24 network: size cap (318.0 MB) - 68_25 left out
-01:44:24 network: size cap (318.0 MB) - 67_29 left out
-01:44:24 network (coverage): 2 squares written, 78 capped, 237 ways refused (access/class/direction), 3252 turn restrictions kept, 130 via-way restrictions not encoded
-01:44:24 saved on disk - committed and pushed with the next 2-hourly push
-01:44:24 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
-01:44:29 network coverage INCOMPLETE - the rides follow {"regionsWanted":185,"untouched":0,"squaresCovered":608,"complete":false,"done":146,"empty":0,"retry":0,"failed":0,"capped":39}
-01:44:29 0 router builds planned (0 single regions, 0 border crossings), 0 rides not yet done, 0 rides fit no region
-01:44:29 second pass: 0 rides without a stored road - routed in small boxes cut from their region
+08:31:15 rides in the catalogue: 9145
+08:31:15 reading the Geofabrik region index
+08:31:18 road job: release list not available
+08:31:18 network coverage: site 920.7 MB of 944 MB, road files 318.0 MB - road-file budget this run 341.3 MB
+08:31:18 network coverage: earlier state carried over (size cap now the site budget 
+08:31:18 network coverage: 40 regions left out at the size cap are worked again (budget 341.3 MB, last cap 0.0 MB)
+08:31:20 network coverage: nord-ovest opened again for 43_9 (r92: Rhone-Alpes size limit / border squares)
+08:31:20 network coverage: nord-est opened again for 44_13 (r92: Rhone-Alpes size limit / border squares)
+08:31:20 network coverage: ukraine opened again for 44_30 44_31 45_31 (r92: Rhone-Alpes size limit / border squares)
+08:31:20 network coverage: turkey opened again for 35_29 35_30 35_31 40_25 42_29 42_30 42_31 (r92: Rhone-Alpes size limit / border squares)
+08:31:20 network coverage: nord-norge opened again for 65_10 66_9 66_10 66_11 67_9 67_10 67_11 68_9 68_10 68_11 68_12 68_20 68_24 68_25 69_8 69_9 69_10 69_11 69_12 69_13 69_14 70_8 70_9 70_10 70_11 70_12 70_13 70_14 70_15 70_16 70_17 71_8 71_9 71_10 71_11 71_12 71_13 71_14 71_15 71_16 71_17 71_18 71_19 71_20 71_21 71_22 71_24 71_26 71_29 71_30 71_31 69_30 69_29 69_28 (r92: Rhone-Alpes size limit / border squares)
+08:31:20 network coverage: franche-comte border squares worked again (r93): 47_6 46_6 46_5
+08:31:20 network coverage: rhone-alpes border squares worked again (r93): 46_6 46_5 45_6
+08:31:20 network coverage: alsace border squares worked again (r93): 47_7 48_7
+08:31:20 network coverage: provence-alpes-cote-d-azur border squares worked again (r93): 44_6 43_7
+08:31:20 network coverage: bourgogne border squares worked again (r93): 46_5
+08:31:20 network coverage: lorraine border squares worked again (r93): 47_6 49_5
+08:31:20 network coverage: champagne-ardenne border squares worked again (r93): 49_4 49_3
+08:31:20 network coverage: corse border squares worked again (r93): 41_9 41_8
+08:31:20 network coverage: rheinland-pfalz border squares worked again (r93): 50_6 49_8
+08:31:20 network coverage: languedoc-roussillon border squares worked again (r93): 42_2 42_3
+08:31:20 network coverage: hessen border squares worked again (r93): 50_9 50_8 49_8
+08:31:20 network coverage: centro border squares worked again (r93): 41_12 43_10 42_10 43_13 43_9 40_12 40_13
+08:31:20 network coverage: koeln-regbez border squares worked again (r93): 50_6
+08:31:20 network coverage: slovenia border squares worked again (r93): 46_14 46_15
+08:31:20 network coverage: midi-pyrenees border squares worked again (r93): 42_1
+08:31:20 network coverage: plzensky border squares worked again (r93): 49_12 49_13
+08:31:20 network coverage: picardie border squares worked again (r93): 50_1 49_3
+08:31:20 network coverage: belgium border squares worked again (r93): 51_2 51_3
+08:31:20 network coverage: arnsberg-regbez border squares worked again (r93): 50_8
+08:31:20 network coverage: karlovarsky border squares worked again (r93): 50_12
+08:31:20 network coverage: thueringen border squares worked again (r93): 50_11 50_10 50_12
+08:31:20 network coverage: jihocesky border squares worked again (r93): 49_13 48_14
+08:31:20 network coverage: noord-brabant border squares worked again (r93): 51_5
+08:31:20 network coverage: croatia border squares worked again (r93): 45_13 46_15 46_16 42_15
+08:31:20 network coverage: cataluna border squares worked again (r93): 41_2 41_3 42_3
+08:31:20 network coverage: stredocesky border squares worked again (r93): 49_13 49_15
+08:31:20 network coverage: sachsen border squares worked again (r93): 50_12
+08:31:20 network coverage: zeeland border squares worked again (r93): 51_4 51_3
+08:31:20 network coverage: gelderland border squares worked again (r93): 51_5
+08:31:20 network coverage: vysocina border squares worked again (r93): 49_15
+08:31:20 network coverage: zuid-holland border squares worked again (r93): 51_4 51_3
+08:31:20 network coverage: jihomoravsky border squares worked again (r93): 48_17
+08:31:20 network coverage: pardubicky border squares worked again (r93): 49_15
+08:31:20 network coverage: navarra border squares worked again (r93): 42_-2
+08:31:20 network coverage: sud border squares worked again (r93): 39_16 40_14 39_18 40_18 40_17 42_14 41_16 40_13 39_15 38_16 41_17 38_17 39_17 42_15 37_16
+08:31:20 network coverage: isole border squares worked again (r93): 40_12 38_15 39_15 37_15 39_9 41_9 40_8 36_14 36_15 38_14 38_13 37_12 38_12 39_8 41_8 37_13 38_8 38_9 36_11 36_12 35_12
+08:31:20 network coverage: hungary border squares worked again (r93): 47_16 47_17 46_16
+08:31:20 network coverage: castilla-y-leon border squares worked again (r93): 41_-3
+08:31:20 network coverage: north-yorkshire border squares worked again (r93): 54_-3 54_-2
+08:31:20 network coverage: pomorskie border squares worked again (r93): 54_19
+08:31:20 network coverage: malta border squares worked again (r93): 36_14
+08:31:20 network coverage: durham border squares worked again (r93): 54_-2
+08:31:20 network coverage: tyne-and-wear border squares worked again (r93): 54_-2
+08:31:20 network coverage: northumberland border squares worked again (r93): 55_-3
+08:31:20 network coverage: tunisia border squares worked again (r93): 36_11
+08:31:20 network coverage: podlaskie border squares worked again (r93): 54_22
+08:31:20 network coverage: kaliningrad border squares worked again (r93): 55_20
+08:31:20 network coverage: lithuania border squares worked again (r93): 55_21 55_20 55_22
+08:31:20 network coverage: latvia border squares worked again (r93): 57_27 56_27
+08:31:20 network coverage: belarus border squares worked again (r93): 55_30 55_29 55_28
+08:31:20 network coverage: estonia border squares worked again (r93): 57_27 58_27 59_27
+08:31:20 network coverage: 51 regions reopened for their border squares
+08:31:20 network coverage nord-ovest 44_9 44_8 43_8 43_9
+08:37:23 network (coverage): 0 squares written, 0 capped, 187 ways refused (access/class/direction), 23855 turn restrictions kept, 1295 via-way restrictions not encoded
