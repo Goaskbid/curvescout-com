@@ -1,121 +1,26 @@
-08:31:15 rides in the catalogue: 9145
-08:31:15 reading the Geofabrik region index
-08:31:18 road job: release list not available
-08:31:18 network coverage: site 920.7 MB of 944 MB, road files 318.0 MB - road-file budget this run 341.3 MB
-08:31:18 network coverage: earlier state carried over (size cap now the site budget 
-08:31:18 network coverage: 40 regions left out at the size cap are worked again (budget 341.3 MB, last cap 0.0 MB)
-08:31:20 network coverage: nord-ovest opened again for 43_9 (r92: Rhone-Alpes size limit / border squares)
-08:31:20 network coverage: nord-est opened again for 44_13 (r92: Rhone-Alpes size limit / border squares)
-08:31:20 network coverage: ukraine opened again for 44_30 44_31 45_31 (r92: Rhone-Alpes size limit / border squares)
-08:31:20 network coverage: turkey opened again for 35_29 35_30 35_31 40_25 42_29 42_30 42_31 (r92: Rhone-Alpes size limit / border squares)
-08:31:20 network coverage: nord-norge opened again for 65_10 66_9 66_10 66_11 67_9 67_10 67_11 68_9 68_10 68_11 68_12 68_20 68_24 68_25 69_8 69_9 69_10 69_11 69_12 69_13 69_14 70_8 70_9 70_10 70_11 70_12 70_13 70_14 70_15 70_16 70_17 71_8 71_9 71_10 71_11 71_12 71_13 71_14 71_15 71_16 71_17 71_18 71_19 71_20 71_21 71_22 71_24 71_26 71_29 71_30 71_31 69_30 69_29 69_28 (r92: Rhone-Alpes size limit / border squares)
-08:31:20 network coverage: franche-comte border squares worked again (r93): 47_6 46_6 46_5
-08:31:20 network coverage: rhone-alpes border squares worked again (r93): 46_6 46_5 45_6
-08:31:20 network coverage: alsace border squares worked again (r93): 47_7 48_7
-08:31:20 network coverage: provence-alpes-cote-d-azur border squares worked again (r93): 44_6 43_7
-08:31:20 network coverage: bourgogne border squares worked again (r93): 46_5
-08:31:20 network coverage: lorraine border squares worked again (r93): 47_6 49_5
-08:31:20 network coverage: champagne-ardenne border squares worked again (r93): 49_4 49_3
-08:31:20 network coverage: corse border squares worked again (r93): 41_9 41_8
-08:31:20 network coverage: rheinland-pfalz border squares worked again (r93): 50_6 49_8
-08:31:20 network coverage: languedoc-roussillon border squares worked again (r93): 42_2 42_3
-08:31:20 network coverage: hessen border squares worked again (r93): 50_9 50_8 49_8
-08:31:20 network coverage: centro border squares worked again (r93): 41_12 43_10 42_10 43_13 43_9 40_12 40_13
-08:31:20 network coverage: koeln-regbez border squares worked again (r93): 50_6
-08:31:20 network coverage: slovenia border squares worked again (r93): 46_14 46_15
-08:31:20 network coverage: midi-pyrenees border squares worked again (r93): 42_1
-08:31:20 network coverage: plzensky border squares worked again (r93): 49_12 49_13
-08:31:20 network coverage: picardie border squares worked again (r93): 50_1 49_3
-08:31:20 network coverage: belgium border squares worked again (r93): 51_2 51_3
-08:31:20 network coverage: arnsberg-regbez border squares worked again (r93): 50_8
-08:31:20 network coverage: karlovarsky border squares worked again (r93): 50_12
-08:31:20 network coverage: thueringen border squares worked again (r93): 50_11 50_10 50_12
-08:31:20 network coverage: jihocesky border squares worked again (r93): 49_13 48_14
-08:31:20 network coverage: noord-brabant border squares worked again (r93): 51_5
-08:31:20 network coverage: croatia border squares worked again (r93): 45_13 46_15 46_16 42_15
-08:31:20 network coverage: cataluna border squares worked again (r93): 41_2 41_3 42_3
-08:31:20 network coverage: stredocesky border squares worked again (r93): 49_13 49_15
-08:31:20 network coverage: sachsen border squares worked again (r93): 50_12
-08:31:20 network coverage: zeeland border squares worked again (r93): 51_4 51_3
-08:31:20 network coverage: gelderland border squares worked again (r93): 51_5
-08:31:20 network coverage: vysocina border squares worked again (r93): 49_15
-08:31:20 network coverage: zuid-holland border squares worked again (r93): 51_4 51_3
-08:31:20 network coverage: jihomoravsky border squares worked again (r93): 48_17
-08:31:20 network coverage: pardubicky border squares worked again (r93): 49_15
-08:31:20 network coverage: navarra border squares worked again (r93): 42_-2
-08:31:20 network coverage: sud border squares worked again (r93): 39_16 40_14 39_18 40_18 40_17 42_14 41_16 40_13 39_15 38_16 41_17 38_17 39_17 42_15 37_16
-08:31:20 network coverage: isole border squares worked again (r93): 40_12 38_15 39_15 37_15 39_9 41_9 40_8 36_14 36_15 38_14 38_13 37_12 38_12 39_8 41_8 37_13 38_8 38_9 36_11 36_12 35_12
-08:31:20 network coverage: hungary border squares worked again (r93): 47_16 47_17 46_16
-08:31:20 network coverage: castilla-y-leon border squares worked again (r93): 41_-3
-08:31:20 network coverage: north-yorkshire border squares worked again (r93): 54_-3 54_-2
-08:31:20 network coverage: pomorskie border squares worked again (r93): 54_19
-08:31:20 network coverage: malta border squares worked again (r93): 36_14
-08:31:20 network coverage: durham border squares worked again (r93): 54_-2
-08:31:20 network coverage: tyne-and-wear border squares worked again (r93): 54_-2
-08:31:20 network coverage: northumberland border squares worked again (r93): 55_-3
-08:31:20 network coverage: tunisia border squares worked again (r93): 36_11
-08:31:20 network coverage: podlaskie border squares worked again (r93): 54_22
-08:31:20 network coverage: kaliningrad border squares worked again (r93): 55_20
-08:31:20 network coverage: lithuania border squares worked again (r93): 55_21 55_20 55_22
-08:31:20 network coverage: latvia border squares worked again (r93): 57_27 56_27
-08:31:20 network coverage: belarus border squares worked again (r93): 55_30 55_29 55_28
-08:31:20 network coverage: estonia border squares worked again (r93): 57_27 58_27 59_27
-08:31:20 network coverage: 51 regions reopened for their border squares
-08:31:20 network coverage nord-ovest 44_9 44_8 43_8 43_9
-08:37:23 network (coverage): 0 squares written, 0 capped, 187 ways refused (access/class/direction), 23855 turn restrictions kept, 1295 via-way restrictions not encoded
-08:37:27 network coverage franche-comte 47_5 47_6 46_6 46_5
-08:38:23 network (coverage): 3 squares written, 0 capped, 0 ways refused (access/class/direction), 1025 turn restrictions kept, 9 via-way restrictions not encoded
-08:38:24 saved on disk - committed and pushed with the next 2-hourly push
-08:38:24 network coverage rhone-alpes 44_4 44_5 45_3 45_4 45_5 46_3 46_4 46_6 46_5 45_6
-08:44:32 network (coverage): 3 squares written, 0 capped, 40 ways refused (access/class/direction), 5560 turn restrictions kept, 127 via-way restrictions not encoded
-08:44:32 saved on disk - committed and pushed with the next 2-hourly push
-08:44:32 network coverage alsace 47_7 48_7
-08:45:54 network (coverage): 2 squares written, 0 capped, 11 ways refused (access/class/direction), 1211 turn restrictions kept, 50 via-way restrictions not encoded
-08:45:55 saved on disk - committed and pushed with the next 2-hourly push
-08:45:55 network coverage nord-est 44_13 45_12 44_12
-08:50:50 network (coverage): 0 squares written, 0 capped, 131 ways refused (access/class/direction), 23621 turn restrictions kept, 933 via-way restrictions not encoded
-08:50:51 saved on disk - committed and pushed with the next 2-hourly push
-08:50:51 network coverage provence-alpes-cote-d-azur 42_5 42_6 43_4 43_5 43_6 44_4 44_5 44_6 43_7
-08:54:55 network (coverage): 2 squares written, 0 capped, 41 ways refused (access/class/direction), 2796 turn restrictions kept, 50 via-way restrictions not encoded
-08:54:55 saved on disk - committed and pushed with the next 2-hourly push
-08:54:55 network coverage bourgogne 46_3 46_4 47_3 47_4 47_5 48_3 46_5
-08:56:22 network (coverage): 1 squares written, 0 capped, 8 ways refused (access/class/direction), 1721 turn restrictions kept, 50 via-way restrictions not encoded
-08:56:22 saved on disk - committed and pushed with the next 2-hourly push
-08:56:22 network coverage lorraine 48_5 48_6 49_6 49_7 47_6 49_5
-08:58:03 network (coverage): 2 squares written, 0 capped, 15 ways refused (access/class/direction), 2843 turn restrictions kept, 61 via-way restrictions not encoded
-08:58:03 saved on disk - committed and pushed with the next 2-hourly push
-08:58:03 network coverage champagne-ardenne 47_5 48_3 48_4 48_5 49_4 49_3
-08:59:04 network (coverage): 2 squares written, 0 capped, 3 ways refused (access/class/direction), 1659 turn restrictions kept, 51 via-way restrictions not encoded
-08:59:05 saved on disk - committed and pushed with the next 2-hourly push
-08:59:05 network coverage corse 42_8 42_9 41_9 41_8
-08:59:17 network (coverage): 2 squares written, 0 capped, 1 ways refused (access/class/direction), 209 turn restrictions kept, 0 via-way restrictions not encoded
-08:59:17 saved on disk - committed and pushed with the next 2-hourly push
-08:59:17 network coverage rheinland-pfalz 49_6 49_7 50_7 50_6 49_8
-09:01:22 network (coverage): 2 squares written, 0 capped, 103 ways refused (access/class/direction), 8974 turn restrictions kept, 325 via-way restrictions not encoded
-09:01:22 saved on disk - committed and pushed with the next 2-hourly push
-09:01:22 network coverage languedoc-roussillon 43_2 43_3 43_4 44_3 44_4 42_2 42_3
-09:04:43 network (coverage): 2 squares written, 0 capped, 14 ways refused (access/class/direction), 2492 turn restrictions kept, 21 via-way restrictions not encoded
-09:04:44 saved on disk - committed and pushed with the next 2-hourly push
-09:04:44 network coverage hessen 51_8 51_9 51_10 50_9 50_8 49_8
-09:12:36 network (coverage): 3 squares written, 0 capped, 95 ways refused (access/class/direction), 10145 turn restrictions kept, 269 via-way restrictions not encoded
-09:12:36 saved on disk - committed and pushed with the next 2-hourly push
-09:12:36 network coverage centro 40_11 41_10 41_11 42_9 43_14 41_12 43_10 42_10 43_13 43_9 40_12 40_13
-09:15:27 network (coverage): 4 squares written, 0 capped, 240 ways refused (access/class/direction), 22965 turn restrictions kept, 742 via-way restrictions not encoded
-09:15:27 saved on disk - committed and pushed with the next 2-hourly push
-09:15:27 network coverage koeln-regbez 50_7 51_6 50_6
-09:17:51 network (coverage): 1 squares written, 0 capped, 72 ways refused (access/class/direction), 5782 turn restrictions kept, 98 via-way restrictions not encoded
-09:17:51 saved on disk - committed and pushed with the next 2-hourly push
-09:17:51 network coverage slovenia 45_14 45_15 46_14 46_15
-09:21:13 network (coverage): 2 squares written, 0 capped, 26 ways refused (access/class/direction), 2086 turn restrictions kept, 77 via-way restrictions not encoded
-09:21:13 saved on disk - committed and pushed with the next 2-hourly push
-09:21:13 network coverage midi-pyrenees 43_-1 43_0 43_1 43_2 43_3 44_1 44_2 44_3 42_1
-09:25:04 network (coverage): 1 squares written, 0 capped, 16 ways refused (access/class/direction), 2814 turn restrictions kept, 32 via-way restrictions not encoded
-09:25:05 saved on disk - committed and pushed with the next 2-hourly push
-09:25:05 network coverage plzensky 49_12 49_13
-09:25:44 network (coverage): 2 squares written, 0 capped, 13 ways refused (access/class/direction), 432 turn restrictions kept, 39 via-way restrictions not encoded
-09:25:44 saved on disk - committed and pushed with the next 2-hourly push
-09:25:44 network coverage picardie 49_1 49_2 50_1 49_3
-09:27:14 network (coverage): 2 squares written, 0 capped, 6 ways refused (access/class/direction), 1956 turn restrictions kept, 46 via-way restrictions not encoded
-09:27:14 saved on disk - committed and pushed with the next 2-hourly push
-09:27:14 network coverage belgium 51_2 51_3
-09:32:17 network (coverage): 2 squares written, 0 capped, 112 ways refused (access/class/direction), 5127 turn restrictions kept, 163 via-way restrictions not encoded
+09:34:42 rides in the catalogue: 9145
+09:34:42 reading the Geofabrik region index
+09:34:47 network coverage: Pages package 1008343040 bytes of 1040000000 (exact tar), road files 334306694 bytes - road-file budget this run 363866502 bytes (29559808 bytes of room)
+09:34:50 network coverage: nord-ovest border squares worked again (r93): 44_9 44_8 43_8 43_9
+09:34:50 network coverage: franche-comte border squares worked again (r93): 47_6 46_6 46_5
+09:34:50 network coverage: rhone-alpes border squares worked again (r93): 46_6 46_5 45_6
+09:34:50 network coverage: alsace border squares worked again (r93): 47_7 48_7
+09:34:50 network coverage: nord-est border squares worked again (r93): 45_12 44_12
+09:34:50 network coverage: provence-alpes-cote-d-azur border squares worked again (r93): 44_6 43_7
+09:34:50 network coverage: bourgogne border squares worked again (r93): 46_5
+09:34:50 network coverage: lorraine border squares worked again (r93): 47_6 49_5
+09:34:50 network coverage: champagne-ardenne border squares worked again (r93): 49_4 49_3
+09:34:50 network coverage: corse border squares worked again (r93): 41_9 41_8
+09:34:50 network coverage: rheinland-pfalz border squares worked again (r93): 50_6 49_8
+09:34:50 network coverage: languedoc-roussillon border squares worked again (r93): 42_2 42_3
+09:34:50 network coverage: hessen border squares worked again (r93): 50_9 50_8 49_8
+09:34:50 network coverage: centro border squares worked again (r93): 41_12 43_10 42_10 43_13 43_9 40_12 40_13
+09:34:50 network coverage: koeln-regbez border squares worked again (r93): 50_6
+09:34:50 network coverage: slovenia border squares worked again (r93): 46_14 46_15
+09:34:50 network coverage: midi-pyrenees border squares worked again (r93): 42_1
+09:34:50 network coverage: plzensky border squares worked again (r93): 49_12 49_13
+09:34:50 network coverage: picardie border squares worked again (r93): 50_1 49_3
+09:34:50 network coverage: belgium border squares worked again (r93): 51_2 51_3
+09:34:50 network coverage: 20 regions reopened for their border squares (pass 3)
+09:34:50 network coverage nord-ovest 44_9 44_8 43_8 43_9
+09:38:20 network (coverage): 3 squares written, 0 capped, 187 ways refused (access/class/direction), 23855 turn restrictions kept, 1295 via-way restrictions not encoded
