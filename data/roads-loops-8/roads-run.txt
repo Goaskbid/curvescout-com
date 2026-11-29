@@ -1,11 +1,300 @@
-16:29:25 rides in the catalogue: 9145
-16:29:25 reading the Geofabrik region index
-16:29:28 network coverage: cs-autopilot (1).yml checks du [ "$S" -ge 950 ] - site 892.4 MiB (du), at most 945 MiB for road growth
-16:29:28 network coverage: Pages package 972974080 bytes of 1040000000 (exact tar), road files 292703740 bytes - road-file budget this run 346824992 bytes (54121252 bytes of room)
-16:31:04 road files in the compatible slim form: 3085 files (3077 back from the difference form), 292586777 -> 343007775 bytes
-16:31:17 network coverage: 54 regions reopened to retire superseded road pieces (r100)
-16:31:17 network coverage nord-ovest 44_9 44_8 43_8 43_9
-16:32:28 network: 44_9 - 161 superseded road pieces and 1 changed turn restrictions retired
-16:32:28 network: 44_8 - 383 superseded road pieces and 0 changed turn restrictions retired
-16:32:28 network: 43_8 - 13 superseded road pieces and 0 changed turn restrictions retired
-16:32:28 network (coverage): 3 squares written, 0 capped, 434 ways refused (access/class/direction), 34303 turn restrictions kept, 1295 via-way restrictions not encoded
+16:54:58 saved on disk - committed and pushed with the next 2-hourly push
+16:54:58 network coverage limburg 51_6
+16:55:24 network: 51_6 - 53 superseded road pieces and 0 changed turn restrictions retired
+16:55:25 network (coverage): 1 squares written, 0 capped, 23 ways refused (access/class/direction), 1077 turn restrictions kept, 47 via-way restrictions not encoded
+16:55:25 saved on disk - committed and pushed with the next 2-hourly push
+16:55:25 network coverage jihocesky 49_14 49_13 48_14
+16:55:39 network: 49_14 - 123 superseded road pieces and 0 changed turn restrictions retired
+16:55:39 network: 48_14 - 63 superseded road pieces and 0 changed turn restrictions retired
+16:55:39 network: 49_13 - 36 superseded road pieces and 0 changed turn restrictions retired
+16:55:39 network (coverage): 3 squares written, 0 capped, 29 ways refused (access/class/direction), 1085 turn restrictions kept, 35 via-way restrictions not encoded
+16:55:40 saved on disk - committed and pushed with the next 2-hourly push
+16:55:40 network coverage duesseldorf-regbez 51_6 51_7
+16:56:07 network: 51_6 - 208 superseded road pieces and 0 changed turn restrictions retired
+16:56:07 network: 51_7 - 14 superseded road pieces and 0 changed turn restrictions retired
+16:56:08 network (coverage): 2 squares written, 0 capped, 104 ways refused (access/class/direction), 7193 turn restrictions kept, 202 via-way restrictions not encoded
+16:56:09 saved on disk - committed and pushed with the next 2-hourly push
+16:56:09 network coverage poitou-charentes 45_-2 45_-1 45_0 46_-2 46_-1 46_0
+16:57:13 network: 45_-2 - 81 superseded road pieces and 0 changed turn restrictions retired
+16:57:13 network: 46_-1 - 515 superseded road pieces and 0 changed turn restrictions retired
+16:57:13 network: 46_-2 - 112 superseded road pieces and 0 changed turn restrictions retired
+16:57:13 network: 45_-1 - 576 superseded road pieces and 0 changed turn restrictions retired
+16:57:13 network: 45_0 - 292 superseded road pieces and 0 changed turn restrictions retired
+16:57:13 network: 46_0 - 446 superseded road pieces and 0 changed turn restrictions retired
+16:57:14 network (coverage): 6 squares written, 0 capped, 8 ways refused (access/class/direction), 5288 turn restrictions kept, 34 via-way restrictions not encoded
+16:57:14 saved on disk - committed and pushed with the next 2-hourly push
+16:57:14 network coverage noord-brabant 51_5
+16:58:00 network: 51_5 - 278 superseded road pieces and 0 changed turn restrictions retired
+16:58:00 network (coverage): 1 squares written, 0 capped, 10 ways refused (access/class/direction), 1958 turn restrictions kept, 83 via-way restrictions not encoded
+16:58:01 saved on disk - committed and pushed with the next 2-hourly push
+16:58:01 network coverage muenster-regbez 51_6 51_7 51_8 52_7
+16:58:35 network: 51_6 - 35 superseded road pieces and 0 changed turn restrictions retired
+16:58:36 network: 51_7 - 72 superseded road pieces and 0 changed turn restrictions retired
+16:58:36 network: 52_7 - 75 superseded road pieces and 0 changed turn restrictions retired
+16:58:37 network: 51_8 - 15 superseded road pieces and 0 changed turn restrictions retired
+16:58:37 network (coverage): 4 squares written, 0 capped, 49 ways refused (access/class/direction), 2563 turn restrictions kept, 35 via-way restrictions not encoded
+16:58:38 saved on disk - committed and pushed with the next 2-hourly push
+16:58:38 network coverage aquitaine 43_-2 43_-1 44_-2 44_-1 44_0 44_1 45_-2 45_-1 45_0 45_1
+17:00:03 network: 43_-2 - 224 superseded road pieces and 0 changed turn restrictions retired
+17:00:03 network: 43_-1 - 472 superseded road pieces and 0 changed turn restrictions retired
+17:00:04 network: 44_0 - 479 superseded road pieces and 0 changed turn restrictions retired
+17:00:04 network: 45_0 - 179 superseded road pieces and 0 changed turn restrictions retired
+17:00:04 network: 45_1 - 48 superseded road pieces and 0 changed turn restrictions retired
+17:00:04 network: 44_-1 - 617 superseded road pieces and 0 changed turn restrictions retired
+17:00:04 network: 44_-2 - 75 superseded road pieces and 0 changed turn restrictions retired
+17:00:04 network: 45_-1 - 203 superseded road pieces and 0 changed turn restrictions retired
+17:00:04 network: 45_-2 - 24 superseded road pieces and 0 changed turn restrictions retired
+17:00:05 network: 44_1 - 47 superseded road pieces and 0 changed turn restrictions retired
+17:00:05 network (coverage): 10 squares written, 0 capped, 19 ways refused (access/class/direction), 4742 turn restrictions kept, 30 via-way restrictions not encoded
+17:00:05 saved on disk - committed and pushed with the next 2-hourly push
+17:00:05 network coverage haute-normandie 48_0 48_1 49_0 49_1
+17:00:43 network: 49_0 - 495 superseded road pieces and 0 changed turn restrictions retired
+17:00:43 network: 49_1 - 536 superseded road pieces and 0 changed turn restrictions retired
+17:00:44 network: 48_1 - 97 superseded road pieces and 0 changed turn restrictions retired
+17:00:44 network: 48_0 - 73 superseded road pieces and 0 changed turn restrictions retired
+17:00:44 network (coverage): 4 squares written, 0 capped, 3 ways refused (access/class/direction), 2514 turn restrictions kept, 32 via-way restrictions not encoded
+17:00:45 saved on disk - committed and pushed with the next 2-hourly push
+17:00:45 network coverage detmold-regbez 51_8 51_9 52_8
+17:01:30 network: 51_8 - 70 superseded road pieces and 0 changed turn restrictions retired
+17:01:30 network: 51_9 - 39 superseded road pieces and 0 changed turn restrictions retired
+17:01:30 network: 52_8 - 82 superseded road pieces and 0 changed turn restrictions retired
+17:01:30 network (coverage): 3 squares written, 0 capped, 9 ways refused (access/class/direction), 2582 turn restrictions kept, 73 via-way restrictions not encoded
+17:01:31 saved on disk - committed and pushed with the next 2-hourly push
+17:01:31 network coverage croatia 42_16 42_17 42_18 43_14 43_15 43_16 43_17 44_13 44_14 44_15 44_16 45_14 45_15 45_16 45_17 45_18 45_19 46_17 45_13 46_15 46_16 42_15
+17:02:38 network: 45_15 - 157 superseded road pieces and 0 changed turn restrictions retired
+17:02:38 network: 45_16 - 239 superseded road pieces and 0 changed turn restrictions retired
+17:02:38 network: 46_16 - 324 superseded road pieces and 0 changed turn restrictions retired
+17:02:38 network: 45_13 - 77 superseded road pieces and 0 changed turn restrictions retired
+17:02:38 network: 43_15 - 50 superseded road pieces and 0 changed turn restrictions retired
+17:02:38 network: 44_15 - 179 superseded road pieces and 0 changed turn restrictions retired
+17:02:38 network: 43_16 - 113 superseded road pieces and 0 changed turn restrictions retired
+17:02:38 network: 45_17 - 161 superseded road pieces and 0 changed turn restrictions retired
+17:02:39 network: 45_14 - 82 superseded road pieces and 0 changed turn restrictions retired
+17:02:39 network: 44_14 - 24 superseded road pieces and 0 changed turn restrictions retired
+17:02:39 network: 44_16 - 15 superseded road pieces and 0 changed turn restrictions retired
+17:02:39 network: 45_18 - 118 superseded road pieces and 0 changed turn restrictions retired
+17:02:39 network: 46_15 - 48 superseded road pieces and 0 changed turn restrictions retired
+17:02:39 network: 44_13 - 19 superseded road pieces and 0 changed turn restrictions retired
+17:02:39 network: 42_18 - 15 superseded road pieces and 0 changed turn restrictions retired
+17:02:39 network: 43_17 - 74 superseded road pieces and 0 changed turn restrictions retired
+17:02:39 network: 46_17 - 13 superseded road pieces and 0 changed turn restrictions retired
+17:02:39 network: 45_19 - 11 superseded road pieces and 0 changed turn restrictions retired
+17:02:39 network: 42_17 - 29 superseded road pieces and 0 changed turn restrictions retired
+17:02:39 network: 42_16 - 4 superseded road pieces and 0 changed turn restrictions retired
+17:02:39 network (coverage): 20 squares written, 0 capped, 183 ways refused (access/class/direction), 4022 turn restrictions kept, 42 via-way restrictions not encoded
+17:02:40 saved on disk - committed and pushed with the next 2-hourly push
+17:02:40 network coverage cataluna 40_1 40_2 41_2 41_3 42_3
+17:03:33 network: 41_2 - 49 superseded road pieces and 4 changed turn restrictions retired
+17:03:33 network: 41_3 - 4 superseded road pieces and 0 changed turn restrictions retired
+17:03:33 network: 42_3 - 7 superseded road pieces and 0 changed turn restrictions retired
+17:03:33 network (coverage): 3 squares written, 0 capped, 104 ways refused (access/class/direction), 19940 turn restrictions kept, 173 via-way restrictions not encoded
+17:03:33 saved on disk - committed and pushed with the next 2-hourly push
+17:03:33 network coverage stredocesky 49_14 50_13 50_14 50_15 49_13 49_15
+17:04:37 network: 50_14 - 136 superseded road pieces and 0 changed turn restrictions retired
+17:04:37 network: 49_14 - 77 superseded road pieces and 0 changed turn restrictions retired
+17:04:37 network: 50_15 - 47 superseded road pieces and 0 changed turn restrictions retired
+17:04:38 network: 49_15 - 66 superseded road pieces and 0 changed turn restrictions retired
+17:04:38 network: 49_13 - 19 superseded road pieces and 0 changed turn restrictions retired
+17:04:38 network: 50_13 - 35 superseded road pieces and 0 changed turn restrictions retired
+17:04:38 network (coverage): 6 squares written, 0 capped, 99 ways refused (access/class/direction), 3060 turn restrictions kept, 276 via-way restrictions not encoded
+17:04:39 saved on disk - committed and pushed with the next 2-hourly push
+17:04:39 network coverage ustecky 50_13 50_14
+17:05:14 network: 50_14 - 116 superseded road pieces and 1 changed turn restrictions retired
+17:05:15 network: 50_13 - 113 superseded road pieces and 0 changed turn restrictions retired
+17:05:15 network (coverage): 2 squares written, 0 capped, 42 ways refused (access/class/direction), 986 turn restrictions kept, 22 via-way restrictions not encoded
+17:05:15 saved on disk - committed and pushed with the next 2-hourly push
+17:05:15 network coverage sachsen 50_13 50_14 51_12 51_13 51_14 50_12
+17:06:12 network: 51_13 - 65 superseded road pieces and 0 changed turn restrictions retired
+17:06:12 network: 51_14 - 46 superseded road pieces and 0 changed turn restrictions retired
+17:06:12 network: 51_12 - 62 superseded road pieces and 0 changed turn restrictions retired
+17:06:12 network: 50_13 - 40 superseded road pieces and 0 changed turn restrictions retired
+17:06:13 network: 50_12 - 82 superseded road pieces and 0 changed turn restrictions retired
+17:06:13 network: 50_14 - 16 superseded road pieces and 0 changed turn restrictions retired
+17:06:13 network (coverage): 6 squares written, 0 capped, 76 ways refused (access/class/direction), 5413 turn restrictions kept, 125 via-way restrictions not encoded
+17:06:14 saved on disk - committed and pushed with the next 2-hourly push
+17:06:14 network coverage zeeland 51_4 51_3
+17:06:28 network: 51_4 - 20 superseded road pieces and 0 changed turn restrictions retired
+17:06:28 network: 51_3 - 61 superseded road pieces and 0 changed turn restrictions retired
+17:06:28 network (coverage): 2 squares written, 0 capped, 35 ways refused (access/class/direction), 829 turn restrictions kept, 20 via-way restrictions not encoded
+17:06:29 saved on disk - committed and pushed with the next 2-hourly push
+17:06:29 network coverage gelderland 51_6 52_5 52_6 51_5
+17:07:10 network: 51_6 - 72 superseded road pieces and 0 changed turn restrictions retired
+17:07:10 network: 52_6 - 85 superseded road pieces and 0 changed turn restrictions retired
+17:07:11 network: 52_5 - 111 superseded road pieces and 0 changed turn restrictions retired
+17:07:11 network: 51_5 - 122 superseded road pieces and 0 changed turn restrictions retired
+17:07:11 network (coverage): 4 squares written, 0 capped, 15 ways refused (access/class/direction), 2033 turn restrictions kept, 106 via-way restrictions not encoded
+17:07:12 saved on disk - committed and pushed with the next 2-hourly push
+17:07:12 network coverage vysocina 49_16 49_15
+17:07:29 network: 49_15 - 199 superseded road pieces and 0 changed turn restrictions retired
+17:07:29 network: 49_16 - 57 superseded road pieces and 0 changed turn restrictions retired
+17:07:30 network (coverage): 2 squares written, 0 capped, 4 ways refused (access/class/direction), 672 turn restrictions kept, 66 via-way restrictions not encoded
+17:07:30 saved on disk - committed and pushed with the next 2-hourly push
+17:07:30 network coverage pays-de-la-loire 46_-3 46_-2 46_-1 47_-3 47_-2 47_-1 47_0 48_-1 48_0
+17:08:47 network: 48_0 - 162 superseded road pieces and 0 changed turn restrictions retired
+17:08:48 network: 47_-2 - 523 superseded road pieces and 0 changed turn restrictions retired
+17:08:48 network: 46_-2 - 472 superseded road pieces and 0 changed turn restrictions retired
+17:08:48 network: 46_-3 - 30 superseded road pieces and 0 changed turn restrictions retired
+17:08:48 network: 47_0 - 143 superseded road pieces and 0 changed turn restrictions retired
+17:08:48 network: 47_-3 - 160 superseded road pieces and 0 changed turn restrictions retired
+17:08:48 network: 47_-1 - 611 superseded road pieces and 0 changed turn restrictions retired
+17:08:49 network: 48_-1 - 311 superseded road pieces and 0 changed turn restrictions retired
+17:08:49 network: 46_-1 - 160 superseded road pieces and 0 changed turn restrictions retired
+17:08:49 network (coverage): 9 squares written, 0 capped, 28 ways refused (access/class/direction), 9572 turn restrictions kept, 286 via-way restrictions not encoded
+17:08:50 saved on disk - committed and pushed with the next 2-hourly push
+17:08:50 network coverage utrecht 52_5
+17:09:07 network: 52_5 - 114 superseded road pieces and 0 changed turn restrictions retired
+17:09:08 network (coverage): 1 squares written, 0 capped, 22 ways refused (access/class/direction), 1218 turn restrictions kept, 50 via-way restrictions not encoded
+17:09:08 saved on disk - committed and pushed with the next 2-hourly push
+17:09:08 network coverage overijssel 52_6
+17:09:49 network: 52_6 - 235 superseded road pieces and 0 changed turn restrictions retired
+17:09:49 network (coverage): 1 squares written, 0 capped, 3 ways refused (access/class/direction), 1897 turn restrictions kept, 40 via-way restrictions not encoded
+17:09:49 saved on disk - committed and pushed with the next 2-hourly push
+17:09:49 network coverage sachsen-anhalt 51_10 51_11 51_12 52_11 52_12
+17:11:14 network: 51_12 - 41 superseded road pieces and 0 changed turn restrictions retired
+17:11:14 network: 51_11 - 77 superseded road pieces and 0 changed turn restrictions retired
+17:11:14 network: 52_11 - 50 superseded road pieces and 0 changed turn restrictions retired
+17:11:15 network: 52_12 - 5 superseded road pieces and 0 changed turn restrictions retired
+17:11:15 network: 51_10 - 4 superseded road pieces and 0 changed turn restrictions retired
+17:11:15 network (coverage): 5 squares written, 0 capped, 62 ways refused (access/class/direction), 3337 turn restrictions kept, 55 via-way restrictions not encoded
+17:11:16 saved on disk - committed and pushed with the next 2-hourly push
+17:11:16 network coverage zuid-holland 52_3 52_4 51_4 51_3
+17:12:23 network: 51_4 - 212 superseded road pieces and 0 changed turn restrictions retired
+17:12:23 network: 52_4 - 157 superseded road pieces and 0 changed turn restrictions retired
+17:12:24 network: 51_3 - 3 superseded road pieces and 0 changed turn restrictions retired
+17:12:24 network (coverage): 3 squares written, 0 capped, 43 ways refused (access/class/direction), 3033 turn restrictions kept, 149 via-way restrictions not encoded
+17:12:24 saved on disk - committed and pushed with the next 2-hourly push
+17:12:24 network coverage basse-normandie 48_-2 48_-1 48_0 49_-2 49_-1 49_0
+17:12:48 network: 49_-1 - 265 superseded road pieces and 0 changed turn restrictions retired
+17:12:48 network: 49_0 - 109 superseded road pieces and 0 changed turn restrictions retired
+17:12:48 network: 48_-1 - 364 superseded road pieces and 0 changed turn restrictions retired
+17:12:48 network: 49_-2 - 522 superseded road pieces and 0 changed turn restrictions retired
+17:12:48 network: 48_0 - 344 superseded road pieces and 0 changed turn restrictions retired
+17:12:48 network: 48_-2 - 367 superseded road pieces and 0 changed turn restrictions retired
+17:12:49 network (coverage): 6 squares written, 0 capped, 13 ways refused (access/class/direction), 3551 turn restrictions kept, 33 via-way restrictions not encoded
+17:12:49 saved on disk - committed and pushed with the next 2-hourly push
+17:12:49 network coverage flevoland 52_5
+17:12:56 network: 52_5 - 97 superseded road pieces and 0 changed turn restrictions retired
+17:12:56 network (coverage): 1 squares written, 0 capped, 25 ways refused (access/class/direction), 789 turn restrictions kept, 15 via-way restrictions not encoded
+17:12:57 saved on disk - committed and pushed with the next 2-hourly push
+17:12:57 network coverage jihomoravsky 49_16 49_17 48_17
+17:13:11 network: 49_16 - 78 superseded road pieces and 0 changed turn restrictions retired
+17:13:11 network: 49_17 - 6 superseded road pieces and 0 changed turn restrictions retired
+17:13:11 network: 48_17 - 11 superseded road pieces and 0 changed turn restrictions retired
+17:13:12 network (coverage): 3 squares written, 0 capped, 39 ways refused (access/class/direction), 1565 turn restrictions kept, 58 via-way restrictions not encoded
+17:13:12 saved on disk - committed and pushed with the next 2-hourly push
+17:13:12 network coverage niedersachsen 51_9 51_10 52_6 52_7 52_8 52_9 52_10 53_6 53_7 53_8 53_9 53_10 53_11 54_7
+17:14:18 network: 52_8 - 119 superseded road pieces and 0 changed turn restrictions retired
+17:14:18 network: 53_9 - 62 superseded road pieces and 0 changed turn restrictions retired
+17:14:19 network: 53_8 - 42 superseded road pieces and 0 changed turn restrictions retired
+17:14:19 network: 53_10 - 32 superseded road pieces and 0 changed turn restrictions retired
+17:14:19 network: 52_9 - 112 superseded road pieces and 0 changed turn restrictions retired
+17:14:19 network: 51_9 - 56 superseded road pieces and 0 changed turn restrictions retired
+17:14:20 network: 51_10 - 41 superseded road pieces and 0 changed turn restrictions retired
+17:14:20 network: 52_7 - 100 superseded road pieces and 0 changed turn restrictions retired
+17:14:20 network: 52_10 - 128 superseded road pieces and 0 changed turn restrictions retired
+17:14:20 network: 53_7 - 29 superseded road pieces and 0 changed turn restrictions retired
+17:14:20 network: 52_6 - 10 superseded road pieces and 0 changed turn restrictions retired
+17:14:20 network: 53_11 - 2 superseded road pieces and 0 changed turn restrictions retired
+17:14:21 network (coverage): 13 squares written, 0 capped, 202 ways refused (access/class/direction), 13453 turn restrictions kept, 169 via-way restrictions not encoded
+17:14:22 saved on disk - committed and pushed with the next 2-hourly push
+17:14:22 network coverage liberecky 50_14 50_15
+17:14:37 network: 50_15 - 52 superseded road pieces and 0 changed turn restrictions retired
+17:14:37 network: 50_14 - 6 superseded road pieces and 0 changed turn restrictions retired
+17:14:37 network (coverage): 2 squares written, 0 capped, 8 ways refused (access/class/direction), 473 turn restrictions kept, 10 via-way restrictions not encoded
+17:14:38 saved on disk - committed and pushed with the next 2-hourly push
+17:14:38 network coverage pardubicky 49_16 50_16 49_15
+17:14:47 network: 49_16 - 73 superseded road pieces and 0 changed turn restrictions retired
+17:14:47 network: 50_16 - 25 superseded road pieces and 0 changed turn restrictions retired
+17:14:47 network: 49_15 - 54 superseded road pieces and 0 changed turn restrictions retired
+17:14:47 network (coverage): 3 squares written, 0 capped, 34 ways refused (access/class/direction), 1050 turn restrictions kept, 91 via-way restrictions not encoded
+17:14:48 saved on disk - committed and pushed with the next 2-hourly push
+17:14:48 network coverage drenthe 52_6 53_6
+17:14:57 network: 52_6 - 116 superseded road pieces and 0 changed turn restrictions retired
+17:14:58 network: 53_6 - 17 superseded road pieces and 0 changed turn restrictions retired
+17:14:58 network (coverage): 2 squares written, 0 capped, 14 ways refused (access/class/direction), 669 turn restrictions kept, 13 via-way restrictions not encoded
+17:14:58 saved on disk - committed and pushed with the next 2-hourly push
+17:14:58 network coverage kralovehradecky 50_15 50_16
+17:15:09 network: 50_15 - 157 superseded road pieces and 0 changed turn restrictions retired
+17:15:09 network: 50_16 - 48 superseded road pieces and 0 changed turn restrictions retired
+17:15:09 network (coverage): 2 squares written, 0 capped, 56 ways refused (access/class/direction), 512 turn restrictions kept, 10 via-way restrictions not encoded
+17:15:10 saved on disk - committed and pushed with the next 2-hourly push
+17:15:10 network coverage bosnia-herzegovina 42_18 43_16 43_17 43_18 43_19 44_15 44_16 44_17 44_18 44_19 45_15 45_16 45_17
+17:16:00 network: 43_18 - 56 superseded road pieces and 0 changed turn restrictions retired
+17:16:00 network: 44_18 - 91 superseded road pieces and 0 changed turn restrictions retired
+17:16:00 network: 44_17 - 100 superseded road pieces and 0 changed turn restrictions retired
+17:16:00 network: 43_19 - 9 superseded road pieces and 0 changed turn restrictions retired
+17:16:00 network: 44_16 - 34 superseded road pieces and 0 changed turn restrictions retired
+17:16:00 network: 43_17 - 102 superseded road pieces and 0 changed turn restrictions retired
+17:16:00 network: 45_15 - 7 superseded road pieces and 0 changed turn restrictions retired
+17:16:00 network: 45_16 - 13 superseded road pieces and 0 changed turn restrictions retired
+17:16:00 network: 44_15 - 18 superseded road pieces and 0 changed turn restrictions retired
+17:16:00 network: 42_18 - 12 superseded road pieces and 0 changed turn restrictions retired
+17:16:00 network: 44_19 - 48 superseded road pieces and 0 changed turn restrictions retired
+17:16:00 network: 43_16 - 2 superseded road pieces and 0 changed turn restrictions retired
+17:16:00 network: 45_17 - 18 superseded road pieces and 0 changed turn restrictions retired
+17:16:01 network (coverage): 13 squares written, 0 capped, 122 ways refused (access/class/direction), 951 turn restrictions kept, 21 via-way restrictions not encoded
+17:16:01 saved on disk - committed and pushed with the next 2-hourly push
+17:16:01 network coverage noord-holland 52_4 52_5 53_4
+17:17:00 network: 52_5 - 55 superseded road pieces and 0 changed turn restrictions retired
+17:17:01 network: 52_4 - 263 superseded road pieces and 0 changed turn restrictions retired
+17:17:01 network: 53_4 - 6 superseded road pieces and 0 changed turn restrictions retired
+17:17:01 network (coverage): 3 squares written, 0 capped, 98 ways refused (access/class/direction), 1999 turn restrictions kept, 121 via-way restrictions not encoded
+17:17:02 saved on disk - committed and pushed with the next 2-hourly push
+17:17:02 network coverage kent 51_0 51_1
+17:17:14 network: 51_0 - 221 superseded road pieces and 0 changed turn restrictions retired
+17:17:14 network: 51_1 - 86 superseded road pieces and 0 changed turn restrictions retired
+17:17:14 network (coverage): 2 squares written, 0 capped, 37 ways refused (access/class/direction), 909 turn restrictions kept, 65 via-way restrictions not encoded
+17:17:15 saved on disk - committed and pushed with the next 2-hourly push
+17:17:15 network coverage east-sussex 50_0
+17:17:21 network: 50_0 - 98 superseded road pieces and 0 changed turn restrictions retired
+17:17:21 network (coverage): 1 squares written, 0 capped, 8 ways refused (access/class/direction), 226 turn restrictions kept, 14 via-way restrictions not encoded
+17:17:22 saved on disk - committed and pushed with the next 2-hourly push
+17:17:22 network coverage groningen 53_6 53_7
+17:17:34 network: 53_7 - 13 superseded road pieces and 0 changed turn restrictions retired
+17:17:34 network: 53_6 - 117 superseded road pieces and 8 changed turn restrictions retired
+17:17:34 network (coverage): 2 squares written, 0 capped, 5 ways refused (access/class/direction), 757 turn restrictions kept, 26 via-way restrictions not encoded
+17:17:35 saved on disk - committed and pushed with the next 2-hourly push
+17:17:35 network coverage brandenburg 51_13 51_14 52_12 52_13 52_14 53_11 53_12 53_13 53_14
+17:19:10 network: 52_13 - 129 superseded road pieces and 0 changed turn restrictions retired
+17:19:10 network: 53_12 - 16 superseded road pieces and 0 changed turn restrictions retired
+17:19:10 network: 52_12 - 32 superseded road pieces and 0 changed turn restrictions retired
+17:19:11 network: 51_13 - 59 superseded road pieces and 0 changed turn restrictions retired
+17:19:11 network: 52_14 - 23 superseded road pieces and 0 changed turn restrictions retired
+17:19:11 network: 53_13 - 12 superseded road pieces and 0 changed turn restrictions retired
+17:19:11 network: 53_14 - 5 superseded road pieces and 0 changed turn restrictions retired
+17:19:11 network: 53_11 - 14 superseded road pieces and 0 changed turn restrictions retired
+17:19:11 network: 51_14 - 20 superseded road pieces and 0 changed turn restrictions retired
+17:19:11 network (coverage): 9 squares written, 0 capped, 91 ways refused (access/class/direction), 3255 turn restrictions kept, 119 via-way restrictions not encoded
+17:19:12 saved on disk - committed and pushed with the next 2-hourly push
+17:19:12 network coverage friesland 52_5 53_5 53_6
+17:19:32 network: 53_6 - 37 superseded road pieces and 0 changed turn restrictions retired
+17:19:33 network: 52_5 - 25 superseded road pieces and 0 changed turn restrictions retired
+17:19:33 network: 53_5 - 90 superseded road pieces and 0 changed turn restrictions retired
+17:19:33 network (coverage): 3 squares written, 0 capped, 47 ways refused (access/class/direction), 938 turn restrictions kept, 27 via-way restrictions not encoded
+17:19:33 saved on disk - committed and pushed with the next 2-hourly push
+17:19:33 network coverage navarra 42_-3 43_-2 42_-2
+17:19:46 network: 42_-3 - 59 superseded road pieces and 0 changed turn restrictions retired
+17:19:46 network: 42_-2 - 223 superseded road pieces and 0 changed turn restrictions retired
+17:19:46 network: 43_-2 - 31 superseded road pieces and 0 changed turn restrictions retired
+17:19:46 network (coverage): 3 squares written, 0 capped, 1 ways refused (access/class/direction), 1640 turn restrictions kept, 14 via-way restrictions not encoded
+17:19:47 saved on disk - committed and pushed with the next 2-hourly push
+17:19:47 network coverage zlinsky 49_17 49_18
+17:19:57 network: 49_18 - 13 superseded road pieces and 0 changed turn restrictions retired
+17:19:57 network: 49_17 - 84 superseded road pieces and 0 changed turn restrictions retired
+17:19:57 network (coverage): 2 squares written, 0 capped, 18 ways refused (access/class/direction), 789 turn restrictions kept, 13 via-way restrictions not encoded
+17:19:58 saved on disk - committed and pushed with the next 2-hourly push
+17:19:58 network coverage islas-baleares 38_0 38_1 38_2 38_3 39_0 39_1 39_2 39_3 39_4 40_2 40_3 40_4
+17:20:06 network: 38_1 - 34 superseded road pieces and 0 changed turn restrictions retired
+17:20:06 network: 39_3 - 98 superseded road pieces and 0 changed turn restrictions retired
+17:20:06 network: size cap (330.8 MB) - 39_3 left out
+17:20:06 network: 39_2 - 78 superseded road pieces and 0 changed turn restrictions retired
+17:20:06 network: size cap (330.8 MB) - 39_2 left out
+17:20:06 network: 39_4 - 16 superseded road pieces and 0 changed turn restrictions retired
+17:20:06 network: size cap (330.8 MB) - 39_4 left out
+17:20:06 network: 40_3 - 10 superseded road pieces and 0 changed turn restrictions retired
+17:20:06 network: 39_1 - 9 superseded road pieces and 0 changed turn restrictions retired
+17:20:06 network: 40_4 - 2 superseded road pieces and 0 changed turn restrictions retired
+17:20:06 network: size cap (330.8 MB) - 40_4 left out
+17:20:06 network (coverage): 3 squares written, 4 capped, 7 ways refused (access/class/direction), 2109 turn restrictions kept, 5 via-way restrictions not encoded
+17:20:07 saved on disk - committed and pushed with the next 2-hourly push
+17:20:07 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
