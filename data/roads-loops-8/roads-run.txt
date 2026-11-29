@@ -1,190 +1,3 @@
-16:54:58 saved on disk - committed and pushed with the next 2-hourly push
-16:54:58 network coverage limburg 51_6
-16:55:24 network: 51_6 - 53 superseded road pieces and 0 changed turn restrictions retired
-16:55:25 network (coverage): 1 squares written, 0 capped, 23 ways refused (access/class/direction), 1077 turn restrictions kept, 47 via-way restrictions not encoded
-16:55:25 saved on disk - committed and pushed with the next 2-hourly push
-16:55:25 network coverage jihocesky 49_14 49_13 48_14
-16:55:39 network: 49_14 - 123 superseded road pieces and 0 changed turn restrictions retired
-16:55:39 network: 48_14 - 63 superseded road pieces and 0 changed turn restrictions retired
-16:55:39 network: 49_13 - 36 superseded road pieces and 0 changed turn restrictions retired
-16:55:39 network (coverage): 3 squares written, 0 capped, 29 ways refused (access/class/direction), 1085 turn restrictions kept, 35 via-way restrictions not encoded
-16:55:40 saved on disk - committed and pushed with the next 2-hourly push
-16:55:40 network coverage duesseldorf-regbez 51_6 51_7
-16:56:07 network: 51_6 - 208 superseded road pieces and 0 changed turn restrictions retired
-16:56:07 network: 51_7 - 14 superseded road pieces and 0 changed turn restrictions retired
-16:56:08 network (coverage): 2 squares written, 0 capped, 104 ways refused (access/class/direction), 7193 turn restrictions kept, 202 via-way restrictions not encoded
-16:56:09 saved on disk - committed and pushed with the next 2-hourly push
-16:56:09 network coverage poitou-charentes 45_-2 45_-1 45_0 46_-2 46_-1 46_0
-16:57:13 network: 45_-2 - 81 superseded road pieces and 0 changed turn restrictions retired
-16:57:13 network: 46_-1 - 515 superseded road pieces and 0 changed turn restrictions retired
-16:57:13 network: 46_-2 - 112 superseded road pieces and 0 changed turn restrictions retired
-16:57:13 network: 45_-1 - 576 superseded road pieces and 0 changed turn restrictions retired
-16:57:13 network: 45_0 - 292 superseded road pieces and 0 changed turn restrictions retired
-16:57:13 network: 46_0 - 446 superseded road pieces and 0 changed turn restrictions retired
-16:57:14 network (coverage): 6 squares written, 0 capped, 8 ways refused (access/class/direction), 5288 turn restrictions kept, 34 via-way restrictions not encoded
-16:57:14 saved on disk - committed and pushed with the next 2-hourly push
-16:57:14 network coverage noord-brabant 51_5
-16:58:00 network: 51_5 - 278 superseded road pieces and 0 changed turn restrictions retired
-16:58:00 network (coverage): 1 squares written, 0 capped, 10 ways refused (access/class/direction), 1958 turn restrictions kept, 83 via-way restrictions not encoded
-16:58:01 saved on disk - committed and pushed with the next 2-hourly push
-16:58:01 network coverage muenster-regbez 51_6 51_7 51_8 52_7
-16:58:35 network: 51_6 - 35 superseded road pieces and 0 changed turn restrictions retired
-16:58:36 network: 51_7 - 72 superseded road pieces and 0 changed turn restrictions retired
-16:58:36 network: 52_7 - 75 superseded road pieces and 0 changed turn restrictions retired
-16:58:37 network: 51_8 - 15 superseded road pieces and 0 changed turn restrictions retired
-16:58:37 network (coverage): 4 squares written, 0 capped, 49 ways refused (access/class/direction), 2563 turn restrictions kept, 35 via-way restrictions not encoded
-16:58:38 saved on disk - committed and pushed with the next 2-hourly push
-16:58:38 network coverage aquitaine 43_-2 43_-1 44_-2 44_-1 44_0 44_1 45_-2 45_-1 45_0 45_1
-17:00:03 network: 43_-2 - 224 superseded road pieces and 0 changed turn restrictions retired
-17:00:03 network: 43_-1 - 472 superseded road pieces and 0 changed turn restrictions retired
-17:00:04 network: 44_0 - 479 superseded road pieces and 0 changed turn restrictions retired
-17:00:04 network: 45_0 - 179 superseded road pieces and 0 changed turn restrictions retired
-17:00:04 network: 45_1 - 48 superseded road pieces and 0 changed turn restrictions retired
-17:00:04 network: 44_-1 - 617 superseded road pieces and 0 changed turn restrictions retired
-17:00:04 network: 44_-2 - 75 superseded road pieces and 0 changed turn restrictions retired
-17:00:04 network: 45_-1 - 203 superseded road pieces and 0 changed turn restrictions retired
-17:00:04 network: 45_-2 - 24 superseded road pieces and 0 changed turn restrictions retired
-17:00:05 network: 44_1 - 47 superseded road pieces and 0 changed turn restrictions retired
-17:00:05 network (coverage): 10 squares written, 0 capped, 19 ways refused (access/class/direction), 4742 turn restrictions kept, 30 via-way restrictions not encoded
-17:00:05 saved on disk - committed and pushed with the next 2-hourly push
-17:00:05 network coverage haute-normandie 48_0 48_1 49_0 49_1
-17:00:43 network: 49_0 - 495 superseded road pieces and 0 changed turn restrictions retired
-17:00:43 network: 49_1 - 536 superseded road pieces and 0 changed turn restrictions retired
-17:00:44 network: 48_1 - 97 superseded road pieces and 0 changed turn restrictions retired
-17:00:44 network: 48_0 - 73 superseded road pieces and 0 changed turn restrictions retired
-17:00:44 network (coverage): 4 squares written, 0 capped, 3 ways refused (access/class/direction), 2514 turn restrictions kept, 32 via-way restrictions not encoded
-17:00:45 saved on disk - committed and pushed with the next 2-hourly push
-17:00:45 network coverage detmold-regbez 51_8 51_9 52_8
-17:01:30 network: 51_8 - 70 superseded road pieces and 0 changed turn restrictions retired
-17:01:30 network: 51_9 - 39 superseded road pieces and 0 changed turn restrictions retired
-17:01:30 network: 52_8 - 82 superseded road pieces and 0 changed turn restrictions retired
-17:01:30 network (coverage): 3 squares written, 0 capped, 9 ways refused (access/class/direction), 2582 turn restrictions kept, 73 via-way restrictions not encoded
-17:01:31 saved on disk - committed and pushed with the next 2-hourly push
-17:01:31 network coverage croatia 42_16 42_17 42_18 43_14 43_15 43_16 43_17 44_13 44_14 44_15 44_16 45_14 45_15 45_16 45_17 45_18 45_19 46_17 45_13 46_15 46_16 42_15
-17:02:38 network: 45_15 - 157 superseded road pieces and 0 changed turn restrictions retired
-17:02:38 network: 45_16 - 239 superseded road pieces and 0 changed turn restrictions retired
-17:02:38 network: 46_16 - 324 superseded road pieces and 0 changed turn restrictions retired
-17:02:38 network: 45_13 - 77 superseded road pieces and 0 changed turn restrictions retired
-17:02:38 network: 43_15 - 50 superseded road pieces and 0 changed turn restrictions retired
-17:02:38 network: 44_15 - 179 superseded road pieces and 0 changed turn restrictions retired
-17:02:38 network: 43_16 - 113 superseded road pieces and 0 changed turn restrictions retired
-17:02:38 network: 45_17 - 161 superseded road pieces and 0 changed turn restrictions retired
-17:02:39 network: 45_14 - 82 superseded road pieces and 0 changed turn restrictions retired
-17:02:39 network: 44_14 - 24 superseded road pieces and 0 changed turn restrictions retired
-17:02:39 network: 44_16 - 15 superseded road pieces and 0 changed turn restrictions retired
-17:02:39 network: 45_18 - 118 superseded road pieces and 0 changed turn restrictions retired
-17:02:39 network: 46_15 - 48 superseded road pieces and 0 changed turn restrictions retired
-17:02:39 network: 44_13 - 19 superseded road pieces and 0 changed turn restrictions retired
-17:02:39 network: 42_18 - 15 superseded road pieces and 0 changed turn restrictions retired
-17:02:39 network: 43_17 - 74 superseded road pieces and 0 changed turn restrictions retired
-17:02:39 network: 46_17 - 13 superseded road pieces and 0 changed turn restrictions retired
-17:02:39 network: 45_19 - 11 superseded road pieces and 0 changed turn restrictions retired
-17:02:39 network: 42_17 - 29 superseded road pieces and 0 changed turn restrictions retired
-17:02:39 network: 42_16 - 4 superseded road pieces and 0 changed turn restrictions retired
-17:02:39 network (coverage): 20 squares written, 0 capped, 183 ways refused (access/class/direction), 4022 turn restrictions kept, 42 via-way restrictions not encoded
-17:02:40 saved on disk - committed and pushed with the next 2-hourly push
-17:02:40 network coverage cataluna 40_1 40_2 41_2 41_3 42_3
-17:03:33 network: 41_2 - 49 superseded road pieces and 4 changed turn restrictions retired
-17:03:33 network: 41_3 - 4 superseded road pieces and 0 changed turn restrictions retired
-17:03:33 network: 42_3 - 7 superseded road pieces and 0 changed turn restrictions retired
-17:03:33 network (coverage): 3 squares written, 0 capped, 104 ways refused (access/class/direction), 19940 turn restrictions kept, 173 via-way restrictions not encoded
-17:03:33 saved on disk - committed and pushed with the next 2-hourly push
-17:03:33 network coverage stredocesky 49_14 50_13 50_14 50_15 49_13 49_15
-17:04:37 network: 50_14 - 136 superseded road pieces and 0 changed turn restrictions retired
-17:04:37 network: 49_14 - 77 superseded road pieces and 0 changed turn restrictions retired
-17:04:37 network: 50_15 - 47 superseded road pieces and 0 changed turn restrictions retired
-17:04:38 network: 49_15 - 66 superseded road pieces and 0 changed turn restrictions retired
-17:04:38 network: 49_13 - 19 superseded road pieces and 0 changed turn restrictions retired
-17:04:38 network: 50_13 - 35 superseded road pieces and 0 changed turn restrictions retired
-17:04:38 network (coverage): 6 squares written, 0 capped, 99 ways refused (access/class/direction), 3060 turn restrictions kept, 276 via-way restrictions not encoded
-17:04:39 saved on disk - committed and pushed with the next 2-hourly push
-17:04:39 network coverage ustecky 50_13 50_14
-17:05:14 network: 50_14 - 116 superseded road pieces and 1 changed turn restrictions retired
-17:05:15 network: 50_13 - 113 superseded road pieces and 0 changed turn restrictions retired
-17:05:15 network (coverage): 2 squares written, 0 capped, 42 ways refused (access/class/direction), 986 turn restrictions kept, 22 via-way restrictions not encoded
-17:05:15 saved on disk - committed and pushed with the next 2-hourly push
-17:05:15 network coverage sachsen 50_13 50_14 51_12 51_13 51_14 50_12
-17:06:12 network: 51_13 - 65 superseded road pieces and 0 changed turn restrictions retired
-17:06:12 network: 51_14 - 46 superseded road pieces and 0 changed turn restrictions retired
-17:06:12 network: 51_12 - 62 superseded road pieces and 0 changed turn restrictions retired
-17:06:12 network: 50_13 - 40 superseded road pieces and 0 changed turn restrictions retired
-17:06:13 network: 50_12 - 82 superseded road pieces and 0 changed turn restrictions retired
-17:06:13 network: 50_14 - 16 superseded road pieces and 0 changed turn restrictions retired
-17:06:13 network (coverage): 6 squares written, 0 capped, 76 ways refused (access/class/direction), 5413 turn restrictions kept, 125 via-way restrictions not encoded
-17:06:14 saved on disk - committed and pushed with the next 2-hourly push
-17:06:14 network coverage zeeland 51_4 51_3
-17:06:28 network: 51_4 - 20 superseded road pieces and 0 changed turn restrictions retired
-17:06:28 network: 51_3 - 61 superseded road pieces and 0 changed turn restrictions retired
-17:06:28 network (coverage): 2 squares written, 0 capped, 35 ways refused (access/class/direction), 829 turn restrictions kept, 20 via-way restrictions not encoded
-17:06:29 saved on disk - committed and pushed with the next 2-hourly push
-17:06:29 network coverage gelderland 51_6 52_5 52_6 51_5
-17:07:10 network: 51_6 - 72 superseded road pieces and 0 changed turn restrictions retired
-17:07:10 network: 52_6 - 85 superseded road pieces and 0 changed turn restrictions retired
-17:07:11 network: 52_5 - 111 superseded road pieces and 0 changed turn restrictions retired
-17:07:11 network: 51_5 - 122 superseded road pieces and 0 changed turn restrictions retired
-17:07:11 network (coverage): 4 squares written, 0 capped, 15 ways refused (access/class/direction), 2033 turn restrictions kept, 106 via-way restrictions not encoded
-17:07:12 saved on disk - committed and pushed with the next 2-hourly push
-17:07:12 network coverage vysocina 49_16 49_15
-17:07:29 network: 49_15 - 199 superseded road pieces and 0 changed turn restrictions retired
-17:07:29 network: 49_16 - 57 superseded road pieces and 0 changed turn restrictions retired
-17:07:30 network (coverage): 2 squares written, 0 capped, 4 ways refused (access/class/direction), 672 turn restrictions kept, 66 via-way restrictions not encoded
-17:07:30 saved on disk - committed and pushed with the next 2-hourly push
-17:07:30 network coverage pays-de-la-loire 46_-3 46_-2 46_-1 47_-3 47_-2 47_-1 47_0 48_-1 48_0
-17:08:47 network: 48_0 - 162 superseded road pieces and 0 changed turn restrictions retired
-17:08:48 network: 47_-2 - 523 superseded road pieces and 0 changed turn restrictions retired
-17:08:48 network: 46_-2 - 472 superseded road pieces and 0 changed turn restrictions retired
-17:08:48 network: 46_-3 - 30 superseded road pieces and 0 changed turn restrictions retired
-17:08:48 network: 47_0 - 143 superseded road pieces and 0 changed turn restrictions retired
-17:08:48 network: 47_-3 - 160 superseded road pieces and 0 changed turn restrictions retired
-17:08:48 network: 47_-1 - 611 superseded road pieces and 0 changed turn restrictions retired
-17:08:49 network: 48_-1 - 311 superseded road pieces and 0 changed turn restrictions retired
-17:08:49 network: 46_-1 - 160 superseded road pieces and 0 changed turn restrictions retired
-17:08:49 network (coverage): 9 squares written, 0 capped, 28 ways refused (access/class/direction), 9572 turn restrictions kept, 286 via-way restrictions not encoded
-17:08:50 saved on disk - committed and pushed with the next 2-hourly push
-17:08:50 network coverage utrecht 52_5
-17:09:07 network: 52_5 - 114 superseded road pieces and 0 changed turn restrictions retired
-17:09:08 network (coverage): 1 squares written, 0 capped, 22 ways refused (access/class/direction), 1218 turn restrictions kept, 50 via-way restrictions not encoded
-17:09:08 saved on disk - committed and pushed with the next 2-hourly push
-17:09:08 network coverage overijssel 52_6
-17:09:49 network: 52_6 - 235 superseded road pieces and 0 changed turn restrictions retired
-17:09:49 network (coverage): 1 squares written, 0 capped, 3 ways refused (access/class/direction), 1897 turn restrictions kept, 40 via-way restrictions not encoded
-17:09:49 saved on disk - committed and pushed with the next 2-hourly push
-17:09:49 network coverage sachsen-anhalt 51_10 51_11 51_12 52_11 52_12
-17:11:14 network: 51_12 - 41 superseded road pieces and 0 changed turn restrictions retired
-17:11:14 network: 51_11 - 77 superseded road pieces and 0 changed turn restrictions retired
-17:11:14 network: 52_11 - 50 superseded road pieces and 0 changed turn restrictions retired
-17:11:15 network: 52_12 - 5 superseded road pieces and 0 changed turn restrictions retired
-17:11:15 network: 51_10 - 4 superseded road pieces and 0 changed turn restrictions retired
-17:11:15 network (coverage): 5 squares written, 0 capped, 62 ways refused (access/class/direction), 3337 turn restrictions kept, 55 via-way restrictions not encoded
-17:11:16 saved on disk - committed and pushed with the next 2-hourly push
-17:11:16 network coverage zuid-holland 52_3 52_4 51_4 51_3
-17:12:23 network: 51_4 - 212 superseded road pieces and 0 changed turn restrictions retired
-17:12:23 network: 52_4 - 157 superseded road pieces and 0 changed turn restrictions retired
-17:12:24 network: 51_3 - 3 superseded road pieces and 0 changed turn restrictions retired
-17:12:24 network (coverage): 3 squares written, 0 capped, 43 ways refused (access/class/direction), 3033 turn restrictions kept, 149 via-way restrictions not encoded
-17:12:24 saved on disk - committed and pushed with the next 2-hourly push
-17:12:24 network coverage basse-normandie 48_-2 48_-1 48_0 49_-2 49_-1 49_0
-17:12:48 network: 49_-1 - 265 superseded road pieces and 0 changed turn restrictions retired
-17:12:48 network: 49_0 - 109 superseded road pieces and 0 changed turn restrictions retired
-17:12:48 network: 48_-1 - 364 superseded road pieces and 0 changed turn restrictions retired
-17:12:48 network: 49_-2 - 522 superseded road pieces and 0 changed turn restrictions retired
-17:12:48 network: 48_0 - 344 superseded road pieces and 0 changed turn restrictions retired
-17:12:48 network: 48_-2 - 367 superseded road pieces and 0 changed turn restrictions retired
-17:12:49 network (coverage): 6 squares written, 0 capped, 13 ways refused (access/class/direction), 3551 turn restrictions kept, 33 via-way restrictions not encoded
-17:12:49 saved on disk - committed and pushed with the next 2-hourly push
-17:12:49 network coverage flevoland 52_5
-17:12:56 network: 52_5 - 97 superseded road pieces and 0 changed turn restrictions retired
-17:12:56 network (coverage): 1 squares written, 0 capped, 25 ways refused (access/class/direction), 789 turn restrictions kept, 15 via-way restrictions not encoded
-17:12:57 saved on disk - committed and pushed with the next 2-hourly push
-17:12:57 network coverage jihomoravsky 49_16 49_17 48_17
-17:13:11 network: 49_16 - 78 superseded road pieces and 0 changed turn restrictions retired
-17:13:11 network: 49_17 - 6 superseded road pieces and 0 changed turn restrictions retired
-17:13:11 network: 48_17 - 11 superseded road pieces and 0 changed turn restrictions retired
-17:13:12 network (coverage): 3 squares written, 0 capped, 39 ways refused (access/class/direction), 1565 turn restrictions kept, 58 via-way restrictions not encoded
-17:13:12 saved on disk - committed and pushed with the next 2-hourly push
-17:13:12 network coverage niedersachsen 51_9 51_10 52_6 52_7 52_8 52_9 52_10 53_6 53_7 53_8 53_9 53_10 53_11 54_7
-17:14:18 network: 52_8 - 119 superseded road pieces and 0 changed turn restrictions retired
-17:14:18 network: 53_9 - 62 superseded road pieces and 0 changed turn restrictions retired
 17:14:19 network: 53_8 - 42 superseded road pieces and 0 changed turn restrictions retired
 17:14:19 network: 53_10 - 32 superseded road pieces and 0 changed turn restrictions retired
 17:14:19 network: 52_9 - 112 superseded road pieces and 0 changed turn restrictions retired
@@ -298,3 +111,190 @@
 17:20:06 network (coverage): 3 squares written, 4 capped, 7 ways refused (access/class/direction), 2109 turn restrictions kept, 5 via-way restrictions not encoded
 17:20:07 saved on disk - committed and pushed with the next 2-hourly push
 17:20:07 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
+17:20:18 network coverage INCOMPLETE - the rides follow {"regionsWanted":185,"untouched":0,"squaresCovered":666,"cappedSquares":800,"partlyCapped":104,"complete":false,"done":172,"empty":0,"retry":0,"failed":0,"capped":13}
+17:20:19 0 router builds planned (0 single regions, 0 border crossings), 0 rides not yet done, 0 rides fit no region
+17:20:19 second pass: 138 rides without a stored road - routed in small boxes cut from their region
+17:20:19 downloading duesseldorf-regbez 208 MB
+17:22:37 downloading gelderland 187 MB
+17:23:15 downloading koeln-regbez 215 MB
+17:24:14 == duesseldorf-regbez+gelderland+koeln-regbez: 12 rides in 1 boxes
+17:26:38 duesseldorf-regbez+gelderland+koeln-regbez second pass: 12 new roads, 0 refused · catalogue now 1406 roads
+17:26:39 saved on disk - committed and pushed with the next 2-hourly push
+17:26:39 downloading poland 2024 MB
+17:32:02 == poland: 11 rides in 3 boxes
+17:38:16 poland second pass: 11 new roads, 0 refused · catalogue now 1417 roads
+17:38:16 saved on disk - committed and pushed with the next 2-hourly push
+17:38:16 downloading mittelfranken 92 MB
+17:38:41 downloading oberbayern 249 MB
+17:39:49 downloading stuttgart-regbez 203 MB
+17:41:09 == mittelfranken+oberbayern+stuttgart-regbez: 10 rides in 1 boxes
+17:42:04 mittelfranken+oberbayern+stuttgart-regbez second pass: 10 new roads, 0 refused · catalogue now 1427 roads
+17:42:04 saved on disk - committed and pushed with the next 2-hourly push
+17:42:05 downloading berlin 96 MB
+17:42:25 downloading brandenburg 284 MB
+17:43:03 downloading sachsen-anhalt 170 MB
+17:43:50 == berlin+brandenburg+sachsen-anhalt: 10 rides in 1 boxes
+17:45:15 berlin+brandenburg+sachsen-anhalt second pass: 10 new roads, 0 refused · catalogue now 1437 roads
+17:45:16 saved on disk - committed and pushed with the next 2-hourly push
+17:45:16 downloading champagne-ardenne 101 MB
+17:45:30 downloading ile-de-france 325 MB
+17:46:38 == champagne-ardenne+ile-de-france: 8 rides in 1 boxes
+17:47:44 champagne-ardenne+ile-de-france second pass: 8 new roads, 0 refused · catalogue now 1445 roads
+17:47:44 saved on disk - committed and pushed with the next 2-hourly push
+17:47:45 downloading centre 235 MB
+17:48:11 downloading ile-de-france 325 MB
+17:49:05 == centre+ile-de-france: 6 rides in 1 boxes
+17:50:51 centre+ile-de-france second pass: 6 new roads, 0 refused · catalogue now 1451 roads
+17:50:51 saved on disk - committed and pushed with the next 2-hourly push
+17:50:52 downloading jordan 30 MB
+17:50:57 downloading syria 80 MB
+17:51:28 == jordan+syria: 6 rides in 1 boxes
+17:51:40 jordan+syria second pass: 6 new roads, 0 refused · catalogue now 1457 roads
+17:51:41 saved on disk - committed and pushed with the next 2-hourly push
+17:51:41 downloading china 1567 MB
+17:56:53 == china: 6 rides in 3 boxes
+17:59:58 china second pass: 6 new roads, 0 refused · catalogue now 1463 roads
+17:59:58 saved on disk - committed and pushed with the next 2-hourly push
+17:59:58 downloading duesseldorf-regbez 208 MB
+18:00:16 downloading gelderland 187 MB
+18:00:37 downloading utrecht 95 MB
+18:01:32 == duesseldorf-regbez+gelderland+utrecht: 6 rides in 1 boxes
+18:03:05 duesseldorf-regbez+gelderland+utrecht second pass: 6 new roads, 0 refused · catalogue now 1469 roads
+18:03:05 saved on disk - committed and pushed with the next 2-hourly push
+18:03:06 downloading alsace 126 MB
+18:03:26 downloading lorraine 164 MB
+18:04:26 == alsace+lorraine: 5 rides in 1 boxes
+18:05:26 alsace+lorraine second pass: 5 new roads, 0 refused · catalogue now 1474 roads
+18:05:27 saved on disk - committed and pushed with the next 2-hourly push
+18:05:27 downloading great-britain 2104 MB
+18:12:33 == great-britain: 4 rides in 2 boxes
+18:16:30 great-britain second pass: 4 new roads, 0 refused · catalogue now 1478 roads
+18:16:31 saved on disk - committed and pushed with the next 2-hourly push
+18:16:31 downloading kosovo 29 MB
+18:16:35 downloading serbia 232 MB
+18:17:09 == kosovo+serbia: 4 rides in 1 boxes
+18:17:32 kosovo+serbia second pass: 4 new roads, 0 refused · catalogue now 1482 roads
+18:17:33 saved on disk - committed and pushed with the next 2-hourly push
+18:17:33 downloading hessen 332 MB
+18:18:29 downloading stuttgart-regbez 203 MB
+18:19:10 downloading unterfranken 100 MB
+18:19:56 == hessen+stuttgart-regbez+unterfranken: 3 rides in 1 boxes
+18:21:06 hessen+stuttgart-regbez+unterfranken second pass: 3 new roads, 0 refused · catalogue now 1485 roads
+18:21:06 saved on disk - committed and pushed with the next 2-hourly push
+18:21:06 downloading bosnia-herzegovina 155 MB
+18:21:26 downloading serbia 232 MB
+18:22:31 == bosnia-herzegovina+serbia: 3 rides in 1 boxes
+18:22:59 bosnia-herzegovina+serbia second pass: 3 new roads, 0 refused · catalogue now 1488 roads
+18:22:59 saved on disk - committed and pushed with the next 2-hourly push
+18:23:00 downloading thueringen 153 MB
+18:23:21 downloading unterfranken 100 MB
+18:23:47 == thueringen+unterfranken: 3 rides in 1 boxes
+18:24:31 thueringen+unterfranken second pass: 3 new roads, 0 refused · catalogue now 1491 roads
+18:24:31 saved on disk - committed and pushed with the next 2-hourly push
+18:24:31 downloading latvia 135 MB
+18:25:07 downloading lithuania 214 MB
+18:25:47 == latvia+lithuania: 2 rides in 1 boxes
+18:26:11 latvia+lithuania second pass: 2 new roads, 0 refused · catalogue now 1493 roads
+18:26:11 saved on disk - committed and pushed with the next 2-hourly push
+18:26:12 downloading brandenburg 284 MB
+18:27:18 downloading sachsen-anhalt 170 MB
+18:27:54 == brandenburg+sachsen-anhalt: 2 rides in 1 boxes
+18:29:07 brandenburg+sachsen-anhalt second pass: 2 new roads, 0 refused · catalogue now 1495 roads
+18:29:08 saved on disk - committed and pushed with the next 2-hourly push
+18:29:08 downloading us-west 3280 MB
+18:42:39 == us-west: 2 rides in 1 boxes
+18:44:34 us-west second pass: 2 new roads, 0 refused · catalogue now 1497 roads
+18:44:34 saved on disk - committed and pushed with the next 2-hourly push
+18:44:34 downloading bourgogne 192 MB
+18:45:05 downloading franche-comte 119 MB
+18:45:46 == bourgogne+franche-comte: 2 rides in 1 boxes
+18:46:36 bourgogne+franche-comte second pass: 2 new roads, 0 refused · catalogue now 1499 roads
+18:46:36 saved on disk - committed and pushed with the next 2-hourly push
+18:46:37 downloading bosnia-herzegovina 155 MB
+18:47:06 downloading croatia 193 MB
+18:47:43 downloading montenegro 33 MB
+18:48:06 == bosnia-herzegovina+croatia+montenegro: 2 rides in 1 boxes
+18:48:30 bosnia-herzegovina+croatia+montenegro second pass: 2 new roads, 0 refused · catalogue now 1501 roads
+18:48:30 saved on disk - committed and pushed with the next 2-hourly push
+18:48:31 downloading croatia 193 MB
+18:48:46 downloading slovenia 300 MB
+18:49:40 == croatia+slovenia: 2 rides in 1 boxes
+18:50:35 croatia+slovenia second pass: 2 new roads, 0 refused · catalogue now 1503 roads
+18:50:36 saved on disk - committed and pushed with the next 2-hourly push
+18:50:36 downloading karlovarsky 29 MB
+18:50:43 downloading oberfranken 91 MB
+18:50:53 downloading sachsen 258 MB
+18:52:00 == karlovarsky+oberfranken+sachsen: 2 rides in 1 boxes
+18:52:46 karlovarsky+oberfranken+sachsen second pass: 2 new roads, 0 refused · catalogue now 1505 roads
+18:52:46 saved on disk - committed and pushed with the next 2-hourly push
+18:52:46 downloading hamburg 52 MB
+18:52:58 downloading mecklenburg-vorpommern 123 MB
+18:53:08 downloading schleswig-holstein 152 MB
+18:53:38 == hamburg+mecklenburg-vorpommern+schleswig-holstein: 2 rides in 1 boxes
+18:54:28 hamburg+mecklenburg-vorpommern+schleswig-holstein second pass: 2 new roads, 0 refused · catalogue now 1507 roads
+18:54:28 saved on disk - committed and pushed with the next 2-hourly push
+18:54:29 downloading mittelfranken 92 MB
+18:54:47 downloading stuttgart-regbez 203 MB
+18:55:20 downloading tuebingen-regbez 123 MB
+18:56:16 == mittelfranken+stuttgart-regbez+tuebingen-regbez: 2 rides in 1 boxes
+18:57:19 mittelfranken+stuttgart-regbez+tuebingen-regbez second pass: 2 new roads, 0 refused · catalogue now 1509 roads
+18:57:19 saved on disk - committed and pushed with the next 2-hourly push
+18:57:20 downloading mecklenburg-vorpommern 123 MB
+18:57:38 downloading schleswig-holstein 152 MB
+18:58:22 == mecklenburg-vorpommern+schleswig-holstein: 2 rides in 1 boxes
+18:58:47 mecklenburg-vorpommern+schleswig-holstein second pass: 2 new roads, 0 refused · catalogue now 1511 roads
+18:58:48 saved on disk - committed and pushed with the next 2-hourly push
+18:58:48 downloading alsace 126 MB
+18:59:04 downloading karlsruhe-regbez 148 MB
+18:59:49 == alsace+karlsruhe-regbez: 2 rides in 1 boxes
+19:00:48 alsace+karlsruhe-regbez second pass: 2 new roads, 0 refused · catalogue now 1513 roads
+19:00:48 saved on disk - committed and pushed with the next 2-hourly push
+19:00:48 downloading karlsruhe-regbez 148 MB
+19:01:17 downloading mittelfranken 92 MB
+19:01:39 downloading stuttgart-regbez 203 MB
+19:02:20 == karlsruhe-regbez+mittelfranken+stuttgart-regbez: 2 rides in 1 boxes
+19:03:33 karlsruhe-regbez+mittelfranken+stuttgart-regbez second pass: 2 new roads, 0 refused · catalogue now 1515 roads
+19:03:33 saved on disk - committed and pushed with the next 2-hourly push
+19:03:33 downloading us/tennessee 183 MB
+19:04:00 downloading us/virginia 410 MB
+19:05:04 == us/tennessee+us/virginia: 1 rides in 1 boxes
+19:05:35 us/tennessee+us/virginia second pass: 1 new roads, 0 refused · catalogue now 1516 roads
+19:05:35 saved on disk - committed and pushed with the next 2-hourly push
+19:05:36 downloading kyrgyzstan 74 MB
+19:05:53 downloading tajikistan 46 MB
+19:06:05 == kyrgyzstan+tajikistan: 1 rides in 1 boxes
+19:06:28 kyrgyzstan+tajikistan second pass: 1 new roads, 0 refused · catalogue now 1517 roads
+19:06:28 saved on disk - committed and pushed with the next 2-hourly push
+19:06:28 downloading croatia 193 MB
+19:06:47 downloading montenegro 33 MB
+19:07:02 == croatia+montenegro: 1 rides in 1 boxes
+19:07:20 croatia+montenegro second pass: 1 new roads, 0 refused · catalogue now 1518 roads
+19:07:20 saved on disk - committed and pushed with the next 2-hourly push
+19:07:20 downloading japan 2461 MB
+19:10:26 == japan: 1 rides in 1 boxes
+19:12:24 japan second pass: 1 new roads, 0 refused · catalogue now 1519 roads
+19:12:24 saved on disk - committed and pushed with the next 2-hourly push
+19:12:24 downloading gcc-states 246 MB
+19:12:56 == gcc-states: 1 rides in 1 boxes
+19:13:10 gcc-states second pass: 0 new roads, 1 refused · catalogue now 1519 roads
+19:13:10 saved on disk - committed and pushed with the next 2-hourly push
+19:13:10 downloading malopolskie 195 MB
+19:13:26 downloading moravskoslezky 77 MB
+19:13:37 downloading slaskie 178 MB
+19:14:15 == malopolskie+moravskoslezky+slaskie: 1 rides in 1 boxes
+19:15:29 malopolskie+moravskoslezky+slaskie second pass: 1 new roads, 0 refused · catalogue now 1520 roads
+19:15:30 saved on disk - committed and pushed with the next 2-hourly push
+19:15:30 downloading aquitaine 284 MB
+19:16:16 downloading pais-vasco 66 MB
+19:16:39 == aquitaine+pais-vasco: 1 rides in 1 boxes
+19:17:07 aquitaine+pais-vasco second pass: 1 new roads, 0 refused · catalogue now 1521 roads
+19:17:07 saved on disk - committed and pushed with the next 2-hourly push
+19:17:08 downloading sachsen 258 MB
+19:17:54 downloading sachsen-anhalt 170 MB
+19:18:47 == sachsen+sachsen-anhalt: 1 rides in 1 boxes
+19:19:26 sachsen+sachsen-anhalt second pass: 1 new roads, 0 refused · catalogue now 1522 roads
+19:19:26 saved on disk - committed and pushed with the next 2-hourly push
+19:19:27 downloading luxembourg 46 MB
+19:19:32 downloading rheinland-pfalz 264 MB
+19:20:22 downloading saarland 53 MB
+19:20:47 == luxembourg+rheinland-pfalz+saarland: 1 rides in 1 boxes
