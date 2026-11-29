@@ -1,24 +1,7 @@
-14:04:47 rides in the catalogue: 9145
-14:04:47 reading the Geofabrik region index
-14:05:49 road files made compact: 3076 files, 352844318 -> 260143018 bytes (92701300 bytes freed)
-14:05:56 network coverage: cs-autopilot (1).yml checks du [ "$S" -ge 950 ] - site 858.7 MiB (du), at most 945 MiB for road growth
-14:05:56 network coverage: Pages package 937676800 bytes of 1040000000 (exact tar), road files 260259805 bytes - road-file budget this run 349662266 bytes (89402461 bytes of room)
-14:05:59 network coverage: schleswig-holstein opened again for 54_7 (r92: Rhone-Alpes size limit / border squares)
-14:05:59 network coverage: norfolk opened again for 53_0 53_1 (r92: Rhone-Alpes size limit / border squares)
-14:05:59 network coverage: valencia opened again for 39_1 40_1 (r92: Rhone-Alpes size limit / border squares)
-14:05:59 network coverage: denmark opened again for 54_13 54_14 54_15 55_7 56_7 56_11 57_7 57_11 (r92: Rhone-Alpes size limit / border squares)
-14:05:59 network coverage: wales opened again for 52_-6 53_-6 (r92: Rhone-Alpes size limit / border squares)
-14:05:59 network coverage schleswig-holstein 53_9 53_10 54_7 54_8 54_9 54_10 54_11
-14:06:37 network (coverage): 0 squares written, 0 capped, 44 ways refused (access/class/direction), 3888 turn restrictions kept, 67 via-way restrictions not encoded
-14:06:54 network coverage norfolk 52_0 52_1 53_0 53_1
-14:07:12 network (coverage): 0 squares written, 0 capped, 4 ways refused (access/class/direction), 216 turn restrictions kept, 34 via-way restrictions not encoded
-14:07:13 saved on disk - committed and pushed with the next 2-hourly push
-14:07:13 network coverage valencia 38_-1 38_0 39_0 39_1 40_1 40_-1 40_0 39_-2 39_-1
-14:07:57 network (coverage): 0 squares written, 0 capped, 7 ways refused (access/class/direction), 4248 turn restrictions kept, 67 via-way restrictions not encoded
-14:07:57 saved on disk - committed and pushed with the next 2-hourly push
-14:07:57 network coverage denmark 54_9 54_10 54_11 54_12 54_13 54_14 54_15 55_7 55_8 55_9 55_10 55_11 55_12 55_14 55_15 56_7 56_8 56_9 56_10 56_11 56_12 57_7 57_8 57_9 57_10 57_11
-14:10:32 network (coverage): 0 squares written, 0 capped, 54 ways refused (access/class/direction), 3440 turn restrictions kept, 279 via-way restrictions not encoded
-14:10:32 saved on disk - committed and pushed with the next 2-hourly push
-14:10:32 network coverage wales 51_-6 51_-5 51_-4 51_-3 52_-6 52_-5 52_-4 53_-6 53_-5 53_-4
-14:11:21 network (coverage): 0 squares written, 0 capped, 45 ways refused (access/class/direction), 595 turn restrictions kept, 154 via-way restrictions not encoded
-14:11:22 saved on disk - committed and pushed with the next 2-hourly push
+15:34:46 rides in the catalogue: 9145
+15:34:46 reading the Geofabrik region index
+15:34:50 network coverage: cs-autopilot (1).yml checks du [ "$S" -ge 950 ] - site 863.6 MiB (du), at most 945 MiB for road growth
+15:34:50 network coverage: Pages package 942827520 bytes of 1040000000 (exact tar), road files 260259805 bytes - road-file budget this run 344520989 bytes (84261184 bytes of room)
+15:34:52 network coverage: 172 regions reopened to add their tertiary roads
+15:34:52 network coverage nord-ovest 44_9 44_8 43_8 43_9
+15:36:35 network (coverage): 3 squares written, 0 capped, 434 ways refused (access/class/direction), 34303 turn restrictions kept, 1295 via-way restrictions not encoded
