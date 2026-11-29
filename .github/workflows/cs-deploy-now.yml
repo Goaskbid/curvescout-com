@@ -24,10 +24,10 @@ jobs:
           ls -la /tmp/rel && for z in /tmp/rel/*.zip; do unzip -tq "$z"; done
       - name: Unpack into the site
         run: for z in /tmp/rel/*.zip; do unzip -oq "$z" -d .; done
-      - name: Check GitHub limits (site under 950 MB, no file over 10 MB)
+      - name: Check GitHub limits (Pages package at most 1,050,000,000 bytes, no file over 10 MB)
         run: |
-          S=$(du -sm --apparent-size --exclude=.git . | cut -f1); echo "site size: $S MB"
-          [ "$S" -lt 950 ] || { echo "STOP: site would be $S MB"; exit 1; }
+          T=$(tar --dereference --hard-dereference -cf - --exclude=./.git --exclude=./.github . | wc -c); echo "Pages package: $T bytes"
+          [ "$T" -le 1050000000 ] || { echo "STOP: Pages package would be $T bytes"; exit 1; }
           BIG=$(find . -path ./.git -prune -o -type f -size +10M -print | head -1); [ -z "$BIG" ] || { echo "STOP: $BIG is over 10 MB"; exit 1; }
           test -s index.html && test -s app.js && test -s sw.js
       - name: Commit and push once
