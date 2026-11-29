@@ -5,7 +5,7 @@
 /* r34 audit CS-R34-008: every release cache is named curvescout-app-<build>, and cleanup recognises exactly that family
    (plus the two older namings) - a later release can never leave this one behind, and code is only ever read from the
    current release's own cache (no global caches.match that could hand out an old app.js). */
-const V = 'curvescout-app-r99-20261129';
+const V = 'curvescout-app-r102-20261129';
 const OWN_RELEASE = k => /^curvescout-app-[\w.-]+$/.test(k) || /^curvescout-[0-9a-f]{6,}$/.test(k) || /^curvescout-r\d+-\d{8}$/.test(k);
 const fromV = (req) => caches.open(V).then(c => c.match(req));
 /* ---- AN UPDATE MUST NOT TAKE A RIDER'S ROUTES ----
@@ -169,7 +169,7 @@ self.addEventListener('fetch', e => {
      Cache-first kept a phone on the old app after every release, until a second reload. The page and the files that
      make the app (index, app.js, styles, config, the mapper) are now asked from the network first, with the cached copy
      as the offline fallback and after 4 s of no answer. Pictures and the map library stay cache-first. */
-  const shellFile = req.mode === 'navigate' || /\/release-manifest\.json(?:\.gz)?$/.test(url.pathname) || /\/(index\.html|app\.js|styles\.css|config\.js|sw\.js)?$/.test(url.pathname);
+  const shellFile = req.mode === 'navigate' || /\/release-manifest\.json(?:\.gz)?$/.test(url.pathname) || /\/(index\.html|app\.js|styles\.css|config\.js|sw\.js)?$/.test(url.pathname) || /\/assets\/(page|seo-plan)\.css$/.test(url.pathname);   /* r102: the shared page styles are asked from the network first too, so a style fix reaches every visitor */
   if (shellFile) {
     e.respondWith(new Promise(resolve => {
       let done = false;

@@ -163,4 +163,10 @@ footer .fcols{display:grid;gap:22px;grid-template-columns:1fr}
 .socialNote{color:var(--dim,#6f6d66);font-size:.76rem;margin:0 0 4px;letter-spacing:.1em;text-transform:uppercase}
 @media(max-width:600px){.social a,.social span.soon{width:38px;height:38px}}
 
-.note{color:var(--dim);font-size:.8rem;margin-top:8px}
+.note{color:var(--dim);font-size:.8rem;margin-top:8px}/* r102 (owner: "no horizontal scrolling on any phone"): long URLs, citations and table cells wrap instead of widening the page;
+   media and tables never exceed the column; the root clips anything left over (clip, not hidden: sticky headers keep working) */
+html{overflow-x:clip}
+p,li,td,th,dd,dt,pre,code,a,h1,h2,h3,h4,figcaption,blockquote{overflow-wrap:anywhere}
+pre{white-space:pre-wrap}
+img,svg,video,iframe,canvas,table{max-width:100%}
+.lgTable{table-layout:fixed;word-break:normal}
