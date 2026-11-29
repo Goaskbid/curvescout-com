@@ -10,3 +10,15 @@
 14:05:59 network coverage: wales opened again for 52_-6 53_-6 (r92: Rhone-Alpes size limit / border squares)
 14:05:59 network coverage schleswig-holstein 53_9 53_10 54_7 54_8 54_9 54_10 54_11
 14:06:37 network (coverage): 0 squares written, 0 capped, 44 ways refused (access/class/direction), 3888 turn restrictions kept, 67 via-way restrictions not encoded
+14:06:54 network coverage norfolk 52_0 52_1 53_0 53_1
+14:07:12 network (coverage): 0 squares written, 0 capped, 4 ways refused (access/class/direction), 216 turn restrictions kept, 34 via-way restrictions not encoded
+14:07:13 saved on disk - committed and pushed with the next 2-hourly push
+14:07:13 network coverage valencia 38_-1 38_0 39_0 39_1 40_1 40_-1 40_0 39_-2 39_-1
+14:07:57 network (coverage): 0 squares written, 0 capped, 7 ways refused (access/class/direction), 4248 turn restrictions kept, 67 via-way restrictions not encoded
+14:07:57 saved on disk - committed and pushed with the next 2-hourly push
+14:07:57 network coverage denmark 54_9 54_10 54_11 54_12 54_13 54_14 54_15 55_7 55_8 55_9 55_10 55_11 55_12 55_14 55_15 56_7 56_8 56_9 56_10 56_11 56_12 57_7 57_8 57_9 57_10 57_11
+14:10:32 network (coverage): 0 squares written, 0 capped, 54 ways refused (access/class/direction), 3440 turn restrictions kept, 279 via-way restrictions not encoded
+14:10:32 saved on disk - committed and pushed with the next 2-hourly push
+14:10:32 network coverage wales 51_-6 51_-5 51_-4 51_-3 52_-6 52_-5 52_-4 53_-6 53_-5 53_-4
+14:11:21 network (coverage): 0 squares written, 0 capped, 45 ways refused (access/class/direction), 595 turn restrictions kept, 154 via-way restrictions not encoded
+14:11:22 saved on disk - committed and pushed with the next 2-hourly push
