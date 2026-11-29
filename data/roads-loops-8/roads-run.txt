@@ -5,3 +5,22 @@
 22:29:25 network coverage: 172 regions reopened to retire superseded road pieces (r100)
 22:29:25 network coverage nord-ovest 44_9 44_8 43_8 43_9
 22:31:51 network (coverage): 3 squares written, 0 capped, 434 ways refused (access/class/direction), 34303 turn restrictions kept, 1295 via-way restrictions not encoded
+22:31:54 network coverage franche-comte 47_5 47_6 46_6 46_5
+22:32:15 network: 47_5 - 10 superseded road pieces and 0 changed turn restrictions retired
+22:32:15 network: 46_5 - 6 superseded road pieces and 0 changed turn restrictions retired
+22:32:15 network (coverage): 4 squares written, 0 capped, 5 ways refused (access/class/direction), 1171 turn restrictions kept, 9 via-way restrictions not encoded
+22:32:16 saved on disk - committed and pushed with the next 2-hourly push
+22:32:16 network coverage rhone-alpes 44_4 44_5 45_3 45_4 45_5 46_3 46_4 46_6 46_5 45_6
+22:33:12 network: 44_4 - 4 superseded road pieces and 0 changed turn restrictions retired
+22:33:13 network: 44_5 - 1 superseded road pieces and 0 changed turn restrictions retired
+22:33:13 network: 46_5 - 4 superseded road pieces and 0 changed turn restrictions retired
+22:33:13 network: 46_4 - 4 superseded road pieces and 0 changed turn restrictions retired
+22:33:14 network: 45_3 - 4 superseded road pieces and 0 changed turn restrictions retired
+22:33:14 network: 46_3 - 1 superseded road pieces and 0 changed turn restrictions retired
+22:33:14 network (coverage): 10 squares written, 0 capped, 78 ways refused (access/class/direction), 6813 turn restrictions kept, 127 via-way restrictions not encoded
+22:33:15 saved on disk - committed and pushed with the next 2-hourly push
+22:33:15 network coverage alsace 47_7 48_7
+22:33:43 network (coverage): 2 squares written, 0 capped, 18 ways refused (access/class/direction), 1427 turn restrictions kept, 50 via-way restrictions not encoded
+22:33:43 saved on disk - committed and pushed with the next 2-hourly push
+22:33:43 network coverage nord-est 44_13 45_12 44_12
+22:35:44 network (coverage): 2 squares written, 0 capped, 383 ways refused (access/class/direction), 32262 turn restrictions kept, 933 via-way restrictions not encoded
