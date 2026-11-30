@@ -170,3 +170,19 @@ p,li,td,th,dd,dt,pre,code,a,h1,h2,h3,h4,figcaption,blockquote{overflow-wrap:anyw
 pre{white-space:pre-wrap}
 img,svg,video,iframe,canvas,table{max-width:100%}
 .lgTable{table-layout:fixed;word-break:normal}
+
+/* r108 premium: "Our analysis" as stat cards, the open-data download as a button (owner: "premiumise and beauty up all") */
+.cs-prime-panel.cs-analysis,section.cs-analysis{position:relative;border:1px solid rgba(243,154,159,.38);background:linear-gradient(160deg,rgba(243,154,159,.11),rgba(243,202,99,.04) 55%,rgba(255,255,255,0));border-radius:16px;padding:1.25rem 1.1rem 1rem;box-shadow:0 12px 32px rgba(0,0,0,.28)}
+.cs-analysis h2{display:flex;align-items:center;gap:.55rem;margin-top:0}
+.cs-analysis h2::before{content:"";flex:none;width:.6rem;height:.6rem;border-radius:50%;background:#f39a9f;box-shadow:0 0 0 4px rgba(243,154,159,.2)}
+.cs-analysis ul{list-style:none;padding:0;margin:.9rem 0;display:grid;gap:.6rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr))}
+.cs-analysis li{margin:0;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:.8rem .9rem;line-height:1.45;font-size:.94em;min-width:0}
+.cs-analysis li b{display:block;font-family:'Bricolage Condensed',system-ui,sans-serif;font-size:1.5em;font-weight:700;line-height:1.15;letter-spacing:.01em;color:#fff;margin-bottom:.25rem}
+.cs-analysis .small{font-size:.8em;opacity:.8;border-top:1px solid rgba(255,255,255,.09);padding-top:.7rem;margin:0}
+a.cs-dl{display:flex;flex-direction:column;gap:.25rem;padding:1rem 1.15rem;border-radius:14px;border:1px solid rgba(243,154,159,.5);background:linear-gradient(160deg,rgba(243,154,159,.15),rgba(255,255,255,0));text-decoration:none;color:inherit;font-weight:650;max-width:34rem;overflow-wrap:anywhere;box-shadow:0 10px 26px rgba(0,0,0,.25)}
+a.cs-dl span{font-size:.72em;letter-spacing:.14em;text-transform:uppercase;color:#f39a9f}
+a.cs-dl small{font-weight:400;opacity:.78;font-size:.82em}
+a.cs-dl:hover{border-color:#f39a9f;background:linear-gradient(160deg,rgba(243,154,159,.24),rgba(255,255,255,0))}
+.cs-analysis li b span{font-size:.62em;font-weight:600;opacity:.72;letter-spacing:0}
+.cs-pagehead{margin:1.4rem 0 .8rem}
+.cs-mtable{width:100%;border-collapse:collapse}.cs-mtable th,.cs-mtable td{overflow-wrap:normal;word-break:normal;hyphens:auto;vertical-align:top;padding:.55rem .5rem;border-bottom:1px solid rgba(255,255,255,.1)}.cs-mtable th{text-align:left;font-size:.85em;letter-spacing:.04em;opacity:.85}.cs-mtable td:first-child,.cs-mtable th:first-child{font-weight:650}.cs-mtable td:nth-child(2),.cs-mtable th:nth-child(2){white-space:nowrap}
