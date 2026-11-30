@@ -5,7 +5,7 @@
 /* r34 audit CS-R34-008: every release cache is named curvescout-app-<build>, and cleanup recognises exactly that family
    (plus the two older namings) - a later release can never leave this one behind, and code is only ever read from the
    current release's own cache (no global caches.match that could hand out an old app.js). */
-const V = 'curvescout-app-r108-20261130';
+const V = 'curvescout-app-r110-20261130';
 const OWN_RELEASE = k => /^curvescout-app-[\w.-]+$/.test(k) || /^curvescout-[0-9a-f]{6,}$/.test(k) || /^curvescout-r\d+-\d{8}$/.test(k);
 const fromV = (req) => caches.open(V).then(c => c.match(req));
 /* ---- AN UPDATE MUST NOT TAKE A RIDER'S ROUTES ----
@@ -135,6 +135,30 @@ async function csPrimeContentFetch(req) {
   } finally { clearTimeout(timer); }
 }
 
+/* r109 (audit r108 M1): ORIGINAL URLS KEEP WORKING AFTER THE MOVE TO .json.gz.
+   The road job replaced the plain data files (rides, stories, places, towns, card packs) with gzip copies. The current app asks
+   for the .gz; an app already open with older code still asks for the plain URL, which no longer exists on the server. Here the
+   worker answers that plain URL from the .gz: same JSON, same URL, nothing reloaded. It is kept in the saved-data cache under the
+   plain URL, so an older app finds it offline too; if the .gz cannot be read, the plain URL is asked exactly as before. */
+const CS_GZ_MOVED = /\/data\/(derived|prose|places|towns|index\/cardpacks)\/(?![^/]*(?:index|manifest))[^/?#]+\.json$/;
+async function csMovedJson(req) {
+  const cache = await caches.open(ROUTES);
+  if (typeof DecompressionStream !== 'function') return csPrimeContentFetch(req);
+  const controller = new AbortController(); const timer = setTimeout(() => controller.abort(), 8000);
+  try {
+    const gz = await fetch(new URL(req.url).href.replace(/(\?.*)?$/, '.gz'), { cache: 'no-cache', signal: controller.signal });
+    if (gz && gz.ok) {
+      const text = await new Response(gz.body.pipeThrough(new DecompressionStream('gzip'))).text();
+      JSON.parse(text);                                   /* only a complete, valid document is ever handed out */
+      const res = new Response(text, { status: 200, headers: { 'content-type': 'application/json; charset=utf-8', 'x-cs-from': 'gzip' } });
+      try { await cache.put(req, res.clone()); } catch (_) {}
+      return res;
+    }
+  } catch (_) { /* fall through to the plain URL and the saved copy */ }
+  finally { clearTimeout(timer); }
+  return csPrimeContentFetch(req);
+}
+
 self.addEventListener('fetch', e => {
   const req = e.request;
   if (req.method !== 'GET') return;
@@ -146,6 +170,8 @@ self.addEventListener('fetch', e => {
      that runs (csMapKeep) and for map files already kept does the worker step in; all other map traffic is untouched. */
   if (url.hostname === 'tiles.openfreemap.org' && (MAPKEEP || MAPSET.has(req.url))) { e.respondWith(csMapFetch(req)); return; }
   if (url.origin !== location.origin) return; // weather, wiki, overpass: straight to network
+
+  if (CS_GZ_MOVED.test(url.pathname)) { e.respondWith(csMovedJson(req)); return; }   /* r109: an older open app asks for the plain URL */
 
   if (/\/data\/(?:ride\/|routes\/|derived\/|index\/)/.test(url.pathname) || /\/data\/derived-index\.json(?:\.gz)?$/.test(url.pathname)) {
     e.respondWith(csPrimeContentFetch(req)); return;
