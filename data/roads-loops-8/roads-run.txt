@@ -53,3 +53,4 @@
 09:13:11 network: size cap (374.5 MB) - 46_8 left out
 09:13:11 network: size cap (374.5 MB) - 45_7 left out
 09:13:11 network (coverage): 0 squares written, 2 capped, 182 ways refused (access/class/direction), 10616 turn restrictions kept, 302 via-way restrictions not encoded
+09:13:23 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
