@@ -1,6 +1,3 @@
-23:58:25 network: size cap (330.8 MB) - 47_29 left out
-23:58:25 network: size cap (330.8 MB) - 45_28 left out
-23:58:25 network: size cap (330.8 MB) - 48_27 left out
 23:58:25 network: size cap (330.8 MB) - 48_28 left out
 23:58:25 network (coverage): 0 squares written, 8 capped, 97 ways refused (access/class/direction), 2347 turn restrictions kept, 3 via-way restrictions not encoded
 23:58:25 saved on disk - committed and pushed with the next 2-hourly push
@@ -298,3 +295,6 @@
 00:10:49 network (coverage): 2 squares written, 54 capped, 22 ways refused (access/class/direction), 92 turn restrictions kept, 0 via-way restrictions not encoded
 00:10:49 saved on disk - committed and pushed with the next 2-hourly push
 00:10:49 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
+00:10:54 network coverage INCOMPLETE - the rides follow {"regionsWanted":185,"untouched":0,"squaresCovered":668,"cappedSquares":735,"partlyCapped":110,"complete":false,"done":172,"empty":0,"retry":0,"failed":0,"capped":13}
+00:10:55 0 router builds planned (0 single regions, 0 border crossings), 0 rides not yet done, 0 rides fit no region
+00:10:55 second pass: 0 rides without a stored road - routed in small boxes cut from their region
