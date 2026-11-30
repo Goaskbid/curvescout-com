@@ -4,3 +4,6 @@
 05:02:02 network coverage: Pages package 1027584000 bytes of 990000000 (exact tar), road files 346821747 bytes - road-file budget this run 346821747 bytes (0 bytes of room)
 05:32:03 zopfli: batch failed - spawnSync python3 ETIMEDOUT
 05:32:03 zopfli: 0 data files recompressed, 0 bytes saved, 0 already smallest, 7399 files next run
+05:32:07 network coverage INCOMPLETE - the rides follow {"regionsWanted":185,"untouched":0,"squaresCovered":668,"cappedSquares":735,"partlyCapped":110,"complete":false,"done":172,"empty":0,"retry":0,"failed":0,"capped":13}
+05:32:07 0 router builds planned (0 single regions, 0 border crossings), 0 rides not yet done, 0 rides fit no region
+05:32:07 second pass: 0 rides without a stored road - routed in small boxes cut from their region
