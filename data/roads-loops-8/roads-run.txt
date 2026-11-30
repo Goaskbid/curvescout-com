@@ -1,6 +1,3 @@
-07:09:22 network (coverage): 4 squares written, 0 capped, 49 ways refused (access/class/direction), 1062 turn restrictions kept, 91 via-way restrictions not encoded
-07:09:24 saved on disk - committed and pushed with the next 2-hourly push
-07:09:24 network coverage kujawsko-pomorskie 52_17 52_18 52_19 53_17 53_18 53_19
 07:09:52 network: 53_18 - 89 superseded road pieces and 0 changed turn restrictions retired
 07:09:52 network: 52_19 - 37 superseded road pieces and 0 changed turn restrictions retired
 07:09:52 network: 53_17 - 56 superseded road pieces and 0 changed turn restrictions retired
@@ -298,3 +295,6 @@
 07:27:49 network (coverage): 41 squares written, 9 capped, 135 ways refused (access/class/direction), 19245 turn restrictions kept, 5051 via-way restrictions not encoded
 07:27:51 saved on disk - committed and pushed with the next 2-hourly push
 07:27:51 network coverage: size cap reached - the remaining regions are recorded as capped (not covered)
+07:28:02 network coverage INCOMPLETE - the rides follow {"regionsWanted":185,"untouched":0,"squaresCovered":722,"cappedSquares":261,"partlyCapped":11,"complete":false,"done":174,"empty":0,"retry":0,"failed":0,"capped":11}
+07:28:02 0 router builds planned (0 single regions, 0 border crossings), 0 rides not yet done, 0 rides fit no region
+07:28:03 second pass: 0 rides without a stored road - routed in small boxes cut from their region
