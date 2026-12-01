@@ -5,7 +5,7 @@
 /* r34 audit CS-R34-008: every release cache is named curvescout-app-<build>, and cleanup recognises exactly that family
    (plus the two older namings) - a later release can never leave this one behind, and code is only ever read from the
    current release's own cache (no global caches.match that could hand out an old app.js). */
-const V = 'curvescout-app-r110-20261130';
+const V = 'curvescout-app-r112-20261130';
 const OWN_RELEASE = k => /^curvescout-app-[\w.-]+$/.test(k) || /^curvescout-[0-9a-f]{6,}$/.test(k) || /^curvescout-r\d+-\d{8}$/.test(k);
 const fromV = (req) => caches.open(V).then(c => c.match(req));
 /* ---- AN UPDATE MUST NOT TAKE A RIDER'S ROUTES ----
@@ -122,11 +122,14 @@ function handOver() {
 async function csPrimeContentFetch(req) {
   const cache = await caches.open(ROUTES);
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), 8000);
+  const timer = setTimeout(() => controller.abort(), 8000);   /* r111: 8 s for the server to START answering - never for the download itself */
   try {
     const response = await fetch(req, {cache:'no-cache',signal:controller.signal});
+    clearTimeout(timer);
     if (response && response.ok) {
-      try { await cache.put(req, response.clone()); } catch (_) { /* Quota does not discard a usable response. */ }
+      /* r111: the copy for offline use is written alongside the answer, not before it - a large road tile on a slow line was
+         read completely here first, ran past the 8 s and was cut off ("Failed to fetch", day without a road line) */
+      cache.put(req, response.clone()).catch(() => { /* Quota does not discard a usable response. */ });
       return response;
     }
     return (await cache.match(req)) || response || Response.error();
@@ -147,6 +150,7 @@ async function csMovedJson(req) {
   const controller = new AbortController(); const timer = setTimeout(() => controller.abort(), 8000);
   try {
     const gz = await fetch(new URL(req.url).href.replace(/(\?.*)?$/, '.gz'), { cache: 'no-cache', signal: controller.signal });
+    clearTimeout(timer);   /* r111: the 8 s is for the server to start answering; the file itself may take longer on a slow line */
     if (gz && gz.ok) {
       const text = await new Response(gz.body.pipeThrough(new DecompressionStream('gzip'))).text();
       JSON.parse(text);                                   /* only a complete, valid document is ever handed out */
