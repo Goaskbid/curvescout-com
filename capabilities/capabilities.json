@@ -1,0 +1,416 @@
+{
+ "site": "CurveScout",
+ "url": "https://curvescout.com/",
+ "updated": "2026-12-05",
+ "note": "Editable register of what CurveScout does today. One entry per capability; status is live unless it says otherwise. Every new feature is added here in the same release. Coverage figures are the site's own counts on the date above.",
+ "categories": [
+  {
+   "id": "find",
+   "name": "Finding a ride"
+  },
+  {
+   "id": "roadbook",
+   "name": "Roadbook and ride detail"
+  },
+  {
+   "id": "trips",
+   "name": "Multi-day trips"
+  },
+  {
+   "id": "ride",
+   "name": "On the road"
+  },
+  {
+   "id": "conditions",
+   "name": "Conditions, rules and seasons"
+  },
+  {
+   "id": "places",
+   "name": "Places along the way"
+  },
+  {
+   "id": "personal",
+   "name": "Your account-free tools"
+  },
+  {
+   "id": "open",
+   "name": "Open data, sources and reuse"
+  }
+ ],
+ "capabilities": [
+  {
+   "id": "start-search",
+   "cat": "find",
+   "name": "Rides ranked from your start",
+   "what": "Type a town, a pass or coordinates (or use your location) and every ride is sorted by how far it is from you and how well it fits the day you have.",
+   "coverage": "All rides in the library",
+   "link": "/",
+   "since": "in service by Nov 2026"
+  },
+  {
+   "id": "remember-start",
+   "cat": "find",
+   "name": "Your previous start, remembered",
+   "what": "The last start you searched from or planned a trip from is kept on your device and offered again on your next visit. Nothing is sent anywhere; Erase everything removes it.",
+   "coverage": "This device only",
+   "link": "/",
+   "since": "in service by Nov 2026",
+   "history": [
+    {
+     "date": "2026-12-05",
+     "change": "Trip-planner starts are remembered too"
+    }
+   ]
+  },
+  {
+   "id": "site-search",
+   "cat": "find",
+   "name": "Search from the browser bar",
+   "what": "curvescout.com/?q=Andermatt opens the rides from that place; browsers can add CurveScout as a search engine.",
+   "coverage": "Any place the geocoder finds",
+   "link": "/?q=Andermatt",
+   "since": "2026-12-05"
+  },
+  {
+   "id": "library",
+   "cat": "find",
+   "name": "Ride library by country",
+   "what": "Scouted motorcycle rides grouped by country and region, each with its own page.",
+   "coverage": "See the counts on the ride index",
+   "link": "/read/index.html",
+   "since": "in service by Nov 2026"
+  },
+  {
+   "id": "best-rides",
+   "cat": "find",
+   "name": "Best rides by country",
+   "what": "A short list of the strongest rides in each country, with why they made the list.",
+   "coverage": "93 countries",
+   "link": "/rides.html",
+   "since": "in service by Nov 2026"
+  },
+  {
+   "id": "swipe-atlas",
+   "cat": "find",
+   "name": "Swipe deck, atlas map and globe",
+   "what": "Three other ways in: swipe through rides one at a time, browse them on a map, or spin the globe.",
+   "coverage": "All rides",
+   "link": "/#/swipe",
+   "since": "in service by Nov 2026"
+  },
+  {
+   "id": "curve-score",
+   "cat": "roadbook",
+   "name": "Curve Score",
+   "what": "One number for how much riding a road gives you, with the method published.",
+   "coverage": "Every ride with a measured road",
+   "link": "/curve-score.html",
+   "since": "in service by Nov 2026"
+  },
+  {
+   "id": "roadbook",
+   "cat": "roadbook",
+   "name": "Stop-by-stop roadbook",
+   "what": "Every checkpoint with distance to go, clock time, height, what the road does next and a small map of the spot.",
+   "coverage": "Every ride",
+   "link": "/how-curvescout-works.html",
+   "since": "in service by Nov 2026",
+   "history": [
+    {
+     "date": "2026-12-05",
+     "change": "A stop with no photograph shows its own map across the row instead of an empty frame"
+    }
+   ]
+  },
+  {
+   "id": "elevation",
+   "cat": "roadbook",
+   "name": "Height profile with named passes",
+   "what": "The climb and descent of the whole ride, with summit, low point and named passes written on the chart.",
+   "coverage": "Rides with stored heights",
+   "link": "/how-curvescout-works.html",
+   "since": "in service by Nov 2026"
+  },
+  {
+   "id": "twistiness",
+   "cat": "roadbook",
+   "name": "Twisty, good and direct sections",
+   "what": "The road line coloured by how much it turns, measured against the rest of the same ride, with hairpin counts where the road has them.",
+   "coverage": "Rides with a measured road",
+   "link": "/how-curvescout-works.html",
+   "since": "in service by Nov 2026"
+  },
+  {
+   "id": "provenance",
+   "cat": "roadbook",
+   "name": "Where every number comes from",
+   "what": "Each figure on a ride page says whether it was measured, recorded or estimated.",
+   "coverage": "Every ride page",
+   "link": "/how-curvescout-works.html",
+   "since": "in service by Nov 2026"
+  },
+  {
+   "id": "edit-route",
+   "cat": "roadbook",
+   "name": "Bend the route yourself",
+   "what": "Drag the road on the map to ride a different way; the ride is routed again and can be undone.",
+   "coverage": "Where the road network is loaded",
+   "link": "/",
+   "since": "in service by Nov 2026"
+  },
+  {
+   "id": "reverse",
+   "cat": "roadbook",
+   "name": "Ride it the other way round",
+   "what": "Reverse a ride or a trip day where the road allows it, with a warning about one-way stretches.",
+   "coverage": "Rides and trip days",
+   "link": "/#/trip",
+   "since": "in service by Nov 2026"
+  },
+  {
+   "id": "trip-planner",
+   "cat": "trips",
+   "name": "Trip planner: one base, A to B or a tour",
+   "what": "A weekend or a holiday put together from scouted rides, a different road each day, with nights, transfers and a verdict on whether the plan is realistic.",
+   "coverage": "Wherever scouted rides are close enough to link",
+   "link": "/#/trip",
+   "since": "in service by Nov 2026"
+  },
+  {
+   "id": "trip-map",
+   "cat": "trips",
+   "name": "Trip map that fills in as it loads",
+   "what": "Each day appears on the map as soon as its own road is in hand; a day made of two rides shows both before the road joining them is routed.",
+   "coverage": "All planned trips",
+   "link": "/#/trip",
+   "since": "2026-12-05"
+  },
+  {
+   "id": "trip-days",
+   "cat": "trips",
+   "name": "Day cards with change and add",
+   "what": "Swap a day for another ride, add passes and sights along the way, mark a day as ridden.",
+   "coverage": "All planned trips",
+   "link": "/#/trip",
+   "since": "in service by Nov 2026"
+  },
+  {
+   "id": "low-sun",
+   "cat": "trips",
+   "name": "Low-sun warning",
+   "what": "With dates set, a leg that heads roughly into the sun when it is under 12 degrees is flagged on the stop it leads to, so a visor and sunglasses are ready.",
+   "coverage": "Trips with dates",
+   "link": "/#/trip",
+   "since": "2026-12-05"
+  },
+  {
+   "id": "sunset",
+   "cat": "trips",
+   "name": "Sunset check",
+   "what": "A day that would finish after sunset on the chosen date says so on its last stop.",
+   "coverage": "Trips with dates",
+   "link": "/#/trip",
+   "since": "in service by Nov 2026"
+  },
+  {
+   "id": "share-trip",
+   "cat": "trips",
+   "name": "Share, email and GPX for a trip",
+   "what": "One link carries the whole trip; email it to a friend or download every day as GPX.",
+   "coverage": "All planned trips",
+   "link": "/#/trip",
+   "since": "in service by Nov 2026"
+  },
+  {
+   "id": "navigator",
+   "cat": "ride",
+   "name": "CurveScout Ride navigator",
+   "what": "Turn-by-turn guidance with spoken directions and a screen for the bike or the car.",
+   "coverage": "Rides with a road line",
+   "link": "/features.html",
+   "since": "in service by Nov 2026"
+  },
+  {
+   "id": "handoff",
+   "cat": "ride",
+   "name": "Hand-off to other navigation apps",
+   "what": "GPX download for any app that imports it, plus direct links that open the ride in Google Maps or Apple Maps.",
+   "coverage": "Every ride",
+   "link": "/features.html",
+   "since": "in service by Nov 2026"
+  },
+  {
+   "id": "offline-map",
+   "cat": "ride",
+   "name": "Keep the map for no-signal valleys",
+   "what": "Fly the map along a ride once and the tiles you saw stay on the phone for when there are no bars.",
+   "coverage": "Any ride you prepare",
+   "link": "/features.html",
+   "since": "in service by Nov 2026"
+  },
+  {
+   "id": "print",
+   "cat": "ride",
+   "name": "Printable roadbook",
+   "what": "A tank-bag version of the roadbook without maps or buttons.",
+   "coverage": "Every ride",
+   "link": "/features.html",
+   "since": "in service by Nov 2026"
+  },
+  {
+   "id": "weather",
+   "cat": "conditions",
+   "name": "Weather at the top, not in the valley",
+   "what": "Forecasts for the high points of the ride on the day you choose.",
+   "coverage": "Days within the forecast range",
+   "link": "/features.html",
+   "since": "in service by Nov 2026"
+  },
+  {
+   "id": "passes",
+   "cat": "conditions",
+   "name": "Mountain passes and their seasons",
+   "what": "Height, usual opening months, the rides that cross each pass and status notes where an official source publishes them. CurveScout never declares a pass open.",
+   "coverage": "388 passes",
+   "link": "/passes/",
+   "since": "in service by Nov 2026"
+  },
+  {
+   "id": "calendar",
+   "cat": "conditions",
+   "name": "Riding calendar",
+   "what": "Seasons, pass openings and access rules by month.",
+   "coverage": "Countries with rules on file",
+   "link": "/calendar/",
+   "since": "in service by Nov 2026"
+  },
+  {
+   "id": "road-rules",
+   "cat": "conditions",
+   "name": "Road rules by country",
+   "what": "Vignettes and tolls, alcohol limits, speed limits and local quirks, shown on rides that cross a border.",
+   "coverage": "Countries with rules on file",
+   "link": "/calendar/rules/",
+   "since": "in service by Nov 2026"
+  },
+  {
+   "id": "avoid",
+   "cat": "conditions",
+   "name": "Avoid motorways, tolls or ferries",
+   "what": "Route around the road types you do not want; the ride is routed again.",
+   "coverage": "Where the road network is loaded",
+   "link": "/",
+   "since": "in service by Nov 2026"
+  },
+  {
+   "id": "fuel",
+   "cat": "places",
+   "name": "Fuel stations along the ride",
+   "what": "Mapped stations with brands, opening hours and 24/7 flags from OpenStreetMap; prices are not invented.",
+   "coverage": "Where OpenStreetMap has stations",
+   "link": "/sources-and-coverage.html",
+   "since": "in service by Nov 2026"
+  },
+  {
+   "id": "sights",
+   "cat": "places",
+   "name": "Viewpoints, sights and World Heritage near the road",
+   "what": "Places within a few kilometres of the stops, including UNESCO World Heritage sites with their own description.",
+   "coverage": "Where open sources list them",
+   "link": "/sources-and-coverage.html",
+   "since": "in service by Nov 2026"
+  },
+  {
+   "id": "photos",
+   "cat": "places",
+   "name": "Photographs of the stops",
+   "what": "Free-licence photographs from Wikimedia Commons, credited on the picture.",
+   "coverage": "Where Commons has a fitting photograph",
+   "link": "/sources-and-coverage.html",
+   "since": "in service by Nov 2026"
+  },
+  {
+   "id": "saved",
+   "cat": "personal",
+   "name": "Saved rides and saved trips",
+   "what": "Star rides and keep trips without an account; they stay in your browser.",
+   "coverage": "This device",
+   "link": "/#/saved",
+   "since": "in service by Nov 2026"
+  },
+  {
+   "id": "passport",
+   "cat": "personal",
+   "name": "Road atlas and passport",
+   "what": "Mark rides and countries you have ridden and watch your own map fill in.",
+   "coverage": "This device",
+   "link": "/#/passport",
+   "since": "in service by Nov 2026"
+  },
+  {
+   "id": "erase",
+   "cat": "personal",
+   "name": "Erase everything",
+   "what": "One button removes everything CurveScout keeps in your browser, offline copies included.",
+   "coverage": "This device",
+   "link": "/legal.html",
+   "since": "in service by Nov 2026"
+  },
+  {
+   "id": "open-table",
+   "cat": "open",
+   "name": "Best rides as an open table",
+   "what": "The best-rated rides as a CSV to read and cite.",
+   "coverage": "Best-rated rides",
+   "link": "/datasets.html",
+   "since": "in service by Nov 2026"
+  },
+  {
+   "id": "sources",
+   "cat": "open",
+   "name": "Sources and coverage",
+   "what": "Every source CurveScout reads, its licence and where coverage is thin.",
+   "coverage": "Whole site",
+   "link": "/sources-and-coverage.html",
+   "since": "in service by Nov 2026"
+  },
+  {
+   "id": "corrections",
+   "cat": "open",
+   "name": "Suggest a correction",
+   "what": "Tell us when a road, a stop or a rule is wrong.",
+   "coverage": "Whole site",
+   "link": "/corrections.html",
+   "since": "in service by Nov 2026"
+  },
+  {
+   "id": "feeds",
+   "cat": "open",
+   "name": "RSS and JSON feeds",
+   "what": "New and featured rides as RSS and as a JSON Feed.",
+   "coverage": "Featured rides",
+   "link": "/feed.xml",
+   "since": "in service by Nov 2026",
+   "history": [
+    {
+     "date": "2026-12-05",
+     "change": "JSON Feed added at /feeds/latest.json"
+    }
+   ]
+  }
+ ],
+ "planned": [
+  {
+   "name": "Fuel range guard",
+   "what": "Warn when the gap between mapped stations is longer than the bike's own range."
+  },
+  {
+   "name": "Group ride card",
+   "what": "One page for a group: meeting point, regroup stops and the ride's roadbook."
+  },
+  {
+   "name": "Stage splitter",
+   "what": "Cut a long ride into day stages at towns with places to stay."
+  }
+ ]
+}

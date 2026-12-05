@@ -186,3 +186,14 @@ a.cs-dl:hover{border-color:#f39a9f;background:linear-gradient(160deg,rgba(243,15
 .cs-analysis li b span{font-size:.62em;font-weight:600;opacity:.72;letter-spacing:0}
 .cs-pagehead{margin:1.4rem 0 .8rem}
 .cs-mtable{width:100%;border-collapse:collapse}.cs-mtable th,.cs-mtable td{overflow-wrap:normal;word-break:normal;hyphens:auto;vertical-align:top;padding:.55rem .5rem;border-bottom:1px solid rgba(255,255,255,.1)}.cs-mtable th{text-align:left;font-size:.85em;letter-spacing:.04em;opacity:.85}.cs-mtable td:first-child,.cs-mtable th:first-child{font-weight:650}.cs-mtable td:nth-child(2),.cs-mtable th:nth-child(2){white-space:nowrap}
+
+/* r113: the studio bar - the maker's other free tools, at the foot of the main pages - and a back-to-top link */
+.csStudio{max-width:1100px;margin:18px auto 8px;padding:14px 16px;border-top:1px solid rgba(255,255,255,.1)}
+.csStudioH{margin:0 0 8px;font:700 12px/1.3 var(--display,inherit);letter-spacing:.08em;text-transform:uppercase;color:#9aa0a6}
+.csStudio ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px}
+.csStudio a{display:flex;flex-direction:column;gap:2px;min-height:44px;padding:8px 12px;border-radius:12px;border:1px solid rgba(255,255,255,.12);text-decoration:none;color:inherit;background:rgba(255,255,255,.03)}
+.csStudio a:hover,.csStudio a:focus-visible{border-color:rgba(255,255,255,.35)}
+.csStudio b{font-size:15px}.csStudio span{font-size:13px;line-height:1.35;color:#b8bdc4;overflow-wrap:anywhere}
+.csToTop{position:fixed;right:14px;bottom:18px;z-index:50;width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#15171b;color:#fff;border:1px solid rgba(255,255,255,.3);text-decoration:none;font-size:20px;box-shadow:0 4px 14px rgba(0,0,0,.4)}
+
+body:has(.csToTop){padding-bottom:76px}

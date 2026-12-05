@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/">
+<ShortName>CurveScout</ShortName>
+<Description>Motorcycle rides from a start point</Description>
+<InputEncoding>UTF-8</InputEncoding>
+<Image height="16" width="16" type="image/png">https://curvescout.com/assets/curvescout-mark-192.png</Image>
+<Url type="text/html" method="get" template="https://curvescout.com/?q={searchTerms}"/>
+</OpenSearchDescription>

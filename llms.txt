@@ -5,6 +5,7 @@
 Facts about the site: made in Meilen, Switzerland; free to use; 1,172 rides rated best in 93 countries (see the open table below); every ride page states where each number comes from (measured, recorded or estimated).
 
 ## Start here
+- [What CurveScout can do](https://curvescout.com/capabilities/): every capability, its coverage and history (also as JSON)
 - [Best motorcycle rides](https://curvescout.com/rides.html): featured rides by country
 - [Ride library by country](https://curvescout.com/read/index.html): all ride records
 - [Riding calendar](https://curvescout.com/calendar/): seasons, pass openings and access rules

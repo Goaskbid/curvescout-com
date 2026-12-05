@@ -1,0 +1,129 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "CurveScout · Scouted motorcycle rides",
+ "home_page_url": "https://curvescout.com/",
+ "feed_url": "https://curvescout.com/feeds/latest.json",
+ "language": "en",
+ "items": [
+  {
+   "id": "https://curvescout.com/rides/ibergeregg-sihlsee-muotathal-short-alpine.html",
+   "url": "https://curvescout.com/rides/ibergeregg-sihlsee-muotathal-short-alpine.html",
+   "title": "Ibergeregg · Sihlsee · Muotathal Short Alpine",
+   "content_text": "96 km · 1 h 50 riding · Two passes and 96 km, high point 1406 m"
+  },
+  {
+   "id": "https://curvescout.com/rides/raten-gerisee-albis-afterwork-special.html",
+   "url": "https://curvescout.com/rides/raten-gerisee-albis-afterwork-special.html",
+   "title": "Raten · Ägerisee · Albis Afterwork Special",
+   "content_text": "71 km · 1 h 21 riding · A 71 km loop out of Albis ridge warm-up"
+  },
+  {
+   "id": "https://curvescout.com/rides/grossglockner-hochalpenstrasse.html",
+   "url": "https://curvescout.com/rides/grossglockner-hochalpenstrasse.html",
+   "title": "Grossglockner Hochalpenstrasse",
+   "content_text": "48 km · 1 h 16 riding · Austria's showpiece toll road to a glacier viewpoint at 2500 m."
+  },
+  {
+   "id": "https://curvescout.com/rides/furka-grimsel-susten-big-three-dawn.html",
+   "url": "https://curvescout.com/rides/furka-grimsel-susten-big-three-dawn.html",
+   "title": "Furka · Grimsel · Susten Big Three Dawn",
+   "content_text": "223 km · 4 h 17 riding · 3 passes in 223 km, topping out at 2429 m"
+  },
+  {
+   "id": "https://curvescout.com/rides/lukmanier-oberalp-vorderrhein-high-roads.html",
+   "url": "https://curvescout.com/rides/lukmanier-oberalp-vorderrhein-high-roads.html",
+   "title": "Lukmanier · Oberalp · Vorderrhein High Roads",
+   "content_text": "333 km · 6 h 24 riding · Two passes, one river valley and a proper touring spine."
+  },
+  {
+   "id": "https://curvescout.com/rides/milan-stelvio-and-gavia-serious-pass-day.html",
+   "url": "https://curvescout.com/rides/milan-stelvio-and-gavia-serious-pass-day.html",
+   "title": "Bormio · Stelvio and Gavia Serious Pass Day",
+   "content_text": "374 km · 7 h 12 riding · Hairpin mythology with no room for fantasy planning."
+  },
+  {
+   "id": "https://curvescout.com/rides/norway-trollstigen-and-geiranger-switchbacks.html",
+   "url": "https://curvescout.com/rides/norway-trollstigen-and-geiranger-switchbacks.html",
+   "title": "Norway · Trollstigen and Geiranger Switchbacks",
+   "content_text": "137 km · 2 h 38 riding · A 137 km loop out of Trollstigen hairpins"
+  },
+  {
+   "id": "https://curvescout.com/rides/melbourne-great-ocean-road-and-otway-rainforest.html",
+   "url": "https://curvescout.com/rides/melbourne-great-ocean-road-and-otway-rainforest.html",
+   "title": "Melbourne · Great Ocean Road and Otway Rainforest",
+   "content_text": "329 km · 5 h 40 riding · A 329 km loop out of Torquay surf coast"
+  },
+  {
+   "id": "https://curvescout.com/rides/beartooth-red-lodge-to-cooke-city.html",
+   "url": "https://curvescout.com/rides/beartooth-red-lodge-to-cooke-city.html",
+   "title": "Beartooth · Red Lodge to Cooke City",
+   "content_text": "156 km · 3 h 00 riding · A 156 km loop out of Beartooth Pass"
+  },
+  {
+   "id": "https://curvescout.com/rides/z-rcher-oberland-t-sstal-hulftegg.html",
+   "url": "https://curvescout.com/rides/z-rcher-oberland-t-sstal-hulftegg.html",
+   "title": "Zürcher Oberland · Tösstal · Hulftegg",
+   "content_text": "112 km · 2 h 07 riding · A 112 km loop out of Pfäffikersee warm-up"
+  },
+  {
+   "id": "https://curvescout.com/rides/colorado-million-dollar-highway.html",
+   "url": "https://curvescout.com/rides/colorado-million-dollar-highway.html",
+   "title": "Colorado · Million Dollar Highway",
+   "content_text": "229 km · 4 h 25 riding · A 229 km loop out of Silverton high town"
+  },
+  {
+   "id": "https://curvescout.com/rides/scotland-applecross-torridon-and-west-coast.html",
+   "url": "https://curvescout.com/rides/scotland-applecross-torridon-and-west-coast.html",
+   "title": "Scotland · Applecross, Torridon and West Coast",
+   "content_text": "224 km · 4 h 18 riding · A 224 km loop out of Lochcarron"
+  },
+  {
+   "id": "https://curvescout.com/rides/dolomites-giau-falzarego-and-cortina-high-road.html",
+   "url": "https://curvescout.com/rides/dolomites-giau-falzarego-and-cortina-high-road.html",
+   "title": "Dolomites · Giau, Falzarego and Cortina High Road",
+   "content_text": "54 km · 1 h 02 riding · Two passes and 54 km, high point 2250 m"
+  },
+  {
+   "id": "https://curvescout.com/rides/vancouver-sea-to-sky-and-duffey-lake.html",
+   "url": "https://curvescout.com/rides/vancouver-sea-to-sky-and-duffey-lake.html",
+   "title": "Vancouver · Sea to Sky and Duffey Lake",
+   "content_text": "321 km · 5 h 32 riding · Coast mountains, fast weather and a proper Canadian day."
+  },
+  {
+   "id": "https://curvescout.com/rides/ireland-ring-of-kerry-touring-day.html",
+   "url": "https://curvescout.com/rides/ireland-ring-of-kerry-touring-day.html",
+   "title": "Ireland · Ring of Kerry Touring Day",
+   "content_text": "161 km · 3 h 06 riding · A 161 km loop out of Moll’s Gap"
+  },
+  {
+   "id": "https://curvescout.com/rides/blue-ridge-asheville-to-linn-cove-viaduct.html",
+   "url": "https://curvescout.com/rides/blue-ridge-asheville-to-linn-cove-viaduct.html",
+   "title": "Blue Ridge · Asheville to Linn Cove Viaduct",
+   "content_text": "229 km · 4 h 24 riding · A 229 km loop out of Mount Mitchell"
+  },
+  {
+   "id": "https://curvescout.com/rides/tokyo-nikko-irohazaka-and-lake-chuzenji.html",
+   "url": "https://curvescout.com/rides/tokyo-nikko-irohazaka-and-lake-chuzenji.html",
+   "title": "Tokyo · Nikko Irohazaka and Lake Chuzenji",
+   "content_text": "303 km · 5 h 50 riding · A 303 km loop out of Utsunomiya"
+  },
+  {
+   "id": "https://curvescout.com/rides/norway-lysevegen-and-sirdal-high-road.html",
+   "url": "https://curvescout.com/rides/norway-lysevegen-and-sirdal-high-road.html",
+   "title": "Norway · Lysevegen and Sirdal High Road",
+   "content_text": "174 km · 3 h 21 riding · A 174 km loop out of Forsand ferry"
+  },
+  {
+   "id": "https://curvescout.com/rides/queenstown-crown-range-and-milford-approach.html",
+   "url": "https://curvescout.com/rides/queenstown-crown-range-and-milford-approach.html",
+   "title": "Queenstown · Crown Range and Milford Approach",
+   "content_text": "356 km · 6 h 51 riding · Alpine lake roads and a weather-aware overnight plan."
+  },
+  {
+   "id": "https://curvescout.com/rides/cape-town-western-cape-clarence-drive-coastal-sweep.html",
+   "url": "https://curvescout.com/rides/cape-town-western-cape-clarence-drive-coastal-sweep.html",
+   "title": "Clarence Drive Coastal Sweep",
+   "content_text": "264 km · 4 h 48 riding · A 264 km loop out of Clarence Drive Coastal Sweep"
+  }
+ ]
+}

@@ -36,16 +36,16 @@
   ],
   "shortcuts": [
     {
-      "name": "This week's road",
-      "short_name": "This week",
-      "description": "The road CurveScout is featuring right now",
-      "url": "./#/week"
-    },
-    {
       "name": "My board",
       "short_name": "Board",
-      "description": "The rides ranked for where you are and the day you have",
+      "description": "The rides ranked for where you start",
       "url": "./#/rides"
+    },
+    {
+      "name": "Plan a trip",
+      "short_name": "Trip",
+      "description": "A weekend or a holiday from scouted rides",
+      "url": "./#/trip"
     },
     {
       "name": "Saved rides",
@@ -54,10 +54,10 @@
       "url": "./#/saved"
     },
     {
-      "name": "Plan a trip",
-      "short_name": "Trips",
-      "description": "A weekend or a holiday from scouted rides",
-      "url": "./#/trips"
+      "name": "Mountain passes",
+      "short_name": "Passes",
+      "description": "Passes, heights and seasons",
+      "url": "./passes/"
     }
   ],
   "categories": [

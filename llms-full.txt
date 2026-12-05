@@ -1,0 +1,114 @@
+# CurveScout
+
+> Free motorcycle route planner and ride library. Rides are measured on stored roads built from OpenStreetMap data, with stops, height profiles, riding time and plain notes on the roads. No account needed.
+
+Facts about the site: made in Meilen, Switzerland; free to use; 1,172 rides rated best in 93 countries (see the open table below); every ride page states where each number comes from (measured, recorded or estimated).
+
+## Start here
+- [What CurveScout can do](https://curvescout.com/capabilities/): every capability, its coverage and history (also as JSON)
+- [Best motorcycle rides](https://curvescout.com/rides.html): featured rides by country
+- [Ride library by country](https://curvescout.com/read/index.html): all ride records
+- [Riding calendar](https://curvescout.com/calendar/): seasons, pass openings and access rules
+- [Guides](https://curvescout.com/guides/): planning a motorcycle trip
+- [How the evidence works](https://curvescout.com/how-curvescout-works.html)
+- [Sources and coverage](https://curvescout.com/sources-and-coverage.html)
+- [Press, citation and reuse](https://curvescout.com/press.html)
+
+## What CurveScout does (from the capability register, 2026-12-05)
+
+### Finding a ride
+- **Rides ranked from your start**: Type a town, a pass or coordinates (or use your location) and every ride is sorted by how far it is from you and how well it fits the day you have. Coverage: All rides in the library. https://curvescout.com/
+- **Your previous start, remembered**: The last start you searched from or planned a trip from is kept on your device and offered again on your next visit. Nothing is sent anywhere; Erase everything removes it. Coverage: This device only. https://curvescout.com/
+- **Search from the browser bar**: curvescout.com/?q=Andermatt opens the rides from that place; browsers can add CurveScout as a search engine. Coverage: Any place the geocoder finds. https://curvescout.com/?q=Andermatt
+- **Ride library by country**: Scouted motorcycle rides grouped by country and region, each with its own page. Coverage: See the counts on the ride index. https://curvescout.com/read/index.html
+- **Best rides by country**: A short list of the strongest rides in each country, with why they made the list. Coverage: 93 countries. https://curvescout.com/rides.html
+- **Swipe deck, atlas map and globe**: Three other ways in: swipe through rides one at a time, browse them on a map, or spin the globe. Coverage: All rides. https://curvescout.com/#/swipe
+
+### Roadbook and ride detail
+- **Curve Score**: One number for how much riding a road gives you, with the method published. Coverage: Every ride with a measured road. https://curvescout.com/curve-score.html
+- **Stop-by-stop roadbook**: Every checkpoint with distance to go, clock time, height, what the road does next and a small map of the spot. Coverage: Every ride. https://curvescout.com/how-curvescout-works.html
+- **Height profile with named passes**: The climb and descent of the whole ride, with summit, low point and named passes written on the chart. Coverage: Rides with stored heights. https://curvescout.com/how-curvescout-works.html
+- **Twisty, good and direct sections**: The road line coloured by how much it turns, measured against the rest of the same ride, with hairpin counts where the road has them. Coverage: Rides with a measured road. https://curvescout.com/how-curvescout-works.html
+- **Where every number comes from**: Each figure on a ride page says whether it was measured, recorded or estimated. Coverage: Every ride page. https://curvescout.com/how-curvescout-works.html
+- **Bend the route yourself**: Drag the road on the map to ride a different way; the ride is routed again and can be undone. Coverage: Where the road network is loaded. https://curvescout.com/
+- **Ride it the other way round**: Reverse a ride or a trip day where the road allows it, with a warning about one-way stretches. Coverage: Rides and trip days. https://curvescout.com/#/trip
+
+### Multi-day trips
+- **Trip planner: one base, A to B or a tour**: A weekend or a holiday put together from scouted rides, a different road each day, with nights, transfers and a verdict on whether the plan is realistic. Coverage: Wherever scouted rides are close enough to link. https://curvescout.com/#/trip
+- **Trip map that fills in as it loads**: Each day appears on the map as soon as its own road is in hand; a day made of two rides shows both before the road joining them is routed. Coverage: All planned trips. https://curvescout.com/#/trip
+- **Day cards with change and add**: Swap a day for another ride, add passes and sights along the way, mark a day as ridden. Coverage: All planned trips. https://curvescout.com/#/trip
+- **Low-sun warning**: With dates set, a leg that heads roughly into the sun when it is under 12 degrees is flagged on the stop it leads to, so a visor and sunglasses are ready. Coverage: Trips with dates. https://curvescout.com/#/trip
+- **Sunset check**: A day that would finish after sunset on the chosen date says so on its last stop. Coverage: Trips with dates. https://curvescout.com/#/trip
+- **Share, email and GPX for a trip**: One link carries the whole trip; email it to a friend or download every day as GPX. Coverage: All planned trips. https://curvescout.com/#/trip
+
+### On the road
+- **CurveScout Ride navigator**: Turn-by-turn guidance with spoken directions and a screen for the bike or the car. Coverage: Rides with a road line. https://curvescout.com/features.html
+- **Hand-off to other navigation apps**: GPX download for any app that imports it, plus direct links that open the ride in Google Maps or Apple Maps. Coverage: Every ride. https://curvescout.com/features.html
+- **Keep the map for no-signal valleys**: Fly the map along a ride once and the tiles you saw stay on the phone for when there are no bars. Coverage: Any ride you prepare. https://curvescout.com/features.html
+- **Printable roadbook**: A tank-bag version of the roadbook without maps or buttons. Coverage: Every ride. https://curvescout.com/features.html
+
+### Conditions, rules and seasons
+- **Weather at the top, not in the valley**: Forecasts for the high points of the ride on the day you choose. Coverage: Days within the forecast range. https://curvescout.com/features.html
+- **Mountain passes and their seasons**: Height, usual opening months, the rides that cross each pass and status notes where an official source publishes them. CurveScout never declares a pass open. Coverage: 388 passes. https://curvescout.com/passes/
+- **Riding calendar**: Seasons, pass openings and access rules by month. Coverage: Countries with rules on file. https://curvescout.com/calendar/
+- **Road rules by country**: Vignettes and tolls, alcohol limits, speed limits and local quirks, shown on rides that cross a border. Coverage: Countries with rules on file. https://curvescout.com/calendar/rules/
+- **Avoid motorways, tolls or ferries**: Route around the road types you do not want; the ride is routed again. Coverage: Where the road network is loaded. https://curvescout.com/
+
+### Places along the way
+- **Fuel stations along the ride**: Mapped stations with brands, opening hours and 24/7 flags from OpenStreetMap; prices are not invented. Coverage: Where OpenStreetMap has stations. https://curvescout.com/sources-and-coverage.html
+- **Viewpoints, sights and World Heritage near the road**: Places within a few kilometres of the stops, including UNESCO World Heritage sites with their own description. Coverage: Where open sources list them. https://curvescout.com/sources-and-coverage.html
+- **Photographs of the stops**: Free-licence photographs from Wikimedia Commons, credited on the picture. Coverage: Where Commons has a fitting photograph. https://curvescout.com/sources-and-coverage.html
+
+### Your account-free tools
+- **Saved rides and saved trips**: Star rides and keep trips without an account; they stay in your browser. Coverage: This device. https://curvescout.com/#/saved
+- **Road atlas and passport**: Mark rides and countries you have ridden and watch your own map fill in. Coverage: This device. https://curvescout.com/#/passport
+- **Erase everything**: One button removes everything CurveScout keeps in your browser, offline copies included. Coverage: This device. https://curvescout.com/legal.html
+
+### Open data, sources and reuse
+- **Best rides as an open table**: The best-rated rides as a CSV to read and cite. Coverage: Best-rated rides. https://curvescout.com/datasets.html
+- **Sources and coverage**: Every source CurveScout reads, its licence and where coverage is thin. Coverage: Whole site. https://curvescout.com/sources-and-coverage.html
+- **Suggest a correction**: Tell us when a road, a stop or a rule is wrong. Coverage: Whole site. https://curvescout.com/corrections.html
+- **RSS and JSON feeds**: New and featured rides as RSS and as a JSON Feed. Coverage: Featured rides. https://curvescout.com/feed.xml
+
+## How the numbers are made
+Rides are measured on stored roads built from OpenStreetMap data. Each figure on a ride page says whether it was measured, recorded or estimated: https://curvescout.com/how-curvescout-works.html
+
+## Sources and licences
+Road data © OpenStreetMap contributors (ODbL). Photographs from Wikimedia Commons under the licence shown on each picture. Weather from Open-Meteo. Full list: https://curvescout.com/sources-and-coverage.html
+
+## Best roads by country
+- [🇷 Motorcycle routes in Argentina](https://curvescout.com/rides/motorcycle-roads-argentina.html)
+- [🇺 Motorcycle routes in Australia](https://curvescout.com/rides/motorcycle-roads-australia.html)
+- [🇹 Motorcycle routes in Austria](https://curvescout.com/rides/motorcycle-roads-austria.html)
+- [🇧🇷 Motorcycle routes in Brazil](https://curvescout.com/rides/motorcycle-roads-brazil.html)
+- [🇨🇦 Motorcycle routes in Canada](https://curvescout.com/rides/motorcycle-roads-canada.html)
+- [🇨🇱 Motorcycle routes in Chile](https://curvescout.com/rides/motorcycle-roads-chile.html)
+- [🇫🇷 Motorcycle routes in France](https://curvescout.com/rides/motorcycle-roads-france.html)
+- [🇩🇪 Motorcycle routes in Germany](https://curvescout.com/rides/motorcycle-roads-germany.html)
+- [🇬🇷 Motorcycle routes in Greece](https://curvescout.com/rides/motorcycle-roads-greece.html)
+- [🇮🇳 Motorcycle routes in India](https://curvescout.com/rides/motorcycle-roads-india.html)
+- [🇮🇹 Motorcycle routes in Italy](https://curvescout.com/rides/motorcycle-roads-italy.html)
+- [🇯🇵 Motorcycle routes in Japan](https://curvescout.com/rides/motorcycle-roads-japan.html)
+- [🇲🇽 Motorcycle routes in Mexico](https://curvescout.com/rides/motorcycle-roads-mexico.html)
+- [🇲🇦 Motorcycle routes in Morocco](https://curvescout.com/rides/motorcycle-roads-morocco.html)
+- [🇳🇿 Motorcycle routes in New Zealand](https://curvescout.com/rides/motorcycle-roads-new-zealand.html)
+- [🇳🇴 Motorcycle routes in Norway](https://curvescout.com/rides/motorcycle-roads-norway.html)
+- [🇵🇱 Motorcycle routes in Poland](https://curvescout.com/rides/motorcycle-roads-poland.html)
+- [🇵🇹 Motorcycle routes in Portugal](https://curvescout.com/rides/motorcycle-roads-portugal.html)
+- [🇷🇺 Motorcycle routes in Russia](https://curvescout.com/rides/motorcycle-roads-russia.html)
+- [Motorcycle routes in South Africa](https://curvescout.com/rides/motorcycle-roads-south-africa.html)
+- [🇰🇷 Motorcycle routes in South Korea](https://curvescout.com/rides/motorcycle-roads-south-korea.html)
+- [🇪🇸 Motorcycle routes in Spain](https://curvescout.com/rides/motorcycle-roads-spain.html)
+- [🇨🇭 Motorcycle routes in Switzerland](https://curvescout.com/rides/motorcycle-roads-switzerland.html)
+- [🇹🇼 Motorcycle routes in Taiwan](https://curvescout.com/rides/motorcycle-roads-taiwan.html)
+- [🇹🇭 Motorcycle routes in Thailand](https://curvescout.com/rides/motorcycle-roads-thailand.html)
+- [🇹🇷 Motorcycle routes in Türkiye](https://curvescout.com/rides/motorcycle-roads-turkiye.html)
+- [🇬🇧 Motorcycle routes in United Kingdom](https://curvescout.com/rides/motorcycle-roads-united-kingdom.html)
+- [🇺🇸 Motorcycle routes in United States](https://curvescout.com/rides/motorcycle-roads-united-states.html)
+- [🇻🇳 Motorcycle routes in Vietnam](https://curvescout.com/rides/motorcycle-roads-vietnam.html)
+
+## Open data
+- [Best rides as a table (read and cite; no bulk reuse)](https://curvescout.com/downloads/curvescout-best-rides.csv)
+
+## Terms of use
+You may read, summarise and cite CurveScout pages with a link. Training AI models on CurveScout content or copying the ride collection needs written permission: https://curvescout.com/legal.html#use

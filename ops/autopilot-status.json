@@ -1,11 +1,8 @@
 {
-  "at": "2026-12-01T06:19:50Z",
-  "run": "46589513857",
+  "at": "2026-12-05T07:52:56Z",
+  "run": "47496217992",
   "log": [
-    "upload: CurveScout-r112.zip 525671 bytes",
-    "upload: CurveScout-roads-r112.zip 353410 bytes",
-    "deployed CurveScout-r112.zip -> curvescout-app-r112-20261130, site 901 MB",
-    "road zip -> release roads-202612010619",
-    "road job started"
+    "upload: CurveScout-r113.zip 9137602 bytes",
+    "deployed CurveScout-r113.zip -> curvescout-app-r113-20261205, site 902 MB"
   ]
 }
