@@ -45,7 +45,13 @@
    "what": "Type a town, a pass or coordinates (or use your location) and every ride is sorted by how far it is from you and how well it fits the day you have.",
    "coverage": "All rides in the library",
    "link": "/",
-   "since": "in service by Nov 2026"
+   "since": "in service by Nov 2026",
+   "history": [
+    {
+     "date": "2026-12-05",
+     "change": "The home page paints at once, without a loading screen; the ride index loads behind it"
+    }
+   ]
   },
   {
    "id": "remember-start",
@@ -183,7 +189,13 @@
    "what": "Each day appears on the map as soon as its own road is in hand; a day made of two rides shows both before the road joining them is routed.",
    "coverage": "All planned trips",
    "link": "/#/trip",
-   "since": "2026-12-05"
+   "since": "2026-12-05",
+   "history": [
+    {
+     "date": "2026-12-05",
+     "change": "Road-network files about 15% smaller, so joining roads and travel days arrive sooner"
+    }
+   ]
   },
   {
    "id": "trip-days",
@@ -424,12 +436,30 @@
    "coverage": "Every ride",
    "link": "/features.html",
    "since": "2026-12-05"
+  },
+  {
+   "id": "poster",
+   "cat": "ride",
+   "name": "Poster with QR",
+   "what": "An A4 poster of any ride: its line, distance, riding time, highest point and a QR code that opens the ride page - for a club notice board or the garage wall.",
+   "coverage": "Every ride",
+   "link": "/features.html",
+   "since": "2026-12-05"
+  },
+  {
+   "id": "palette",
+   "cat": "find",
+   "name": "Jump anywhere with Ctrl+K",
+   "what": "Press Ctrl+K (Cmd+K on a Mac) on any page of the planner, type a ride, a country or a place: rides open directly, a place starts a search from there, and every main view is one key away.",
+   "coverage": "All rides",
+   "link": "/",
+   "since": "2026-12-05"
   }
  ],
  "planned": [
   {
-   "name": "Smaller road files for slow phone lines",
-   "what": "Road-network squares split finer, so joining roads on a trip download faster on a weak connection."
+   "name": "Full road detail everywhere",
+   "what": "About 190 map squares still hold main roads only; the space freed by the compact road files lets them get every road."
   }
  ]
 }

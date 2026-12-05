@@ -43,3 +43,7 @@ CurveScout is not affiliated with any of them.
 
 RIGHTS NOTICES
 Write to the operator address in the imprint (Terms page). Items are taken down while a notice is checked.
+
+
+qrcode-generator 1.4.4 (assets/vendor/qrcode.min.js) - Copyright (c) 2009 Kazuhiko Arase - MIT License
+https://github.com/kazuhikoarase/qrcode-generator - used to draw the QR code on ride posters.

@@ -71,6 +71,7 @@
       var b = h % 2048; E.rideB = ('0' + (b >> 5).toString(16)).slice(-2) + '/' + ('0' + (b & 31).toString(16)).slice(-2); E.ride = window.DecompressionStream ? fetch('data/ride/' + E.rideB + '.json.gz').then(function (r) { return r.ok ? r.arrayBuffer() : null; }).then(function (b) { if (!b) return null; var u = new Uint8Array(b); if (!(u[0] === 31 && u[1] === 139)) return JSON.parse(new TextDecoder().decode(u)); return new Response(new Blob([u]).stream().pipeThrough(new DecompressionStream('gzip'))).json(); }).catch(function () { return null; }) : null; }  /* r48: ride files are compressed; the app falls back by itself */ } catch (e) {} })();</script>
   <link rel="stylesheet" href="assets/vendor/fonts.css">
   <link rel="stylesheet" href="assets/vendor/leaflet.css">
+  <link rel="preload" as="image" href="assets/hero-road.svg" fetchpriority="high">
   <link rel="stylesheet" href="styles.css">
   <!-- Already preloaded, deliberately WITHOUT crossorigin: a preload only satisfies a
        request whose mode matches, and an anonymous-CORS preload of a same-origin file
@@ -84,6 +85,7 @@
 <link rel="stylesheet" href="calendar/assets/calendar.css">
 </head>
 <body>
+<script>/* r115: the welcome wall paints from this page at once; the app takes it over when it has loaded */if(!location.hash||location.hash==="#"||location.hash==="#/")document.body.classList.add("csEarly","csWelcome","csSlimBoot");window.CS_CORE_READY=new Promise(function(r){window.__csCoreOk=r;});</script>
 
 <div id="boot" role="status" aria-live="polite">
   <img src="assets/curvescout-mark-transparent.png" alt="">
@@ -147,7 +149,7 @@
   <button type="button" data-go="#/trip" aria-label="Plan a trip"><span>Trips</span></button>
   <button type="button" data-go="#/world" aria-label="My world: your countries and roads on a 3D globe, passport"><span>My world</span></button>
   <button type="button" data-go="#/saved" aria-label="Saved"><span>Saved</span></button>
-</nav>
+</nav><script>/* r115: size the welcome wall now, exactly as the app will (header to bottom bar), so it never grows after the first paint */(function(){try{if(!document.body.classList.contains("csEarly"))return;var w=document.getElementById("csWall"),n=document.getElementById("bottomNav");if(!w)return;var b=n&&n.getClientRects().length&&getComputedStyle(n).position==="fixed"?n.getBoundingClientRect().top:innerHeight;var t=w.getBoundingClientRect().top+(window.scrollY||0);w.style.height=Math.max(420,Math.round(b-t))+"px";}catch(e){}})();</script>
 <div class="mModes" id="mModes" role="tablist" aria-label="How to show the rides" hidden>
   <button type="button" class="mmBtn" data-mm="explore" role="tab">List</button>
   <button type="button" class="mmBtn" data-mm="atlas" role="tab">Map</button>
@@ -157,6 +159,7 @@
 
 <!-- HOME -->
 <main class="view" id="view-home">
+<div id="csWall"><figure class="csSlide"><img alt=""><figcaption class="credit"></figcaption></figure><figure class="csSlide"><img alt=""><figcaption class="credit"></figcaption></figure><div class="csHeroShade"></div><div class="csHeroText"><div class="csHeroKicker"><span class="csHeroWhere"></span></div><p class="csHeroH" role="presentation">Find the road<br>worth the ride.</p><p class="csHeroP">Find motorcycle itineraries, compare their stops and read the roadbook. Check road access and weather for your travel dates.</p><div class="csIntents" role="group" aria-label="What do you want to do?"><button type="button" class="csInt csHeroGo" data-hero="find"><span class="csIntI" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"></circle><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"></path></svg></span><b>Find a ride</b><small>The best roads from where you start</small></button><button type="button" class="csInt csHeroAlt" data-hero="trip"><span class="csIntI" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"></rect><path d="M3.5 10h17M8 3v4M16 3v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg></span><b>Multi-day trips</b><small>A weekend or a holiday, day by day</small></button><button type="button" class="csInt" data-hero="world"><span class="csIntI" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"></circle><path d="M3.5 12h17M12 3.5c2.6 2.4 3.8 5.2 3.8 8.5S14.6 18.1 12 20.5M12 3.5C9.4 5.9 8.2 8.7 8.2 12s1.2 6.1 3.8 8.5" fill="none" stroke="currentColor" stroke-width="1.6"></path></svg></span><b>Explore the world</b><small>Legendary roads and your countries on a 3D globe</small></button><button type="button" class="csInt csIntRide" data-hero="ride"><span class="csIntI" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.8 19 20l-7-3.6L5 20z" fill="currentColor"></path></svg></span><b>Ride</b><small>Navigator and tour guide, turn by turn</small></button></div><div class="csHeroCta"><button type="button" class="csHeroLink" data-hero="atlas">Open the Atlas</button></div><div class="csHeroDots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div>
   <section class="hero">
     <div class="heroBg" id="heroBg" aria-hidden="true"></div>
     <div class="heroGrain" aria-hidden="true"></div>

@@ -23,6 +23,7 @@ Facts about the site: made in Meilen, Switzerland; free to use; 1,172 rides rate
 - **Ride library by country**: Scouted motorcycle rides grouped by country and region, each with its own page. Coverage: See the counts on the ride index. https://curvescout.com/read/index.html
 - **Best rides by country**: A short list of the strongest rides in each country, with why they made the list. Coverage: 93 countries. https://curvescout.com/rides.html
 - **Swipe deck, atlas map and globe**: Three other ways in: swipe through rides one at a time, browse them on a map, or spin the globe. Coverage: All rides. https://curvescout.com/#/swipe
+- **Jump anywhere with Ctrl+K**: Press Ctrl+K (Cmd+K on a Mac) on any page of the planner, type a ride, a country or a place: rides open directly, a place starts a search from there, and every main view is one key away. Coverage: All rides. https://curvescout.com/
 
 ### Roadbook and ride detail
 - **Curve Score**: One number for how much riding a road gives you, with the method published. Coverage: Every ride with a measured road. https://curvescout.com/curve-score.html
@@ -49,6 +50,7 @@ Facts about the site: made in Meilen, Switzerland; free to use; 1,172 rides rate
 - **Printable roadbook**: A tank-bag version of the roadbook without maps or buttons. Coverage: Every ride. https://curvescout.com/features.html
 - **Range guard**: Type your tank size and consumption once; every ride then says whether its longest stretch between fuel chances (listed stations and towns of 1,000+ on the road) fits your range with a 15% reserve, and where to fill up. Coverage: Rides with a routed road and a complete station lookup. https://curvescout.com/features.html
 - **Group ride card**: One printable page for riding in a group: where to meet, the regroup points (passes, high points, fuel and food stops) with clock times from your departure, the finish and the ride's link. Coverage: Every ride. https://curvescout.com/features.html
+- **Poster with QR**: An A4 poster of any ride: its line, distance, riding time, highest point and a QR code that opens the ride page - for a club notice board or the garage wall. Coverage: Every ride. https://curvescout.com/features.html
 
 ### Conditions, rules and seasons
 - **Weather at the top, not in the valley**: Forecasts for the high points of the ride on the day you choose. Coverage: Days within the forecast range. https://curvescout.com/features.html
