@@ -397,20 +397,39 @@
      "change": "JSON Feed added at /feeds/latest.json"
     }
    ]
+  },
+  {
+   "id": "range-guard",
+   "cat": "ride",
+   "name": "Range guard",
+   "what": "Type your tank size and consumption once; every ride then says whether its longest stretch between fuel chances (listed stations and towns of 1,000+ on the road) fits your range with a 15% reserve, and where to fill up.",
+   "coverage": "Rides with a routed road and a complete station lookup",
+   "link": "/features.html",
+   "since": "2026-12-05"
+  },
+  {
+   "id": "stages",
+   "cat": "trips",
+   "name": "Stage splitter",
+   "what": "A ride of 300 km or more is cut into two to four stages, each ending in a town of 1,000+ people on the road, with distance and riding time per day. Towns are named, never booked or promised.",
+   "coverage": "Rides of 300 km or more with towns on the road",
+   "link": "/features.html",
+   "since": "2026-12-05"
+  },
+  {
+   "id": "group-card",
+   "cat": "ride",
+   "name": "Group ride card",
+   "what": "One printable page for riding in a group: where to meet, the regroup points (passes, high points, fuel and food stops) with clock times from your departure, the finish and the ride's link.",
+   "coverage": "Every ride",
+   "link": "/features.html",
+   "since": "2026-12-05"
   }
  ],
  "planned": [
   {
-   "name": "Fuel range guard",
-   "what": "Warn when the gap between mapped stations is longer than the bike's own range."
-  },
-  {
-   "name": "Group ride card",
-   "what": "One page for a group: meeting point, regroup stops and the ride's roadbook."
-  },
-  {
-   "name": "Stage splitter",
-   "what": "Cut a long ride into day stages at towns with places to stay."
+   "name": "Smaller road files for slow phone lines",
+   "what": "Road-network squares split finer, so joining roads on a trip download faster on a weak connection."
   }
  ]
 }

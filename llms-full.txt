@@ -40,12 +40,15 @@ Facts about the site: made in Meilen, Switzerland; free to use; 1,172 rides rate
 - **Low-sun warning**: With dates set, a leg that heads roughly into the sun when it is under 12 degrees is flagged on the stop it leads to, so a visor and sunglasses are ready. Coverage: Trips with dates. https://curvescout.com/#/trip
 - **Sunset check**: A day that would finish after sunset on the chosen date says so on its last stop. Coverage: Trips with dates. https://curvescout.com/#/trip
 - **Share, email and GPX for a trip**: One link carries the whole trip; email it to a friend or download every day as GPX. Coverage: All planned trips. https://curvescout.com/#/trip
+- **Stage splitter**: A ride of 300 km or more is cut into two to four stages, each ending in a town of 1,000+ people on the road, with distance and riding time per day. Towns are named, never booked or promised. Coverage: Rides of 300 km or more with towns on the road. https://curvescout.com/features.html
 
 ### On the road
 - **CurveScout Ride navigator**: Turn-by-turn guidance with spoken directions and a screen for the bike or the car. Coverage: Rides with a road line. https://curvescout.com/features.html
 - **Hand-off to other navigation apps**: GPX download for any app that imports it, plus direct links that open the ride in Google Maps or Apple Maps. Coverage: Every ride. https://curvescout.com/features.html
 - **Keep the map for no-signal valleys**: Fly the map along a ride once and the tiles you saw stay on the phone for when there are no bars. Coverage: Any ride you prepare. https://curvescout.com/features.html
 - **Printable roadbook**: A tank-bag version of the roadbook without maps or buttons. Coverage: Every ride. https://curvescout.com/features.html
+- **Range guard**: Type your tank size and consumption once; every ride then says whether its longest stretch between fuel chances (listed stations and towns of 1,000+ on the road) fits your range with a 15% reserve, and where to fill up. Coverage: Rides with a routed road and a complete station lookup. https://curvescout.com/features.html
+- **Group ride card**: One printable page for riding in a group: where to meet, the regroup points (passes, high points, fuel and food stops) with clock times from your departure, the finish and the ride's link. Coverage: Every ride. https://curvescout.com/features.html
 
 ### Conditions, rules and seasons
 - **Weather at the top, not in the valley**: Forecasts for the high points of the ride on the day you choose. Coverage: Days within the forecast range. https://curvescout.com/features.html

@@ -5568,7 +5568,7 @@ body:has(#mModes:not([hidden])) #viewModes{display:none!important}
 .csStudio a{display:flex;flex-direction:column;gap:2px;min-height:44px;padding:8px 12px;border-radius:12px;border:1px solid rgba(255,255,255,.12);text-decoration:none;color:inherit;background:rgba(255,255,255,.03)}
 .csStudio a:hover,.csStudio a:focus-visible{border-color:rgba(255,255,255,.35)}
 .csStudio b{font-size:15px}.csStudio span{font-size:13px;line-height:1.35;color:#b8bdc4;overflow-wrap:anywhere}
-.csToTop{position:fixed;right:14px;bottom:18px;z-index:50;width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#15171b;color:#fff;border:1px solid rgba(255,255,255,.3);text-decoration:none;font-size:20px;box-shadow:0 4px 14px rgba(0,0,0,.4)}
+.csToTop{position:static;margin:8px auto 22px;width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#15171b;color:#fff;border:1px solid rgba(255,255,255,.3);text-decoration:none;font-size:20px;box-shadow:0 4px 14px rgba(0,0,0,.4)}
 
 /* r113: the Play button sits under the trip map, never over its pins (owner rule: no overlapping elements) */
 .tripMapWrap .tripPlay{position:static!important;display:flex;align-items:center;justify-content:center;margin:10px 0 0 auto;top:auto!important;bottom:auto!important;right:auto!important}
@@ -5578,4 +5578,9 @@ body:has(#mModes:not([hidden])) #viewModes{display:none!important}
 .rbMedia:has(.rbMini) > .rbThumb.picFail,.rbMedia:has(.rbMini) > .rbThumb[data-photo-state="failed"]{display:none!important}
 .rbMedia:has(.rbMini) > .rbMini:only-child,.rbMedia:has(> .rbThumb.picFail) > .rbMini,.rbMedia:has(> .rbThumb[data-photo-state="failed"]) > .rbMini{flex:1 1 100%;max-width:none}
 
-body:has(.csToTop){padding-bottom:76px}
+/* r113 range guard, stages */
+.fcRange{margin:10px 0 0;font-size:14px;line-height:1.45}.fcRange.warn{color:#ffd27a}
+.fcStages{margin:12px 0 0;font-size:14px;line-height:1.45}.fcStages ol{margin:6px 0 4px 20px;padding:0}.fcStages li{margin:3px 0}
+/* r114 (owner rule: no element may cover another): the start-search button no longer floats over the form while it scrolls -
+   it sits at the end of the form, where the three steps lead to it */
+#goBtn.goBtn{position:relative!important;bottom:auto!important}
