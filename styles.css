@@ -5601,3 +5601,31 @@ body.csSlimBoot #boot .bar{width:90px!important;height:3px!important}
 #csPal li{display:flex;flex-direction:column;gap:2px;padding:10px 12px;border-radius:10px;cursor:pointer;color:#f4f2ec}
 #csPal li span{font-size:13px;color:#9aa0a6}#csPal li.on,#csPal li:hover{background:#1f232a}#csPal li.none{color:#9aa0a6;cursor:default}
 #csPal .csPalH{margin:0;padding:8px 14px;font-size:12px;color:#9aa0a6;border-top:1px solid #2e333b}
+/* r116 fun: ride characters and the dice */
+.raChip.raP{background:rgba(255,184,77,.12);border-color:rgba(255,184,77,.45);color:#ffd08a;margin-left:6px}
+.bpBtns{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.bpDice{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid rgba(255,255,255,.28);background:#15171b;color:#fff;font:700 15px/1.2 var(--body,inherit);cursor:pointer;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bpDice:hover{border-color:#fff}.bpDice[disabled]{opacity:.9;cursor:wait}
+/* r116 find along this road */
+.poiFind{margin:16px 0;padding:14px;border-radius:14px;background:var(--card,#121418);border:1px solid var(--edge,#23262d)}
+.poiH{margin:0 0 10px;font:800 17px/1.2 var(--display,inherit);text-transform:uppercase;letter-spacing:.04em}
+.poiKm,.poiCats{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.poiKm button,.poiCats button{min-height:40px;padding:0 12px;border-radius:999px;border:1px solid #2e333b;background:#0d0f12;color:#f4f2ec;font:600 14px/1.2 var(--body,inherit);cursor:pointer}
+.poiKm button.on,.poiCats button.on{background:#e11b2b;border-color:#e11b2b;color:#fff}.poiCats button[disabled]{opacity:.45;cursor:default}
+.poiCats small{opacity:.8;margin-left:2px}
+.poiList{margin:8px 0;padding-left:20px}.poiList li{margin:8px 0;line-height:1.35}.poiList li span{display:block;font-size:13px;color:#9aa0a6}.poiList a{font-size:14px}
+/* r116 passport stamp, monthly challenge, weekend streak */
+.raStamp{position:fixed;inset:0;z-index:4500;display:flex;align-items:center;justify-content:center;pointer-events:none;background:rgba(5,6,8,.35);transition:opacity .4s ease}
+.raStamp.out{opacity:0}
+.raStampIn{display:flex;flex-direction:column;align-items:center;gap:6px;max-width:min(320px,86vw);padding:20px 26px;border:4px double #e11b2b;border-radius:18px;background:rgba(14,15,18,.96);color:#fff;text-align:center;transform:rotate(-6deg);animation:raStampIn .5s cubic-bezier(.2,1.6,.4,1) both;box-shadow:0 20px 60px rgba(0,0,0,.55)}
+.raStamp.still .raStampIn{animation:none}
+.raStampIn b{font:800 italic 22px/1.1 var(--display,inherit);text-transform:uppercase}
+.raStampTop,.raStampBot{font:700 12px/1.2 var(--body,inherit);letter-spacing:.12em;color:#ff6b78}
+@keyframes raStampIn{from{opacity:0;transform:rotate(-6deg) scale(2.2)}to{opacity:1;transform:rotate(-6deg) scale(1)}}
+.raFun{display:grid;grid-template-columns:1fr auto;gap:12px;margin:14px 0}
+@media (max-width:560px){.raFun{grid-template-columns:1fr}}
+.raChal,.raStreak{padding:14px;border-radius:14px;background:var(--card,#121418);border:1px solid var(--edge,#23262d)}
+.raChal h2{margin:2px 0 4px;font-size:20px}.raChal p{margin:4px 0}.raChal.done{border-color:#2f9e5b}
+.raStreak{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:130px;text-align:center}
+.raFun .raStreak b{font:800 40px/1 var(--display,inherit)!important;color:#ffb84d!important}.raStreak span{font-size:13px;color:#b8bdc4}
+.evHead .evAll{margin-left:8px;font-size:13px;font-weight:600}

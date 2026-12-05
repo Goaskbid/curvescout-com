@@ -93,7 +93,13 @@
    "what": "A short list of the strongest rides in each country, with why they made the list.",
    "coverage": "93 countries",
    "link": "/rides.html",
-   "since": "in service by Nov 2026"
+   "since": "in service by Nov 2026",
+   "history": [
+    {
+     "date": "2026-12-05",
+     "change": "Distances and riding times on the country pages now come from the same measured roads as the ride pages (820 cards corrected)"
+    }
+   ]
   },
   {
    "id": "swipe-atlas",
@@ -454,6 +460,66 @@
    "coverage": "All rides",
    "link": "/",
    "since": "2026-12-05"
+  },
+  {
+   "id": "find-along",
+   "cat": "places",
+   "name": "Find along this road",
+   "what": "Viewpoints, waterfalls, castles, swim spots, food, beds, bike shops and fuel within 1, 3, 5 or 10 km of the routed road, in the order you reach them, each with its km mark and a map link.",
+   "coverage": "Where OpenStreetMap has them mapped",
+   "link": "/features.html",
+   "since": "2026-12-05"
+  },
+  {
+   "id": "dice",
+   "cat": "find",
+   "name": "Surprise me",
+   "what": "One tap picks one of today's best rides you can start from where you are, with a short slot-machine spin, and opens it.",
+   "coverage": "Rides within reach of your start",
+   "link": "/",
+   "since": "2026-12-05"
+  },
+  {
+   "id": "persona",
+   "cat": "find",
+   "name": "A character for every ride",
+   "what": "Each ride card carries one playful label read from its own figures - Cloud scraper, Pass bagger, Ride & dip, Afterwork blast, Iron butt day and more.",
+   "coverage": "Every ride card",
+   "link": "/",
+   "since": "2026-12-05"
+  },
+  {
+   "id": "stamp",
+   "cat": "personal",
+   "name": "Passport stamp, monthly challenge, weekend streak",
+   "what": "Marking a ride as ridden stamps your passport; each month brings a new challenge with a progress bar; the passport counts the weekends in a row with a ride. All on this device.",
+   "coverage": "This device",
+   "link": "/#/passport",
+   "since": "2026-12-05"
+  },
+  {
+   "id": "german",
+   "cat": "open",
+   "name": "CurveScout auf Deutsch",
+   "what": "German pages for Switzerland, Austria and Germany: the scouted rides with their figures, the passes on them and the rules that matter at the border.",
+   "coverage": "CH, AT, DE",
+   "link": "/de/",
+   "since": "2026-12-05"
+  },
+  {
+   "id": "events",
+   "cat": "conditions",
+   "name": "Motorcycle events and festivals",
+   "what": "465 recurring rallies, bike weeks, adventure festivals, shows and races in 38 countries: a page by month, a page per country and a German page for Switzerland, Austria and Germany. Exact dates are printed as dates, a usual month as 'usually June'; each links the organiser and the rides around it. Ride pages list events within 40 km in the next four months.",
+   "coverage": "465 events, 38+ countries",
+   "link": "/events/",
+   "since": "in service by Nov 2026",
+   "history": [
+    {
+     "date": "2026-12-05",
+     "change": "Own pages by month and country, German page, rides-near-here links, ride pages show the next four months"
+    }
+   ]
   }
  ],
  "planned": [
