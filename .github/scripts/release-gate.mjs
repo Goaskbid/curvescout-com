@@ -1,8 +1,11 @@
 /* CurveScout post-deploy release gate (r125, owner mandate 7 Dec 2026, part O). Called by pass-status.mjs, which
    .github/workflows/cs-upload.yml runs right after every deploy and every 6 hours. Never throws.
    1. Offline gates on the deployed tree (site-gates.mjs).
-   2. A multi-part release whose later parts arrived after the deploy started (zips left in the root): starts the
-      upload job again so the missing parts are deployed now, not 6 hours later.
+   2. A multi-part release whose later parts arrived after the deploy started (GitHub's upload page saves every file
+      as its own commit): the parts left in the root are deployed here and now, with the same limits as the upload
+      job (site under 950 MiB, no file over 10 MB, core files present, workflow files never touched).
+   2b. The sitemap is rebuilt from the deployed pages and committed (pushes made by the job itself start no other
+      workflow, so the sitemap job would not run).
    3. Live check: waits until https://curvescout.com serves this version, then fetches the key pages and checks status,
       canonical, title, structured data, the registry count on the home page and a real 404.
    4. Writes ops/live-check.json (closed to crawlers by robots.txt) and commits it.
@@ -13,23 +16,41 @@
 import fs from 'node:fs'; import { execFileSync, spawnSync } from 'node:child_process';
 const HOST = process.env.CS_GATE_HOST || 'https://curvescout.com'; const OUT = 'ops/live-check.json';
 const sh = (c, a, o = {}) => execFileSync(c, a, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], ...o }).trim();
+const push = () => { for (let i = 0; i < 3; i++) { try { sh('git', ['push', '-q', 'origin', 'HEAD:main']); return; } catch { try { sh('git', ['pull', '-q', '--rebase', 'origin', 'main']); } catch {} } } throw new Error('push failed'); };
 const sleep = ms => new Promise(r => setTimeout(r, ms));
-async function get(u, tries = 3) { for (let i = 0; i < tries; i++) { try { const r = await fetch(u, { redirect: 'manual', signal: AbortSignal.timeout(20000), headers: { 'cache-control': 'no-cache', 'user-agent': 'curvescout-release-gate' } }); return { status: r.status, text: r.status < 300 ? await r.text() : '' }; } catch (e) { await sleep(4000); } } return { status: 0, text: '' }; }
+async function get(u, tries = 2) { for (let i = 0; i < tries; i++) { try { const r = await fetch(u, { redirect: 'manual', signal: AbortSignal.timeout(15000), headers: { 'cache-control': 'no-cache', 'user-agent': 'curvescout-release-gate' } }); return { status: r.status, text: r.status < 300 ? await r.text() : '' }; } catch (e) { await sleep(4000); } } return { status: 0, text: '' }; }
 export async function run({ wait = true, commit = true } = {}) {
   let prevRep = {}; try { prevRep = JSON.parse(fs.readFileSync(OUT, 'utf8')); } catch {}
   const rep = { at: new Date().toISOString(), version: null, offline: {}, live: {}, actions: [], status: 'pass' };
   try {
     const V = (fs.readFileSync('sw.js', 'utf8').match(/const V = '([^']+)'/) || [])[1]; rep.version = V;
     let prev = {}; try { prev = JSON.parse(fs.readFileSync(OUT, 'utf8')); } catch {}
+    /* 2 parts left behind: deploy them now */
+    const left = fs.readdirSync('.').filter(f => /\.zip$/i.test(f) && !/roads/i.test(f)).sort();
+    if (left.length) { try {
+        for (const z of left) sh('unzip', ['-tq', z]);
+        for (const z of left) sh('unzip', ['-oq', z, '-x', '.github/workflows/*', '-d', '.']);
+        const mib = +sh('sh', ['-c', 'du -sm --apparent-size --exclude=.git --exclude=inbox --exclude="*.zip" . | cut -f1']);
+        const big = sh('sh', ['-c', "find . -path ./.git -prune -o -name '*.zip' -prune -o -type f -size +10M -print | head -1"]);
+        const core = ['index.html', 'app.js', 'sw.js'].every(f => fs.existsSync(f) && fs.statSync(f).size > 0);
+        if (mib >= 950 || big || !core) { sh('git', ['checkout', '--', '.']); sh('git', ['clean', '-fdq', '-e', '*.zip', '-e', 'inbox']); rep.actions.push('parts left behind NOT deployed: limits (site ' + mib + ' MiB, big file ' + (big || 'none') + ', core ' + core + ')'); }
+        else { for (const z of left) { sh('git', ['rm', '-q', '--cached', z]); fs.rmSync(z); }
+          sh('git', ['add', '-A']); const V2 = (fs.readFileSync('sw.js', 'utf8').match(/const V = '([^']+)'/) || [])[1]; rep.version = V2;
+          sh('git', ['-c', 'user.name=curvescout-autopilot', '-c', 'user.email=41898282+github-actions[bot]@users.noreply.github.com', 'commit', '-qm', 'Autopilot: ' + V2 + ' (parts left behind: ' + left.join(', ') + ')']);
+          push(); rep.actions.push('deployed parts left behind: ' + left.join(', ') + ' (site ' + mib + ' MiB)'); } }
+      catch (e) { rep.actions.push('parts left behind, deploy failed: ' + String(e.message).slice(0, 160)); try { sh('git', ['checkout', '--', '.']); } catch {} } }
+    /* 2b sitemap from the deployed pages */
+    try { sh(process.execPath, ['.github/scripts/build-sitemap.mjs', '.']); sh(process.execPath, ['.github/scripts/build-sitemap.mjs', '.', '--check-only']);
+      sh('git', ['add', '-A', '--', 'sitemap.xml', ':(glob)sitemap-*.xml', 'sitemap-state.json.gz']);
+      let changed = true; try { sh('git', ['diff', '--cached', '--quiet']); changed = false; } catch {}
+      if (changed) { sh('git', ['-c', 'user.name=curvescout-sitemap', '-c', 'user.email=41898282+github-actions[bot]@users.noreply.github.com', 'commit', '-qm', 'Sitemap: rebuilt after deployment (release gate)']); push(); rep.actions.push('sitemap rebuilt and published'); } }
+    catch (e) { rep.actions.push('sitemap rebuild failed: ' + String(e.message).slice(0, 160)); try { sh('sh', ['-c', 'git checkout -- sitemap.xml sitemap-state.json.gz sitemap-*.xml']); } catch {} }
     /* 1 offline */
     const g = spawnSync(process.execPath, ['.github/scripts/site-gates.mjs', '.', '--json', '/tmp/site-gates.json'], { encoding: 'utf8', maxBuffer: 64 << 20 });
     let gj = {}; try { gj = JSON.parse(fs.readFileSync('/tmp/site-gates.json', 'utf8')); } catch {}
     const failed = Object.entries(gj.gates || {}).filter(([, v]) => v.failures.length).map(([k, v]) => ({ gate: k, failures: v.failures.length, first: v.failures.slice(0, 3) }));
     rep.offline = { exit: g.status, pages: gj.pages, indexable: gj.indexable, siteMiB: gj.siteMiB, failed };
     const coreBroken = failed.some(x => x.gate === '01-build');
-    /* 2 parts left behind */
-    const left = fs.readdirSync('.').filter(f => /\.zip$/i.test(f) && !/roads/i.test(f));
-    if (left.length && process.env.GH_TOKEN) { try { sh('gh', ['workflow', 'run', 'cs-upload.yml', '--ref', 'main']); rep.actions.push('release parts still waiting (' + left.join(', ') + '): upload job started again'); } catch (e) { rep.actions.push('parts waiting, restart failed: ' + String(e.message).slice(0, 120)); } }
     /* 3 live */
     let liveV = null; const until = Date.now() + (wait ? 14 * 60e3 : 0);
     do { const r = await get(HOST + '/sw.js?gate=' + Date.now(), 1); liveV = (r.text.match(/const V = '([^']+)'/) || [])[1] || null; if (liveV === V || Date.now() > until) break; await sleep(30e3); } while (true);
