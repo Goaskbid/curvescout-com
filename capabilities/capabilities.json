@@ -1,7 +1,7 @@
 {
  "site": "CurveScout",
  "url": "https://curvescout.com/",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "note": "Editable register of what CurveScout does today. One entry per capability; status is live unless it says otherwise. Every new feature is added here in the same release. Coverage figures are the site's own counts on the date above.",
  "categories": [
   {
@@ -426,19 +426,31 @@
    "id": "range-guard",
    "cat": "ride",
    "name": "Range guard",
-   "what": "Type your tank size and consumption once; every ride then says whether its longest stretch between fuel chances (listed stations and towns of 1,000+ on the road) fits your range with a 15% reserve, and where to fill up.",
-   "coverage": "Rides with a routed road and a complete station lookup",
+   "what": "Type your tank size and consumption once; every ride then says whether its longest stretch between fuel chances (listed stations and towns of 1,000+ on the road) fits your range with a 15% reserve, and where to fill up. Every day of a trip gets the same check from the stations mapped along that day's road.",
+   "coverage": "Rides and trip days with a routed road and a complete station lookup",
    "link": "/features.html",
-   "since": "2026-12-05"
+   "since": "2026-12-05",
+   "history": [
+    {
+     "date": "2026-12-07",
+     "change": "Also on every trip day, from the stations along that day's road"
+    }
+   ]
   },
   {
    "id": "stages",
    "cat": "trips",
    "name": "Stage splitter",
-   "what": "A ride of 300 km or more is cut into two to four stages, each ending in a town of 1,000+ people on the road, with distance and riding time per day. Towns are named, never booked or promised.",
+   "what": "A ride of 300 km or more is cut into two to four stages, each ending in a town of 1,000+ people on the road, with distance and riding time per day. Towns are named, never booked or promised. One tap turns the stages into a multi-day trip, each day with its own roadbook, map and GPX.",
    "coverage": "Rides of 300 km or more with towns on the road",
    "link": "/features.html",
-   "since": "2026-12-05"
+   "since": "2026-12-05",
+   "history": [
+    {
+     "date": "2026-12-07",
+     "change": "\"Plan these stages as a trip\" opens the stages in the trip planner"
+    }
+   ]
   },
   {
    "id": "group-card",

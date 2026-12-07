@@ -5632,3 +5632,7 @@ body.csSlimBoot #boot .bar{width:90px!important;height:3px!important}
 
 /* r117 low sun on a single ride */
 .rbSun{margin:8px 0 0;font-size:14px;line-height:1.45;color:#ffd27a}
+
+/* r119 range guard on trip days */
+.tripFuel{margin:10px 0 0;font-size:14px;line-height:1.45}.tripFuel .warn{color:#ffb4a8}.tripFuel a{color:inherit}
+.fcStagesTrip{display:inline-block;margin-top:6px}
