@@ -1,5 +1,9 @@
 # CurveScout changelog (repository record)
 
+## r132 - 7 December 2026
+- Partner cards: no coordinates to type any more - find your place by address, hotel or town (Photon, OpenStreetMap
+  data) or tap it on the map and drag the pin.
+
 ## r131 - 7 December 2026 (audit of r129/r130)
 - Event photographs: the r130 matcher accepted a single word inside another ("Africa Eco Race" got photographs of
   African elephants, "24 Heures Motos" a 1957 car race, "8 Hours of Spa" a film logo). Now every significant word of
