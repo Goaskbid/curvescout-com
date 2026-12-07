@@ -264,6 +264,15 @@
    "since": "in service by Nov 2026"
   },
   {
+   "id": "round-trip",
+   "cat": "find",
+   "name": "Round trip from any start",
+   "what": "Pick 100, 150, 200 or 300 km: CurveScout routes twelve loops in six directions from where you are on its own road files and shows the one that turns the most without riding the same road twice, with riding time, passes, nearby sights and a GPX download.",
+   "coverage": "Wherever CurveScout's road files reach",
+   "link": "/#/gpx",
+   "since": "2026-12-07"
+  },
+  {
    "id": "gpx-import",
    "cat": "ride",
    "name": "Open your own GPX route",

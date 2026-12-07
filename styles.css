@@ -5644,3 +5644,14 @@ body.csSlimBoot #boot .bar{width:90px!important;height:3px!important}
 .gpxChar{font-size:16px;margin:14px 0}.gpxMap{height:380px;border-radius:14px;overflow:hidden;margin:10px 0}.gpxProf{width:100%;height:auto;display:block;margin:8px 0;background:rgba(255,255,255,.03);border-radius:10px}
 .gpxList{margin:0;padding-left:20px;line-height:1.6}.gpxBtns{margin:18px 0}.gpxFine{font-size:13px;color:#aaa;line-height:1.5}
 @media(max-width:600px){.gpxMap{height:300px}.gpxH{font-size:28px}}
+.rtBox{margin:6px 0 22px;padding:14px;border:1px solid rgba(255,255,255,.14);border-radius:14px}.rtRow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}.rtRow small{color:#bbb}
+/* r120: the condensed headline face (Bricolage Condensed, since r118 on every page) is wider than the fallback the app
+   showed before, and five labels no longer fitted their buttons (cut to "MULTI-DAY T…", "OVERVIEW" running into "ROADBOOK").
+   These labels are set a touch tighter so each fits its own box again, at every width. */
+html body #csWall .csInt b{letter-spacing:0!important;font-size:13px!important;white-space:normal!important;overflow:visible!important;text-overflow:clip!important;line-height:1.1!important}
+html body #rideDetail[data-ptabs] > .csPtabs button{letter-spacing:0!important;font-size:13.5px!important;padding:0!important;white-space:nowrap}
+@media(max-width:560px){html body .mapBar .lineMode button{font-size:14px!important;letter-spacing:0!important;padding-left:8px!important;padding-right:8px!important}}
+html body .abtn{letter-spacing:0!important}
+@media(max-width:560px){html body #rideDetail[data-ptabs] .mapBox #mapBar #lineMode button,html body #rideDetail .mapBox:not(.expanded)>#mapBar #lineMode button{font-size:14px!important;letter-spacing:0!important}}
+html body #rideDetail .abtn,html body .abtn{letter-spacing:0!important;font-size:.94em}
+@media(min-width:561px){html body #rideDetail .abtn{font-size:15px!important}}
