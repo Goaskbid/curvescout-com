@@ -11,6 +11,17 @@
    node .github/scripts/after-deploy.mjs [--dry-run]   prints what it removes; exit 0 always (a clean-up never blocks a deploy) */
 import fs from 'node:fs'; import path from 'node:path'; import { execFileSync } from 'node:child_process';
 const DRY = process.argv.includes('--dry-run');
+/* r127 (run #103, 7 Dec 2026): GitHub's upload page saves every file as its own commit, so a second upload run can start
+   from an older commit, deploy the same parts again and then fail to rebase on the status file. Here that state is
+   repaired before anything else: an unfinished rebase or merge is abandoned and the tree is set to what is live on main
+   (the parts were deployed by the run before); a status file left as two merged halves is rewritten as valid JSON. */
+if (!DRY) { try { const sh = (...a) => { try { return execFileSync('git', a, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }); } catch (e) { return null; } };
+  const unmerged = (sh('ls-files', '-u') || '').trim();
+  if (unmerged || fs.existsSync('.git/rebase-merge') || fs.existsSync('.git/rebase-apply') || fs.existsSync('.git/MERGE_HEAD')) {
+    sh('rebase', '--abort'); sh('merge', '--abort'); sh('fetch', '-q', 'origin', 'main'); sh('reset', '-q', '--hard', 'origin/main');
+    console.log('repaired: an older upload run had re-deployed parts already live; the tree now matches main'); }
+  for (const f of ['ops/autopilot-status.json', 'ops/live-check.json']) { if (!fs.existsSync(f)) continue;
+    try { JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { fs.writeFileSync(f, JSON.stringify({ at: new Date().toISOString(), log: ['status rewritten after two runs wrote it at the same time'] }, null, 1)); sh('add', f); console.log('repaired ' + f); } } } catch (e) {} }
 const git = (...a) => execFileSync('git', a, { encoding: 'utf8', maxBuffer: 256 << 20 });
 const CORE = new Set(['index.html', 'app.js', 'sw.js', '404.html', 'robots.txt', 'sitemap.xml', 'ads.txt', 'CNAME', '.nojekyll', 'config.js', 'styles.css', 'manifest.webmanifest', 'release-manifest.json', 'ops/autopilot-status.json']);
 const PROTECT = p => CORE.has(p) || /^(\.github|data\/live|cloudflare)\//.test(p) || p === 'ops/remove.txt';

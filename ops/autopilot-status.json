@@ -1,8 +1,8 @@
 {
-  "at": "2026-12-07T16:12:48Z",
-  "run": "47863366466",
+  "at": "2026-12-07T16:42:01Z",
+  "run": "47869509219",
   "log": [
-    "upload: CurveScout-r126-part01.zip 23558254 bytes",
-    "deployed CurveScout-r126-part01.zip -> curvescout-app-r126-20261207, site 932 MB"
+    "upload: CurveScout-r127.zip 23184293 bytes",
+    "deployed CurveScout-r127.zip -> curvescout-app-r127-20261207, site 904 MB"
   ]
 }

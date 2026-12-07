@@ -11,21 +11,22 @@ export function publish(root = '.', { stage = false, today = null } = {}) {
   const T = today || new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Zurich' }).format(new Date());
   const P = f => path.join(root, f); const changed = [];
   const data = JSON.parse(fs.readFileSync(P('data/thursday.json'), 'utf8')); const E = data.editions || [];
-  const pub = E.filter(e => e.date <= T); const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const dormant = !!data.dormant;   /* owner 7 Dec 2026: Thursday Ride paused until it is excellent and has social accounts */
+  const pub = dormant ? [] : E.filter(e => e.date <= T); const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const write = (f, s0, s) => { if (s !== s0) { fs.writeFileSync(P(f), s); changed.push(f); } };
   const robots = (s, v) => /<meta name="robots" content="[^"]*">/.test(s) ? s.replace(/<meta name="robots" content="[^"]*">/, '<meta name="robots" content="' + v + '">') : s.replace('<meta charset="utf-8">', '<meta charset="utf-8"><meta name="robots" content="' + v + '">');
   const others = self => pub.filter(e => e.slug !== self).slice().reverse().map(e => '<li><a href="/thursday/' + e.slug + '.html">' + esc(e.title) + '</a></li>').join('');
   for (const e of E) { const f = 'thursday/' + e.slug + '.html'; if (!fs.existsSync(P(f))) continue; const s0 = fs.readFileSync(P(f), 'utf8'); let s = s0;
-    const live = e.date <= T; s = robots(s, live ? 'index,follow' : 'noindex,follow');
+    const live = !dormant && e.date <= T; s = robots(s, live ? 'index,follow' : 'noindex,follow');
     s = s.replace(/(<section class="cs-related" id="csMoreThursday"><h2>Other Thursday rides<\/h2><ul>)[\s\S]*?(<\/ul>)/, (m, a, b) => a + (others(e.slug) || '<li><a href="/thursday.html">All Thursday Rides</a></li>') + b);
     write(f, s0, s); }
-  if (fs.existsSync(P('thursday.html'))) { const s0 = fs.readFileSync(P('thursday.html'), 'utf8');
+  if (fs.existsSync(P('thursday.html'))) { const s0 = fs.readFileSync(P('thursday.html'), 'utf8'); const R0 = s => robots(s, dormant ? 'noindex,follow' : 'index,follow');
     const li = pub.slice().reverse().map(e => '<li><a href="/thursday/' + e.slug + '.html"><b>' + esc(e.title) + '</b><br><small>' + e.date + ' · ' + esc(e.country) + ' · ' + e.km + ' km</small></a></li>').join('');
-    const all = JSON.stringify(E.map(e => ({ d: e.date, s: e.slug, t: e.title, c: e.country, k: e.km, l: String(e.lead || '').replace(/^This Thursday: /, '') }))).replace(/</g, '\\u003c');
-    write('thursday.html', s0, s0.replace(/(<noscript><ul class="arch">)[\s\S]*?(<\/ul><\/noscript>)/, (m, a, b) => a + li + b).replace(/var E=\[[\s\S]*?\];/, () => 'var E=' + all + ';')); }
+    const all = dormant ? '[]' : JSON.stringify(E.map(e => ({ d: e.date, s: e.slug, t: e.title, c: e.country, k: e.km, l: String(e.lead || '').replace(/^This Thursday: /, '') }))).replace(/</g, '\\u003c');
+    write('thursday.html', s0, R0(s0).replace(/(<noscript><ul class="arch">)[\s\S]*?(<\/ul><\/noscript>)/, (m, a, b) => a + li + b).replace(/var E=\[[\s\S]*?\];(?:if\(!E\.length\)\{[^}]*\})?/, () => 'var E=' + all + ';' + (dormant ? 'if(!E.length){document.getElementById("thnow").innerHTML="<p>Thursday Ride is taking a break. The rides themselves are all in the planner.</p>";var a=document.getElementById("tharch");a.hidden=true;a.previousElementSibling.hidden=true;return;}' : ''))); }
   if (fs.existsSync(P('site-index.html'))) { const s0 = fs.readFileSync(P('site-index.html'), 'utf8');
     const li = pub.map(e => '<li><a href="/thursday/' + e.slug + '.html">' + esc(e.title) + '</a></li>').join('');
-    write('site-index.html', s0, s0.replace(/(<h2>Thursday rides<\/h2><ul class="cols">)[\s\S]*?(<\/ul>)/, (m, a, b) => a + li + b)); }
+    write('site-index.html', s0, s0.replace(/<h2(?: hidden)?>Thursday rides<\/h2><ul class="cols"(?: hidden)?>[\s\S]*?<\/ul>/, () => li ? '<h2>Thursday rides</h2><ul class="cols">' + li + '</ul>' : '<h2 hidden>Thursday rides</h2><ul class="cols" hidden></ul>')); }
   const cur = pub[pub.length - 1]; const st = { current: cur ? cur.n : null, date: cur ? cur.date : null, next: (E.find(e => e.date > T) || {}).date || null, lastEdition: (E[E.length - 1] || {}).date || null };
   if (JSON.stringify(data.published) !== JSON.stringify(st)) { data.published = st; fs.writeFileSync(P('data/thursday.json'), JSON.stringify(data, null, 0)); changed.push('data/thursday.json'); }
   if (stage && changed.length) execFileSync('git', ['add', '--', ...changed], { cwd: root });

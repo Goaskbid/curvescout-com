@@ -1,5 +1,18 @@
 # CurveScout changelog (repository record)
 
+## r127 - 7 December 2026
+Supersedes r126 (never uploaded); contains all of it.
+- Thursday Ride paused (owner: dormant until it is excellent and has social media accounts): every edition noindex and
+  unlinked, /thursday.html noindex with a short note, no footer link in the app, no Thursday line on ride pages. The
+  publisher keeps it paused while data/thursday.json says "dormant": true; gate 21 checks it.
+- Planner: rides that start in Russia, Belarus, Ukraine, Lebanon, the Palestinian territories, Iraq, Iran and Afghanistan
+  (Israel stays: owner 7 Dec 2026, most of it can be visited) are held as well (whole-country advice against travel by the Swiss FDFA or the German Federal Foreign
+  Office, checked 7 Dec 2026); their pages and the Russia hub are noindex, rankings and the best-rides file rebuilt.
+
+- Deploy: when GitHub saves a multi-file upload as several commits, an extra upload run could start from an older
+  commit, deploy the same parts again and fail on the status file (run #103 - the live site was not affected). The
+  status files now merge (.gitattributes) and the clean-up step repairs such a run before it commits.
+
 ## r126 - 7 December 2026
 - Phone stability: on-phone routing kept every road-network square it ever loaded (two workers on phones, no limit
   inside a trip), so a multi-day trip pushed the page to about 950 MB and Safari on iPhone killed it ("A problem
@@ -11,7 +24,7 @@
 - Thursday Ride: editions are published by date (an edition before its Thursday is noindex and not linked); eight new
   editions to 1 April 2027; full page titles; notes signed "CurveScout ride notes" (no invented scout names); "3 h  in
   the saddle" double spaces removed. Gate 21 checks it.
-- Planner: 201 rides that start in North Korea, Yemen, Syria, Mali, Niger, Burkina Faso and the Central African Republic
+- Planner (r126 part): 201 rides that start in North Korea, Yemen, Syria, Mali, Niger, Burkina Faso and the Central African Republic
   are held (owner go-ahead): 22,580 rides in 127 countries, stated on every page.
 - Ride pages: the one-sentence stop context (B4) on every ride page, not only the indexed ones.
 

@@ -121,13 +121,13 @@ for (const f of IDX) { const s = P.get(f).s; const og = attr(s, /<meta property=
 
 /* 21 Thursday Ride: an edition before its date is not indexable and no server-rendered list links to it */
 if (ex('data/thursday.json')) { const TD = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Zurich' }).format(new Date());
-  const ed = JSON.parse(rd('data/thursday.json')).editions || []; const fut = ed.filter(e => e.date > TD).map(e => 'thursday/' + e.slug + '.html');
+  const TJ = JSON.parse(rd('data/thursday.json')); const ed = TJ.editions || []; const fut = ed.filter(e => TJ.dormant || e.date > TD).map(e => 'thursday/' + e.slug + '.html');
   for (const f of fut) { const p = P.get(f); if (p && p.idx) fail('21-thursday', f + ' is indexable before its date'); else pass('21-thursday'); }
   for (const e of ed) { const p = P.get('thursday/' + e.slug + '.html'); if (!p) { fail('21-thursday', 'edition page missing ' + e.slug); continue; }
     const secs = p.s.match(/<section class="stop"[\s\S]*?<\/section>/g) || []; const empty = secs.filter(x => !/<p>/.test(x)).length;
     secs.length && empty / secs.length <= 0.4 ? pass('21-thursday') : fail('21-thursday', e.slug + ' has ' + empty + ' of ' + secs.length + ' stops without text'); }
   const futSet = new Set(fut.map(f => '/' + f));
-  for (const f of ['thursday.html', 'site-index.html', ...ed.filter(e => e.date <= TD).map(e => 'thursday/' + e.slug + '.html')]) { const p = P.get(f); if (!p) continue;
+  for (const f of ['thursday.html', 'site-index.html', ...ed.filter(e => !TJ.dormant && e.date <= TD).map(e => 'thursday/' + e.slug + '.html')]) { const p = P.get(f); if (!p) continue;
     const html = p.s.replace(/<script[\s\S]*?<\/script>/g, ''); const bad = [...html.matchAll(/href="(\/thursday\/[^"]+)"/g)].map(m => m[1]).filter(h => futSet.has(h));
     bad.length ? fail('21-thursday', f + ' links an edition before its date: ' + bad[0]) : pass('21-thursday'); } }
 /* 20 performance and GitHub budget: page weight, no file over 10 MB, site under the release budget */
