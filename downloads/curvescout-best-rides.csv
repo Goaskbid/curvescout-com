@@ -32,7 +32,7 @@ Great Ocean Road: Cape Otway to Warrnambool,Australia,https://curvescout.com/rid
 Great Ocean Road: Torquay to Twelve Apostles,Australia,https://curvescout.com/rides/great-ocean-road-torquay-twelve-apostles.html,433,Torquay,Twelve Apostles,5
 Melbourne · Great Ocean Road and Otway Rainforest,Australia,https://curvescout.com/rides/melbourne-great-ocean-road-and-otway-rainforest.html,426,Torquay surf coast,Back to Torquay,5
 Oxley Highway Mountain Section (183 km),Australia,https://curvescout.com/rides/oxley-highway-mountain-section.html,1148,Port Macquarie,Walcha,4
-Point Cook · Gembrook and Wallan Loop · short arc,Australia,https://curvescout.com/rides/melbourne-victoria-otways-rainforest-roads-arc.html,341,Fuel stop near Point Cook,Food stop near Clyde North,7
+Point Cook · Gembrook and Wallan Loop · short version,Australia,https://curvescout.com/rides/melbourne-victoria-otways-rainforest-roads-arc.html,341,Fuel stop near Point Cook,Food stop near Clyde North,7
 Putty Road (183 km),Australia,https://curvescout.com/rides/putty-road.html,476,Windsor New South Wales,Singleton,4
 Sydney afternoon · Old Great North Road,Australia,https://curvescout.com/rides/city-sydney-afternoon.html,230,Sydney,Sydney,7
 Sydney long day · Greater Blue Mountains Area,Australia,https://curvescout.com/rides/city-sydney-longday.html,1172,Sydney,Sydney,9
@@ -59,8 +59,8 @@ Salkammergut Lakes Road from Salzburg,Austria,https://curvescout.com/rides/salka
 Salzburg afternoon · Litzlberg Süd,Austria,https://curvescout.com/rides/city-salzburg-afternoon.html,639,Salzburg,Salzburg,9
 Salzburg day out · Herrenchiemsee New Palace,Austria,https://curvescout.com/rides/city-salzburg-dayout.html,672,Salzburg,Salzburg,9
 Silvretta High Alpine Road from Bludenz,Austria,https://curvescout.com/rides/silvretta-high-alpine-road.html,2032,Bludenz,Landeck,5
-Silvretta · Montafon Overnight Gateway,Austria,https://curvescout.com/rides/silvretta-montafon-overnight-gateway.html,2032,Sargans fuel gate,Back to Sargans,6
-Silvretta · Montafon Overnight Gateway · part 2,Austria,https://curvescout.com/rides/silvretta-montafon-overnight-gateway-part-2.html,2032,Arlberg return option,Back to Sargans,4
+Silvretta · Montafon Overnight,Austria,https://curvescout.com/rides/silvretta-montafon-overnight-gateway.html,2032,Sargans (fuel),Back to Sargans,6
+Silvretta · Montafon Overnight · part 2,Austria,https://curvescout.com/rides/silvretta-montafon-overnight-gateway-part-2.html,2032,Arlberg return option,Back to Sargans,4
 Timmelsjoch High Alpine Road from Sölden,Austria,https://curvescout.com/rides/timmelsjoch-high-alpine-road.html,2483,Solden,St Leonhard in Passeier,4
 Vienna afternoon · Zeiselmauer - Kleinkastell,Austria,https://curvescout.com/rides/city-vienna-afternoon.html,278,Vienna,Vienna,9
 Vienna day out · Traismauer - Kastell Römertor,Austria,https://curvescout.com/rides/city-vienna-dayout.html,192,Vienna,Vienna,9
@@ -76,7 +76,7 @@ Brussels afternoon · Grand Béguinage de Mechelen,Belgium,https://curvescout.co
 Brussels day out · Beffroi de Gembloux,Belgium,https://curvescout.com/rides/city-brussels-dayout.html,159,Brussels,Brussels,9
 Brussels long day · Grand Hornu,Belgium,https://curvescout.com/rides/city-brussels-longday.html,194,Brussels,Brussels,9
 Brussels · Ardennes Semois Sweep,Belgium,https://curvescout.com/rides/brussels-ardennes-semois-sweep.html,472,Dinant river gate,Back to Dinant river gate,5
-Brussels · Eifel and High Fens Day,Belgium,https://curvescout.com/rides/brussels-eifel-and-high-fens-day.html,692,Spa fuel gate,Back to Spa,5
+Brussels · Eifel and High Fens Day,Belgium,https://curvescout.com/rides/brussels-eifel-and-high-fens-day.html,692,Spa (fuel),Back to Spa,5
 Ghent day ride · Béguinage de Dendermonde,Belgium,https://curvescout.com/rides/city-ghent-afternoon.html,42,Ghent,Ghent,9
 Liege afternoon · Spa,Belgium,https://curvescout.com/rides/city-liege-afternoon.html,365,Liege,Liege,9
 Liege day out · Aachen Cathedral,Belgium,https://curvescout.com/rides/city-liege-dayout.html,290,Liege,Liege,9
@@ -109,7 +109,7 @@ Bulgaria Shipka Pass Road (48 km),Bulgaria,https://curvescout.com/rides/bulgaria
 Plovdiv day out · Central Balkan - Sokolna Reserve,Bulgaria,https://curvescout.com/rides/city-plovdiv-dayout.html,1540,Plovdiv,Plovdiv,9
 Rose Valley and Koprivshtitsa,Bulgaria,https://curvescout.com/rides/bg-rose-valley-and-koprivshtitsa.html,1012,Sofia,Plovdiv,5
 Sofia day out · Rila Monastery Complex,Bulgaria,https://curvescout.com/rides/city-sofia-dayout.html,1390,Sofia,Sofia,9
-Anmore · Ganges and Sechelt Loop · short arc,Canada,https://curvescout.com/rides/vancouver-british-columbia-duffy-lake-road-loop-arc.html,423,Fuel stop near Anmore,Scenic stretch near Pitt Meadows,7
+Anmore · Ganges and Sechelt Loop · short version,Canada,https://curvescout.com/rides/vancouver-british-columbia-duffy-lake-road-loop-arc.html,423,Fuel stop near Anmore,Scenic stretch near Pitt Meadows,7
 Blue Mountains and Beaver Valley,Canada,https://curvescout.com/rides/blue-mountains-and-beaver-valley.html,436,Collingwood,Flesherton,5
 Bow Valley Parkway (80 km),Canada,https://curvescout.com/rides/bow-valley-parkway.html,1561,Banff,Lake Louise,4
 Cabot Trail (296 km),Canada,https://curvescout.com/rides/cabot-trail.html,420,Baddeck,Baddeck,6
@@ -133,7 +133,7 @@ Top of the World Highway (327 km),Canada,https://curvescout.com/rides/top-of-the
 Top of the World Highway: Dawson City to Chicken Alaska,Canada,https://curvescout.com/rides/top-of-the-world-highway-dawson-city-chicken-alaska.html,1376,Dawson City,Chicken Alaska,4
 Vancouver Island Pacific Rim,Canada,https://curvescout.com/rides/vancouver-british-columbia-vancouver-island-pacific-rim.html,248,Vancouver,Vancouver,5
 Vancouver · Hope and Mission Loop,Canada,https://curvescout.com/rides/vancouver-british-columbia-fraser-canyon-and-hope.html,109,Vancouver,Vancouver,4
-Vancouver · Sea to Sky and Duffey Lake,Canada,https://curvescout.com/rides/vancouver-sea-to-sky-and-duffey-lake.html,1378,Squamish fuel,Back to Squamish fuel,5
+Vancouver · Sea to Sky and Duffey Lake,Canada,https://curvescout.com/rides/vancouver-sea-to-sky-and-duffey-lake.html,1378,Squamish (fuel),Back to Squamish (fuel),5
 Viking Trail (495 km),Canada,https://curvescout.com/rides/viking-trail.html,252,Deer Lake Newfoundland,L Anse aux Meadows,5
 Viking Trail to L'Anse aux Meadows,Canada,https://curvescout.com/rides/core-viking-trail-to-l-anse-aux-meadows.html,241,Deer Lake,L'Anse aux Meadows,5
 Atacama Altiplano Route (293 km),Chile,https://curvescout.com/rides/atacama-altiplano-route.html,4462,San Pedro de Atacama,Paso Sico,5
@@ -158,7 +158,7 @@ Guasca and the Paramo,Colombia,https://curvescout.com/rides/guasca-and-the-param
 Medellín day out · Zone C,Colombia,https://curvescout.com/rides/city-medellin-dayout.html,2088,Medellín,Medellín,7
 Villa de Leyva Road,Colombia,https://curvescout.com/rides/villa-de-leyva-road.html,3107,Tunja,Ráquira,4
 San Jose long day · El Silencio,Costa Rica,https://curvescout.com/rides/city-san-jose-longday.html,1162,San Jose,San Jose,9
-"Adriatic Highway, Jadranska Magistrala · short arc",Croatia,https://curvescout.com/rides/road-adriatic-highway-jadranska-magistrala-arc.html,806,Rijeka,Kotor,5
+"Adriatic Highway, Jadranska Magistrala · short version",Croatia,https://curvescout.com/rides/road-adriatic-highway-jadranska-magistrala-arc.html,806,Rijeka,Kotor,5
 Croatia Istrian Hill Town Route,Croatia,https://curvescout.com/rides/croatia-istrian-hill-town-route.html,381,Pula,Porec,5
 Croatian Adriatic Highway,Croatia,https://curvescout.com/rides/croatian-adriatic-highway.html,580,Rijeka,Dubrovnik,8
 Croatian Adriatic Highway: Rijeka to Sibenik,Croatia,https://curvescout.com/rides/croatian-adriatic-highway-rijeka-sibenik.html,323,Rijeka,Sibenik,5
@@ -176,11 +176,11 @@ Cesky Krumlov day out · Linz - Befestigung Schlossberg,Czechia,https://curvesco
 Cesky Krumlov long day · Hirschleitengraben - Wachtturm,Czechia,https://curvescout.com/rides/city-cesky-krumlov-longday.html,764,Cesky Krumlov,Cesky Krumlov,9
 Czech Bohemian Paradise Route from Staré Město,Czechia,https://curvescout.com/rides/czech-bohemian-paradise-route.html,419,Prague,Jicin,5
 Czech South Moravian Wine Route,Czechia,https://curvescout.com/rides/legend-czech-south-moravian-wine-route.html,293,Brno,Znojmo,5
-Karlštejn and Berounka River · short arc,Czechia,https://curvescout.com/rides/prague-bohemia-karl-tejn-and-berounka-river-arc.html,456,Fuel stop near Brandýs nad Labem-Stará Boleslav,Scenic stretch near Český Brod,7
+Karlštejn and Berounka River · short version,Czechia,https://curvescout.com/rides/prague-bohemia-karl-tejn-and-berounka-river-arc.html,456,Fuel stop near Brandýs nad Labem-Stará Boleslav,Scenic stretch near Český Brod,7
 Ostrava day out · Tarnowskie Góry Lead-Silver-Zinc Mine and,Czechia,https://curvescout.com/rides/city-ostrava-dayout.html,359,Ostrava,Ostrava,9
 Prague · Bohemian Switzerland Sandstone Roads,Czechia,https://curvescout.com/rides/prague-bohemian-switzerland-sandstone-roads.html,422,Mělník river gate,Back to Mělník river gate,5
 Votice · Dvůr Králové nad Labem and Litvínov Loop,Czechia,https://curvescout.com/rides/prague-bohemia-koko-nsko-sandstone-roads.html,567,Fuel stop near Votice,Back to Votice,8
-Český Brod · Zaječov and Bílina Loop · short arc,Czechia,https://curvescout.com/rides/prague-bohemia-umava-forest-weekend-arc.html,828,Zandov,Scenic stretch near Benešov,6
+Český Brod · Zaječov and Bílina Loop · short version,Czechia,https://curvescout.com/rides/prague-bohemia-umava-forest-weekend-arc.html,828,Zandov,Scenic stretch near Benešov,6
 Aalborg afternoon · Fyrkat,Denmark,https://curvescout.com/rides/city-aalborg-afternoon.html,73,Aalborg,Aalborg,7
 Aalborg day out · Knudeklint,Denmark,https://curvescout.com/rides/city-aalborg-dayout.html,60,Aalborg,Aalborg,9
 Copenhagen afternoon · Roskilde Cathedral,Denmark,https://curvescout.com/rides/city-copenhagen-afternoon.html,72,Copenhagen,Copenhagen,9
@@ -197,10 +197,10 @@ Ethiopia Bale Mountains Road (270 km),Ethiopia,https://curvescout.com/rides/ethi
 Fiji Queens Road,Fiji,https://curvescout.com/rides/fiji-queens-road.html,98,Nadi,Suva,5
 Kuopio long day · Petäjävesi Old Church,Finland,https://curvescout.com/rides/city-kuopio-longday.html,162,Kuopio,Kuopio,9
 Alpine Maritime Weekend · part 1,France,https://curvescout.com/rides/nice-c-te-d-azur-alpine-maritime-weekend-part-1.html,1690,Fuel stop in Le Cannet,Photo stop near Roquebillière,5
-Alpine Maritime Weekend · short arc,France,https://curvescout.com/rides/nice-c-te-d-azur-alpine-maritime-weekend-arc.html,1712,Fuel stop in Le Cannet,Cap-d'Ail,7
+Alpine Maritime Weekend · short version,France,https://curvescout.com/rides/nice-c-te-d-azur-alpine-maritime-weekend-arc.html,1712,Fuel stop in Le Cannet,Cap-d'Ail,7
 Annecy afternoon · Littoral de Tresserve,France,https://curvescout.com/rides/city-annecy-afternoon.html,588,Annecy,Annecy,9
 Antibes · Finale Ligure and Borgio Loop,France,https://curvescout.com/rides/nice-c-te-d-azur-v-subie-and-tin-e-valleys.html,1142,Antibes,Back to Antibes,8
-Beaujolais Dawn Sweep · short arc,France,https://curvescout.com/rides/lyon-rh-ne-alpes-rides-beaujolais-dawn-sweep-arc.html,811,Fuel stop near Montluel,Scenic stretch near Tignieu,7
+Beaujolais Dawn Sweep · short version,France,https://curvescout.com/rides/lyon-rh-ne-alpes-rides-beaujolais-dawn-sweep-arc.html,811,Fuel stop near Montluel,Scenic stretch near Tignieu,7
 Beaujolais Golden Stone Roads,France,https://curvescout.com/rides/beaujolais-golden-stone-roads.html,701,Oingt golden village,Back to Oingt,6
 Burgundy Grand Cru Route (65 km),France,https://curvescout.com/rides/burgundy-grand-cru-route.html,286,Dijon,Santenay,6
 Calanques de Piana and Porto Gulf,France,https://curvescout.com/rides/core-calanques-de-piana-and-porto-gulf.html,446,Ajaccio,Calvi,3
@@ -211,21 +211,21 @@ Chamonix long day · Petite villa au bord du lac Léman,France,https://curvescou
 Champagne Tourist Route,France,https://curvescout.com/rides/legend-champagne-tourist-route.html,278,Reims,Château-Thierry,5
 Chantilly to Ermenonville Flow,France,https://curvescout.com/rides/paris-le-de-france-escapes-chantilly-to-ermenonville-flow.html,166,Fuel stop near Lagny-sur-Marne,Back to Chantilly to,8
 Chantilly to Ermenonville Flow · part 1,France,https://curvescout.com/rides/paris-le-de-france-escapes-chantilly-to-ermenonville-flow-part-1.html,144,Fuel stop near Lagny-sur-Marne,Paris / Île-de-France escapes,5
-Col de Turini and Roya Edges,France,https://curvescout.com/rides/col-de-turini-and-roya-edges.html,1896,Sospel fuel gate,Back to Sospel,5
+Col de Turini and the Roya Valley,France,https://curvescout.com/rides/col-de-turini-and-roya-edges.html,1896,Sospel (fuel),Back to Sospel,5
 Corsica Bavella Route,France,https://curvescout.com/rides/corsica-bavella-route.html,1218,Solenzara,Porto Vecchio,4
 Corsica West Coast D81 (157 km),France,https://curvescout.com/rides/corsica-west-coast-d81.html,443,Ajaccio,Calvi,6
 Dijon day out · Cistercian Abbey of Fontenay,France,https://curvescout.com/rides/city-dijon-dayout.html,522,Dijon,Dijon,9
-Fontainebleau Forest and Loing Sweep · short arc,France,https://curvescout.com/rides/paris-le-de-france-escapes-fontainebleau-forest-and-loing-sweep-arc.html,197,Paris / Île-de-France escapes,Scenic stretch near Melun,6
-Geneva · Chamonix and Grand St Bernard Doorway,France,https://curvescout.com/rides/geneva-chamonix-and-grand-st-bernard-doorway.html,2469,Chamonix mountain town,Back to Chamonix,5
+Fontainebleau Forest and Loing Sweep · short version,France,https://curvescout.com/rides/paris-le-de-france-escapes-fontainebleau-forest-and-loing-sweep-arc.html,197,Paris / Île-de-France escapes,Scenic stretch near Melun,6
+Geneva · Chamonix and Grand St Bernard,France,https://curvescout.com/rides/geneva-chamonix-and-grand-st-bernard-doorway.html,2469,Chamonix mountain town,Back to Chamonix,5
 Geneva · Jura Balcony and Lake Sweep,France,https://curvescout.com/rides/geneva-jura-balcony-and-lake-sweep.html,1436,Col de la Faucille,back to Col de la,5
 Haute-Rivoire · Rives and Tossiat Loop,France,https://curvescout.com/rides/lyon-rh-ne-alpes-rides-mont-ventoux-long-south-day.html,614,Fuel stop near Haute-Rivoire,Back to Haute-Rivoire,8
 Lac de Sainte-Croix Swim Ride,France,https://curvescout.com/rides/nice-c-te-d-azur-lac-de-sainte-croix-swim-ride.html,1151,Nice,Nice,5
 Lille afternoon · Fosse n°13 bis,France,https://curvescout.com/rides/city-lille-afternoon.html,52,Lille,Lille,9
 Lille day out · Temple protestant,France,https://curvescout.com/rides/city-lille-dayout.html,52,Lille,Lille,9
-Lyon · Ardèche Gorges Long Day,France,https://curvescout.com/rides/lyon-ard-che-gorges-long-day.html,1152,Saint-Étienne fuel gate,Back to Saint-Étienne,5
-Lyon · Beaujolais Golden-Stone Roads,France,https://curvescout.com/rides/lyon-beaujolais-golden-stone-roads.html,692,Anse fuel gate,Back to Anse,5
-Lyon · Pilat Ridge and Rhône Balcony,France,https://curvescout.com/rides/lyon-pilat-ridge-and-rh-ne-balcony.html,1226,Vienne fuel gate,back to Vienne,5
-Lyon · Vercors Balcony Roads,France,https://curvescout.com/rides/lyon-vercors-balcony-roads.html,1400,Voiron fuel gate,Back to Voiron,5
+Lyon · Ardèche Gorges Long Day,France,https://curvescout.com/rides/lyon-ard-che-gorges-long-day.html,1152,Saint-Étienne (fuel),Back to Saint-Étienne,5
+Lyon · Beaujolais Golden-Stone Roads,France,https://curvescout.com/rides/lyon-beaujolais-golden-stone-roads.html,692,Anse (fuel),Back to Anse,5
+Lyon · Pilat Ridge and Rhône Balcony,France,https://curvescout.com/rides/lyon-pilat-ridge-and-rh-ne-balcony.html,1226,Vienne (fuel),back to Vienne,5
+Lyon · Vercors Balcony Roads,France,https://curvescout.com/rides/lyon-vercors-balcony-roads.html,1400,Voiron (fuel),Back to Voiron,5
 Mont Ventoux Loop from Bédoin,France,https://curvescout.com/rides/mont-ventoux-loop.html,1909,Bedoin,Bedoin,5
 Paris day ride · Palace and Park of Fontainebleau,France,https://curvescout.com/rides/city-paris-afternoon.html,187,Paris,Paris,9
 Paris · Chevreuse Valley Dawn Loop,France,https://curvescout.com/rides/paris-chevreuse-valley-dawn-loop.html,182,Versailles exit gate,Back to Versailles,5
@@ -235,7 +235,7 @@ Paris · Lyons Forest and Seine Cliffs,France,https://curvescout.com/rides/paris
 Paris · Normandy Cliffs Overnight,France,https://curvescout.com/rides/paris-normandy-cliffs-overnight.html,170,Rouen food gate,Back to Rouen food gate,5
 Paris · Provins and Brie Backroads,France,https://curvescout.com/rides/paris-provins-brie-backroads.html,204,Paris,Paris,10
 Paris · Vexin Limestone and Seine Cliffs,France,https://curvescout.com/rides/paris-vexin-limestone-and-seine-cliffs.html,160,Auvers-sur-Oise art stop,Back to Auvers-sur-Oise,5
-Paris · Vexin and Seine Cliff Roads,France,https://curvescout.com/rides/paris-vexin-and-seine-cliff-roads.html,164,Mantes-la-Jolie fuel,Back to Mantes-la-Jolie,5
+Paris · Vexin and Seine Cliff Roads,France,https://curvescout.com/rides/paris-vexin-and-seine-cliff-roads.html,164,Mantes-la-Jolie (fuel),Back to Mantes-la-Jolie,5
 Perpignan day out · Royal Capetian Fortresses of Languedoc,France,https://curvescout.com/rides/city-perpignan-dayout.html,676,Perpignan,Perpignan,9
 Perpignan day ride · Château de Peyrepertuse,France,https://curvescout.com/rides/city-perpignan-afternoon.html,504,Perpignan,Perpignan,9
 Perpignan long day · Historic Fortified City of Carcassonne,France,https://curvescout.com/rides/city-perpignan-longday.html,1638,Perpignan,Perpignan,9
@@ -264,9 +264,9 @@ Saint-Jean-de-Bournay · Saint-Yan and Noirétable Loop,France,https://curvescou
 Seine Loops and Roche-Guyon,France,https://curvescout.com/rides/paris-le-de-france-escapes-seine-loops-and-roche-guyon.html,165,Fuel stop near Mitry-Mory,Back to Seine Loops,8
 Tignieu · Boën-sur-Lignon and La Ricamarie Loop,France,https://curvescout.com/rides/lyon-rh-ne-alpes-rides-vanoise-gateway-overnight.html,931,Fuel stop near Tignieu,Back to Tignieu,8
 Toulouse day out · Historic Fortified City of Carcassonne,France,https://curvescout.com/rides/city-toulouse-dayout.html,776,Toulouse,Toulouse,9
-Vallée de l’Eure Easy Scenic · short arc,France,https://curvescout.com/rides/paris-le-de-france-escapes-vall-e-de-l-eure-easy-scenic-arc.html,173,Fuel stop in Voisins-le-Bretonneux,Le Raincy,7
+Vallée de l’Eure Easy Scenic · short version,France,https://curvescout.com/rides/paris-le-de-france-escapes-vall-e-de-l-eure-easy-scenic-arc.html,173,Fuel stop in Voisins-le-Bretonneux,Le Raincy,7
 Vercors Balcony Roads,France,https://curvescout.com/rides/lyon-rh-ne-alpes-rides-vercors-balcony-roads.html,826,Fuel stop in Civrieux,Back to Civrieux,8
-Verdon Gorge Grand Day,France,https://curvescout.com/rides/verdon-gorge-grand-day.html,1117,Grasse fuel,Back to Grasse fuel,5
+Verdon Gorge Grand Day,France,https://curvescout.com/rides/verdon-gorge-grand-day.html,1117,Grasse (fuel),Back to Grasse (fuel),5
 Verdon Gorge Route from Riez,France,https://curvescout.com/rides/verdon-gorge-route.html,1270,Moustiers Sainte Marie,Aiguines,6
 Tahiti Coastal Circle Road from Papeete,French Polynesia,https://curvescout.com/rides/tahiti-coastal-circle-road.html,116,Papeete,Papeete,6
 Batumi day out · Nabada,Georgia,https://curvescout.com/rides/city-batumi-dayout.html,67,Batumi,Batumi,9
@@ -280,17 +280,17 @@ Baltic Bay and Lübeck Old Roads,Germany,https://curvescout.com/rides/hamburg-no
 Baltic Coast Scenic Road,Germany,https://curvescout.com/rides/baltic-coast-scenic-road.html,91,Lubeck,Stralsund,6
 Berchtesgaden day out · Abtsdorf III,Germany,https://curvescout.com/rides/city-berchtesgaden-dayout.html,669,Berchtesgaden,Berchtesgaden,9
 Berlin day ride · Palaces and Parks of Potsdam and Berlin,Germany,https://curvescout.com/rides/city-berlin-afternoon.html,83,Berlin,Berlin,9
-Berlin · Fläming Castles and Empty Roads,Germany,https://curvescout.com/rides/berlin-fl-ming-castles-and-empty-roads.html,175,Beelitz fuel gate,Back to Beelitz,5
-Berlin · Ruppiner Lakes and Rheinsberg Palace,Germany,https://curvescout.com/rides/berlin-ruppiner-lakes-and-rheinsberg-palace.html,99,Oranienburg fuel gate,Back to Oranienburg,5
+Berlin · Fläming Castles and Empty Roads,Germany,https://curvescout.com/rides/berlin-fl-ming-castles-and-empty-roads.html,175,Beelitz (fuel),Back to Beelitz,5
+Berlin · Ruppiner Lakes and Rheinsberg Palace,Germany,https://curvescout.com/rides/berlin-ruppiner-lakes-and-rheinsberg-palace.html,99,Oranienburg (fuel),Back to Oranienburg,5
 Berlin · Schorfheide and Werbellinsee,Germany,https://curvescout.com/rides/berlin-schorfheide-and-werbellinsee.html,89,Bernau fuel escape,Back to Bernau,5
-Berlin · Spreewald Forest and Canal Sweep,Germany,https://curvescout.com/rides/berlin-spreewald-forest-and-canal-sweep.html,70,Lübbenau fuel and food,Back to Lübbenau,5
+Berlin · Spreewald Forest and Canal Sweep,Germany,https://curvescout.com/rides/berlin-spreewald-forest-and-canal-sweep.html,70,Lübbenau fuel and (food stop),Back to Lübbenau,5
 Bernau bei Berlin · Beelitz and Mittenwalde Loop,Germany,https://curvescout.com/rides/berlin-motorcycle-escapes-m-ritz-national-park-long-day.html,79,Fuel stop near Bernau bei Berlin,Back to Bernau bei Berlin,8
 Bernau bei Berlin · Nauen and Trebbin Loop,Germany,https://curvescout.com/rides/berlin-motorcycle-escapes-spreewald-canals-and-forest-roads.html,83,Fuel stop near Bernau bei Berlin,Back to Bernau bei Berlin,8
 Bertha Benz Memorial Route from Mannheim,Germany,https://curvescout.com/rides/bertha-benz-memorial-route.html,351,Mannheim,Pforzheim,5
 Black Forest High Road,Germany,https://curvescout.com/rides/black-forest-high-road.html,1028,Baden Baden,Freudenstadt,5
 Black Forest Panorama Route B500 South from Freudenstadt,Germany,https://curvescout.com/rides/black-forest-panorama-route-b500-south.html,1265,Freudenstadt,Waldshut,5
 Celle Half-Timbered and Aller Roads,Germany,https://curvescout.com/rides/hannover-lower-saxony-escapes-celle-half-timbered-and-aller-roads.html,76,Hannover north-east edge,Back to Hannover,7
-Chiemgau Alpine Edges,Germany,https://curvescout.com/rides/chiemgau-alpine-edges.html,728,Rosenheim fuel,Back to Rosenheim fuel,5
+Chiemgau Alpine Backroads,Germany,https://curvescout.com/rides/chiemgau-alpine-edges.html,728,Rosenheim (fuel),Back to Rosenheim (fuel),5
 Cologne day out · Kottenforst Süd | Wattendorfer Allee 1,Germany,https://curvescout.com/rides/city-cologne-dayout.html,204,Cologne,Cologne,9
 Cologne day ride · Kottenforst Nord | Am Weißen Stein 2,Germany,https://curvescout.com/rides/city-cologne-afternoon.html,159,Cologne,Cologne,9
 Deister Ridge and Weserbergland Sweep,Germany,https://curvescout.com/rides/hannover-lower-saxony-escapes-deister-ridge-and-weserbergland-sweep.html,203,Hannover west edge,Back to Hannover,7
@@ -304,7 +304,7 @@ Elbe Dikes and Altes Land Sweep,Germany,https://curvescout.com/rides/hamburg-nor
 Elm Lappwald and Half-Timbered Villages,Germany,https://curvescout.com/rides/hannover-lower-saxony-escapes-elm-lappwald-and-half-timbered-villages.html,181,Hannover east edge,Back to Hannover,7
 Elm Lappwald and Half-Timbered Villages + Harz Edge and Okertal Long Day,Germany,https://curvescout.com/rides/hannover-lower-saxony-escapes-elm-lappwald-and-half-timbered-villages-an.html,729,Hannover east edge,Back to Hannover,14
 Extertal and Lippe Hill Roads,Germany,https://curvescout.com/rides/hannover-lower-saxony-escapes-extertal-and-lippe-hill-roads.html,276,Hannover west escape,Back to Hannover,7
-Fischland-Darß Coast Ride,Germany,https://curvescout.com/rides/fischland-dar-coast-ride.html,23,Ribnitz-Damgarten fuel,Back to Ribnitz-Damgarten,5
+Fischland-Darß Coast Ride,Germany,https://curvescout.com/rides/fischland-dar-coast-ride.html,23,Ribnitz-Damgarten (fuel),Back to Ribnitz-Damgarten,5
 Fläming Skate Villages and Forest,Germany,https://curvescout.com/rides/berlin-motorcycle-escapes-fl-ming-skate-villages-and-forest.html,130,Fuel stop near Storkow,Back to Fläming Skate,8
 Frankfurt afternoon · Fortlet Lochmühle,Germany,https://curvescout.com/rides/city-frankfurt-afternoon.html,486,Frankfurt,Frankfurt,9
 Frankfurt day out · Watchtowers WP 3/20 to 3/22,Germany,https://curvescout.com/rides/city-frankfurt-dayout.html,405,Frankfurt,Frankfurt,9
@@ -312,7 +312,7 @@ Garmisch-Partenkirchen afternoon · Neuschwanstein Castle,Germany,https://curves
 Garmisch-Partenkirchen day out · Water Management System of Augsburg,Germany,https://curvescout.com/rides/city-garmisch-partenkirchen-dayout.html,709,Garmisch-Partenkirchen,Garmisch-Partenkirchen,9
 Garmisch-Partenkirchen long day · Water Management System of Augsburg,Germany,https://curvescout.com/rides/city-garmisch-partenkirchen-longday.html,874,Garmisch-Partenkirchen,Garmisch-Partenkirchen,9
 German Alpine Road,Germany,https://curvescout.com/rides/german-alpine-road.html,1178,Lindau,Berchtesgaden,8
-German Alpine Road East · short arc,Germany,https://curvescout.com/rides/munich-bavarian-alps-german-alpine-road-east-arc.html,698,Fuel stop near Moosinning,Scenic stretch near Ebersberg,7
+German Alpine Road East · short version,Germany,https://curvescout.com/rides/munich-bavarian-alps-german-alpine-road-east-arc.html,698,Fuel stop near Moosinning,Scenic stretch near Ebersberg,7
 German Alpine Road starting at Lindau,Germany,https://curvescout.com/rides/road-german-alpine-road.html,884,Lindau,Lindau,9
 German Alpine Road · part 1,Germany,https://curvescout.com/rides/road-german-alpine-road-part-1.html,918,Lindau,Bad Tolz,4
 German Alpine Road: Lindau to Garmisch Partenkirchen,Germany,https://curvescout.com/rides/german-alpine-road-lindau-garmisch-partenkirchen.html,1178,Lindau,Garmisch Partenkirchen,4
@@ -323,18 +323,18 @@ German Timber Frame Road Central Section from Stade,Germany,https://curvescout.c
 Großbeeren · Waldsieversdorf and Oranienburg Loop,Germany,https://curvescout.com/rides/berlin-motorcycle-escapes-saxon-switzerland-overnight.html,76,Fuel stop in Großbeeren,Back to Großbeeren,8
 Hamburg day out · Zone 1: Burgkloster - Aegidienstrasse,Germany,https://curvescout.com/rides/city-hamburg-dayout.html,58,Hamburg,Hamburg,9
 Hamburg · Altes Land and Elbe Orchard Ride,Germany,https://curvescout.com/rides/hamburg-altes-land-and-elbe-orchard-ride.html,109,Finkenwerder ferry feel,Back to Finkenwerder,5
-Hamburg · Harz Long Day Doorway,Germany,https://curvescout.com/rides/hamburg-harz-long-day-doorway.html,769,Uelzen fuel gate,Back to Uelzen,6
+Hamburg · Harz Long Day,Germany,https://curvescout.com/rides/hamburg-harz-long-day-doorway.html,769,Uelzen (fuel),Back to Uelzen,6
 Hamburg · Holstein Switzerland Lakes Sweep,Germany,https://curvescout.com/rides/hamburg-holstein-switzerland-lakes-sweep.html,68,Segeberg fuel and exit,Back to Segeberg,5
 Hamburg · Lauenburg Elbe Banks and Lüneburg Return,Germany,https://curvescout.com/rides/hamburg-lauenburg-elbufer-lueneburg.html,177,Hamburg,Hamburg,6
-Hamburg · Lüneburg Heath Early Flow,Germany,https://curvescout.com/rides/hamburg-l-neburg-heath-early-flow.html,128,Buchholz fuel gate,Back to Buchholz,5
-Hamburg · Lüneburg Heath Flow,Germany,https://curvescout.com/rides/hamburg-l-neburg-heath-flow.html,139,Buchholz fuel gate,Back to Buchholz,5
-Hamburg · North Sea Dikes and Eiderstedt Air,Germany,https://curvescout.com/rides/hamburg-north-sea-dikes-and-eiderstedt-air.html,40,Itzehoe fuel gate,Back to Itzehoe,5
+Hamburg · Lüneburg Heath Early Flow,Germany,https://curvescout.com/rides/hamburg-l-neburg-heath-early-flow.html,128,Buchholz (fuel),Back to Buchholz,5
+Hamburg · Lüneburg Heath Flow,Germany,https://curvescout.com/rides/hamburg-l-neburg-heath-flow.html,139,Buchholz (fuel),Back to Buchholz,5
+Hamburg · North Sea Dikes and Eiderstedt Air,Germany,https://curvescout.com/rides/hamburg-north-sea-dikes-and-eiderstedt-air.html,40,Itzehoe (fuel),Back to Itzehoe,5
 "Hamburg · Northern Heath, Aller Valley and Celle",Germany,https://curvescout.com/rides/hamburg-northern-heath-allertal-celle.html,169,Hamburg south gate,Back to Hamburg,7
 Hamburg · Schaalsee Borderland and Ratzeburg Lakes,Germany,https://curvescout.com/rides/hamburg-schaalsee-borderland-and-ratzeburg-lakes.html,57,Mölln lake town,back to Mölln lake town,5
 Hamburg · Schlei Fjord and Angeln Loop,Germany,https://curvescout.com/rides/hamburg-schlei-fjord-and-angeln-loop.html,44,Neumünster fuel escape,Back to Neumünster,5
 Hamburg · Travemünde Bay and Old Holstein Roads,Germany,https://curvescout.com/rides/hamburg-travemuende-bay-old-roads.html,58,Hamburg north-east edge,Back to Hamburg,7
 Hamburg · Wendland and Elbe Forest Sweep,Germany,https://curvescout.com/rides/hamburg-wendland-and-elbe-forest-sweep.html,96,Lauenburg Elbe gate,Back to Lauenburg,5
-Hamburg · Weserbergland Proper Day,Germany,https://curvescout.com/rides/hamburg-weserbergland-proper-day.html,280,Bremen fuel gate,Back to Bremen,5
+Hamburg · Weserbergland Proper Day,Germany,https://curvescout.com/rides/hamburg-weserbergland-proper-day.html,280,Bremen (fuel),Back to Bremen,5
 "Hamburg · Wümme, Teufelsmoor and Artists’ Villages",Germany,https://curvescout.com/rides/hamburg-wuemme-teufelsmoor-loop.html,110,Hamburg west edge,Back to Hamburg west edge,7
 Hannover afternoon · Fagus Factory in Alfeld,Germany,https://curvescout.com/rides/city-hannover-afternoon.html,142,Hannover,Hannover,9
 Hannover long day · Mines of Rammelsberg,Germany,https://curvescout.com/rides/city-hannover-longday.html,559,Hannover,Hannover,9
@@ -353,9 +353,9 @@ Kiel afternoon · Offshore Work,Germany,https://curvescout.com/rides/city-kiel-a
 Kiel day out · Kovirke Area 7,Germany,https://curvescout.com/rides/city-kiel-dayout.html,41,Kiel,Kiel,9
 Kiel long day · Zone 2: Petrikirche - Dom zu Lübeck,Germany,https://curvescout.com/rides/city-kiel-longday.html,63,Kiel,Kiel,9
 Kiel · Baltic Quiet Villages Loop,Germany,https://curvescout.com/rides/kiel-baltic-quiet-villages-loop.html,91,Schönkirchen exit,Back to Schönkirchen exit,5
-Kiel · Canal Roads and Rendsburg Steel Loop,Germany,https://curvescout.com/rides/kiel-north-ostsee-kanal-rendsburg-loop.html,45,Nortorf fuel gate,Back to Nortorf,5
+Kiel · Canal Roads and Rendsburg Steel Loop,Germany,https://curvescout.com/rides/kiel-north-ostsee-kanal-rendsburg-loop.html,45,Nortorf (fuel),Back to Nortorf,5
 "Kiel · Eutin, Lübeck Bay and Old Roads",Germany,https://curvescout.com/rides/kiel-eutin-luebeck-bay-old-road.html,63,Kiel,Kiel,4
-Kiel · Fehmarn and Baltic Coast Long Day,Germany,https://curvescout.com/rides/kiel-fehmarn-baltic-long-day.html,45,Lütjenburg fuel gate,Back to Lütjenburg,6
+Kiel · Fehmarn and Baltic Coast Long Day,Germany,https://curvescout.com/rides/kiel-fehmarn-baltic-long-day.html,45,Lütjenburg (fuel),Back to Lütjenburg,6
 "Kiel · Fjord, Laboe and Hohwacht Lakes Loop",Germany,https://curvescout.com/rides/kiel-fjord-laboe-hohwacht-lakes-loop.html,52,Laboe memorial view,Back to Laboe,6
 "Kiel · Malente, Bungsberg and Eutin Hills",Germany,https://curvescout.com/rides/kiel-malente-bungsberg-eutin-hills.html,168,Plön lake gate,back to Plön lake,5
 Kiel · Plön and Preetz Morning Lakes,Germany,https://curvescout.com/rides/kiel-plon-preetz-morning-lakes.html,70,Preetz old town,Back to Preetz old town,4
@@ -364,7 +364,7 @@ Kiel · Plön and Preetz Morning Lakes,Germany,https://curvescout.com/rides/kiel
 "Kiel · Schlei, Kappeln and Eckernförde Arc",Germany,https://curvescout.com/rides/kiel-schlei-kappeln-eckernfoerde-arc.html,36,Kiel west exit,Back to Kiel west exit,7
 Kiel · Selent Lake and Hohwacht Short Day,Germany,https://curvescout.com/rides/kiel-selent-lake-hohwacht-short-day.html,72,Selent lake shore,back to Selent lake shore,5
 Kochelsee · Walchensee · Jachenau,Germany,https://curvescout.com/rides/kochelsee-walchensee-jachenau.html,848,Kochelsee lakeside,Back to Kochelsee,5
-Kremmen · Schlieben and Słubice Loop · short arc,Germany,https://curvescout.com/rides/berlin-motorcycle-escapes-barnim-forest-and-werbellinsee-arc.html,138,Fuel stop near Kremmen,Food stop near Ziesar,6
+Kremmen · Schlieben and Słubice Loop · short version,Germany,https://curvescout.com/rides/berlin-motorcycle-escapes-barnim-forest-and-werbellinsee-arc.html,138,Fuel stop near Kremmen,Food stop near Ziesar,6
 Kyffhäuser Hairpin Expedition,Germany,https://curvescout.com/rides/hannover-lower-saxony-escapes-kyffh-user-hairpin-expedition.html,789,Hannover south-east gate,Back to Hannover,7
 Kühlung Hills and Baltic Balcony,Germany,https://curvescout.com/rides/k-hlung-hills-and-baltic-balcony.html,80,Bad Doberan minster,back to Bad Doberan minster,5
 Lehnin Abbey and Zauche Roads,Germany,https://curvescout.com/rides/berlin-motorcycle-escapes-lehnin-abbey-and-zauche-roads.html,82,Fuel stop in Werneuchen,Back to Lehnin Abbey,8
@@ -376,7 +376,7 @@ Munich afternoon · Water Management System of Augsburg,Germany,https://curvesco
 Munich day out · Water Management System of Augsburg,Germany,https://curvescout.com/rides/city-munich-dayout.html,602,Munich,Munich,9
 Märkische Schweiz Lakes and Forests,Germany,https://curvescout.com/rides/m-rkische-schweiz-lakes-and-forests.html,96,Strausberg lakes edge,Back to Strausberg,6
 Münden Three Rivers Long Day,Germany,https://curvescout.com/rides/hannover-lower-saxony-escapes-m-nden-three-rivers-long-day.html,345,Hannover south edge,Back to Hannover,7
-Nauen · Lübbenau and Neulewin Loop · short arc,Germany,https://curvescout.com/rides/berlin-motorcycle-escapes-scharm-tzelsee-water-loop-arc.html,124,Fuel stop near Nauen,Konradshöhe,7
+Nauen · Lübbenau and Neulewin Loop · short version,Germany,https://curvescout.com/rides/berlin-motorcycle-escapes-scharm-tzelsee-water-loop-arc.html,124,Fuel stop near Nauen,Konradshöhe,7
 North Sea Dikes and St. Peter-Ording Long Day,Germany,https://curvescout.com/rides/hamburg-north-german-escapes-north-sea-dikes-and-st-peter-ording-long-day.html,34,Hamburg north-west edge,Back to Hamburg,7
 Oker Valley and Clausthal Mountain Roads,Germany,https://curvescout.com/rides/hannover-lower-saxony-escapes-oker-valley-and-clausthal-mountain-roads.html,575,Hannover south-east edge,Back to Hannover,7
 Porta Westfalica and Schaumburg Ridge,Germany,https://curvescout.com/rides/hannover-lower-saxony-escapes-porta-westfalica-and-schaumburg-ridge.html,201,Hannover west gate,Back to Hannover,7
@@ -384,14 +384,14 @@ Potsdam Havel and Havelland,Germany,https://curvescout.com/rides/berlin-motorcyc
 Rhine Romantic Route,Germany,https://curvescout.com/rides/rhine-romantic-route.html,113,Koblenz,Rudesheim,6
 Rottach-Egern · Johanniskirchen and Donauwörth Loop,Germany,https://curvescout.com/rides/munich-bavarian-alps-allg-u-high-roads.html,838,Fuel stop near Rottach-Egern,Back to Rottach-Egern,8
 Rugen Island Scenic Loop from Stralsund,Germany,https://curvescout.com/rides/rugen-island-scenic-loop.html,68,Stralsund,Bergen auf Rugen,6
-Ruppiner Seen and Rheinsberg Castle,Germany,https://curvescout.com/rides/ruppiner-seen-and-rheinsberg-castle.html,104,Oranienburg exit fuel,back to Oranienburg exit fuel,6
+Ruppiner Seen and Rheinsberg Castle,Germany,https://curvescout.com/rides/ruppiner-seen-and-rheinsberg-castle.html,104,Oranienburg (fuel on the way out),back to Oranienburg (fuel on the way out),6
 Saxon Wine Route,Germany,https://curvescout.com/rides/saxon-wine-route.html,208,Pirna,Diesbar Seusslitz,5
 Schaalsee and Ratzeburg Lakes,Germany,https://curvescout.com/rides/hamburg-north-german-escapes-schaalsee-and-ratzeburg-lakes.html,56,Hamburg east gate,Back to Hamburg east gate,7
 Schaumburg and Steinhude Easy Scenic,Germany,https://curvescout.com/rides/hannover-lower-saxony-escapes-schaumburg-and-steinhude-easy-scenic.html,94,Hannover north-west edge,Back to Hannover,7
 Schwerin Lakes and Manor Roads,Germany,https://curvescout.com/rides/schwerin-lakes-and-manor-roads.html,67,Schwerin castle lakefront,Schwerin castle lakefront,7
 Solling Forest and Weser Quiet Roads,Germany,https://curvescout.com/rides/hannover-lower-saxony-escapes-solling-forest-and-weser-quiet-roads.html,378,Hannover south-west gate,Back to Hannover,7
-Spreenhagen · Breddin and Golzow Loop · short arc,Germany,https://curvescout.com/rides/berlin-motorcycle-escapes-lusatia-lakes-and-tagebau-views-arc.html,78,Fuel stop in Spreenhagen,Near Buch,7
-Spreewald Canals and Forest Sweep,Germany,https://curvescout.com/rides/spreewald-canals-and-forest-sweep.html,108,Königs Wusterhausen fuel,Back to Königs,6
+Spreenhagen · Breddin and Golzow Loop · short version,Germany,https://curvescout.com/rides/berlin-motorcycle-escapes-lusatia-lakes-and-tagebau-views-arc.html,78,Fuel stop in Spreenhagen,Near Buch,7
+Spreewald Canals and Forest Sweep,Germany,https://curvescout.com/rides/spreewald-canals-and-forest-sweep.html,108,Königs Wusterhausen (fuel),Back to Königs,6
 Starnberg · Halfing and Au in der Hallertau Loop,Germany,https://curvescout.com/rides/munich-bavarian-alps-grossglockner-gateway-overnight.html,685,Fuel stop near Starnberg,Back to Starnberg,8
 Steinhuder Meer and Rehburg Hills,Germany,https://curvescout.com/rides/hannover-lower-saxony-escapes-steinhuder-meer-and-rehburg-hills.html,95,Hannover north-west edge,back to Hannover north-west edge,7
 Stuttgart day out · Hochenacker Pond,Germany,https://curvescout.com/rides/city-stuttgart-dayout.html,524,Stuttgart,Stuttgart,9
@@ -402,7 +402,7 @@ Trier day out · Völklingen Ironworks,Germany,https://curvescout.com/rides/city
 Weserbergland Long Sweep from Hamburg,Germany,https://curvescout.com/rides/hamburg-north-german-escapes-weserbergland-long-sweep-from-hamburg.html,193,Hamburg south-west edge,Back to Hamburg,7
 Wingst Forest and Elbe Ferry Loop,Germany,https://curvescout.com/rides/hamburg-north-german-escapes-wingst-forest-and-elbe-ferry-loop.html,171,Hamburg,Hamburg,6
 Athens day out · Archaeological Site of Mycenae,Greece,https://curvescout.com/rides/city-athens-dayout.html,393,Athens,Athens,9
-Athens · Delphi and Parnassus Road,Greece,https://curvescout.com/rides/athens-delphi-and-parnassus-road.html,1744,Thebes fuel,Back to Thebes fuel,5
+Athens · Delphi and Parnassus Road,Greece,https://curvescout.com/rides/athens-delphi-and-parnassus-road.html,1744,Thebes (fuel),Back to Thebes (fuel),5
 Greece Mani Peninsula Route,Greece,https://curvescout.com/rides/greece-mani-peninsula-route.html,450,Kalamata,Cape Tainaron,5
 Greece Meteora and Pindus Route,Greece,https://curvescout.com/rides/greece-meteora-and-pindus-route.html,1705,Kalambaka,Ioannina,5
 Greece Zagori Villages Loop from Ioánnina,Greece,https://curvescout.com/rides/greece-zagori-villages-loop.html,1119,Ioannina,Ioannina,6
@@ -465,17 +465,17 @@ Aosta day out · Ivrea,Italy,https://curvescout.com/rides/city-aosta-dayout.html
 Bari day out · Museo Storico,Italy,https://curvescout.com/rides/city-bari-dayout.html,422,Bari,Bari,9
 Bologna day ride · Cathedral,Italy,https://curvescout.com/rides/city-bologna-afternoon.html,452,Bologna,Bologna,9
 Bolzano long day · Dolomiti Settentrionali Cadorine,Italy,https://curvescout.com/rides/city-bolzano-longday.html,1983,Bolzano,Bolzano,9
-Bormio · Stelvio and Gavia Serious Pass Day,Italy,https://curvescout.com/rides/milan-stelvio-and-gavia-serious-pass-day.html,2757,Bormio overnight base,Back to Bormio,6
+Bormio · Stelvio and Gavia High Pass Day,Italy,https://curvescout.com/rides/milan-stelvio-and-gavia-serious-pass-day.html,2757,Bormio (overnight stop),Back to Bormio,6
 Cagliari day out · Su Nuraxi di Barumini,Italy,https://curvescout.com/rides/city-cagliari-dayout.html,581,Cagliari,Cagliari,9
 Castelli Romani Dawn Loop · part 1,Italy,https://curvescout.com/rides/rome-central-italy-castelli-romani-dawn-loop-part-1.html,355,Fuel stop in Fiumicino-Isola Sacra,Photo stop near Forano,5
-Castelli Romani Dawn Loop · short arc,Italy,https://curvescout.com/rides/rome-central-italy-castelli-romani-dawn-loop-arc.html,346,Fuel stop in Fiumicino-Isola Sacra,Food stop near Cisterna di Latina,7
+Castelli Romani Dawn Loop · short version,Italy,https://curvescout.com/rides/rome-central-italy-castelli-romani-dawn-loop-arc.html,346,Fuel stop in Fiumicino-Isola Sacra,Food stop near Cisterna di Latina,7
 Catania day out · Palazzolo Acreide,Italy,https://curvescout.com/rides/city-catania-dayout.html,614,Catania,Catania,9
 Catania day ride · Necropolis of Pantalica,Italy,https://curvescout.com/rides/city-catania-afternoon.html,1732,Catania,Catania,9
 Catania long day · Late Baroque Towns of the Val di Noto,Italy,https://curvescout.com/rides/city-catania-longday.html,898,Catania,Catania,9
 Chiantigiana Wine Road (73 km),Italy,https://curvescout.com/rides/chiantigiana-wine-road.html,572,Florence,Siena,5
-Col de Turini Morning Attack,Italy,https://curvescout.com/rides/nice-c-te-d-azur-col-de-turini-morning-attack.html,1565,Fuel stop near Olivetta San Michele,Back to Col de,8
+Col de Turini Morning Ride,Italy,https://curvescout.com/rides/nice-c-te-d-azur-col-de-turini-morning-attack.html,1565,Fuel stop near Olivetta San Michele,Back to Col de,8
 Como day out · Sacro Monte della SS.Trinità,Italy,https://curvescout.com/rides/city-como-dayout.html,455,Como,Como,9
-Dolomites Sella Ronda Overnight Scout · part 2,Italy,https://curvescout.com/rides/dolomites-sella-ronda-overnight-scout-part-2.html,2425,Campolongo Pass,Back to Chur,4
+Dolomites Sella Ronda Overnight · part 2,Italy,https://curvescout.com/rides/dolomites-sella-ronda-overnight-scout-part-2.html,2425,Campolongo Pass,Back to Chur,4
 "Dolomites · Giau, Falzarego and Cortina High Road",Italy,https://curvescout.com/rides/dolomites-giau-falzarego-and-cortina-high-road.html,2236,Passo Giau,Back to Passo Giau,5
 Dolomites · Sella Ronda Pass Circuit,Italy,https://curvescout.com/rides/dolomites-sella-ronda-pass-circuit.html,2240,Gardena Pass,back to Gardena Pass,6
 Florence afternoon · Villa de Cafaggiolo,Italy,https://curvescout.com/rides/city-florence-afternoon.html,423,Florence,Florence,9
@@ -489,7 +489,7 @@ Lake Garda Western Shore and Strada della Forra (48 km),Italy,https://curvescout
 Liguria Coastal Road,Italy,https://curvescout.com/rides/liguria-coastal-road.html,497,La Spezia,Genoa,5
 Milan long day · Mercurago,Italy,https://curvescout.com/rides/city-milan-longday.html,386,Milan,Milan,9
 Milan · Lake Como and Ghisallo Ridge,Italy,https://curvescout.com/rides/milan-lake-como-and-ghisallo-ridge.html,786,Como lake gate,Back to Como lake gate,4
-Milan · Ligurian Apennines and Portofino,Italy,https://curvescout.com/rides/milan-ligurian-apennines-and-portofino.html,1228,Pavia fuel gate,Back to Pavia,5
+Milan · Ligurian Apennines and Portofino,Italy,https://curvescout.com/rides/milan-ligurian-apennines-and-portofino.html,1228,Pavia (fuel),Back to Pavia,5
 Mille Miglia Historic Route Core,Italy,https://curvescout.com/rides/mille-miglia-historic-route-core.html,511,Brescia,Brescia,9
 Mille Miglia Historic Route Core: Brescia to Rome,Italy,https://curvescout.com/rides/mille-miglia-historic-route-core-brescia-rome.html,674,Brescia,Rome,5
 Motta Visconti · Soresina and Valmadrera-Caserta Loop,Italy,https://curvescout.com/rides/milan-northern-italy-ticino-lakes-and-passes.html,350,Fuel stop near Motta Visconti,Back to Motta Visconti,8
@@ -499,8 +499,8 @@ Perugia day out · Teatro Nuovo Gian Carlo Menotti,Italy,https://curvescout.com/
 Pisa day out · Villa La Magia,Italy,https://curvescout.com/rides/city-pisa-dayout.html,251,Pisa,Pisa,9
 Rome day out · Monte Raschio,Italy,https://curvescout.com/rides/city-rome-dayout.html,408,Rome,Rome,9
 Rome day ride · Villa d'Este,Italy,https://curvescout.com/rides/city-rome-afternoon.html,367,Rome,Rome,9
-Rome · Abruzzo Gran Sasso High Road,Italy,https://curvescout.com/rides/rome-abruzzo-gran-sasso-high-road.html,2093,L’Aquila fuel gate,Back to L’Aquila,5
-Rome · Tuscany Val d’Orcia Sweep,Italy,https://curvescout.com/rides/rome-tuscany-val-d-orcia-sweep.html,536,Orvieto coffee gate,Back to Orvieto,5
+Rome · Abruzzo Gran Sasso High Road,Italy,https://curvescout.com/rides/rome-abruzzo-gran-sasso-high-road.html,2093,L’Aquila (fuel),Back to L’Aquila,5
+Rome · Tuscany Val d’Orcia Sweep,Italy,https://curvescout.com/rides/rome-tuscany-val-d-orcia-sweep.html,536,Orvieto (coffee),Back to Orvieto,5
 SS125 Orientale Sarda,Italy,https://curvescout.com/rides/core-ss125-orientale-sarda.html,996,Cagliari,Olbia,5
 Sardinia SS125 Orientale Sarda,Italy,https://curvescout.com/rides/sardinia-ss125-orientale-sarda.html,1028,Olbia,Tortoli,6
 Sella Ronda Road Loop from Canazei,Italy,https://curvescout.com/rides/sella-ronda-road-loop.html,2240,Canazei,Canazei,9
@@ -529,18 +529,18 @@ Hakone Skyline and Fuji Lakes,Japan,https://curvescout.com/rides/hakone-skyline-
 Hakone Turnpike and Skyline,Japan,https://curvescout.com/rides/hakone-turnpike-and-skyline.html,886,Odawara,Hakone,4
 Hakone day out · Oshino Hakkai,Japan,https://curvescout.com/rides/city-hakone-dayout.html,1154,Hakone,Hakone,9
 Hiroshima day out · Iwami Ginzan Kaidô Yunotsu-Okidomaridô,Japan,https://curvescout.com/rides/city-hiroshima-dayout.html,435,Hiroshima,Hiroshima,9
-Honchō · Hadano and Nagatoro Loop · short arc,Japan,https://curvescout.com/rides/tokyo-kanto-rides-okutama-and-chichibu-forest-roads-arc.html,474,Sano,Scenic stretch near Kisarazu,6
+Honchō · Hadano and Nagatoro Loop · short version,Japan,https://curvescout.com/rides/tokyo-kanto-rides-okutama-and-chichibu-forest-roads-arc.html,474,Sano,Scenic stretch near Kisarazu,6
 Honchō · Ōtsuki and Ōiso Loop,Japan,https://curvescout.com/rides/tokyo-kanto-rides-bandai-azuma-skyline-weekend.html,1350,Fuel stop near Honchō,Back to Honchō,8
 Izu Skyline and West Coast,Japan,https://curvescout.com/rides/core-izu-skyline-and-west-coast.html,468,Tokyo,Dogashima,5
 Japan Irohazaka Roads (47 km),Japan,https://curvescout.com/rides/japan-irohazaka-roads.html,1369,Nikko,Lake Chuzenji,4
 Kanazawa afternoon · Ogimachi Village 2,Japan,https://curvescout.com/rides/city-kanazawa-afternoon.html,655,Kanazawa,Kanazawa,9
-Kimitsu · Annaka and Enzan Loop · short arc,Japan,https://curvescout.com/rides/tokyo-kanto-rides-tomiura-to-nojimazaki-cape-loop-arc.html,1605,Fuel stop near Kimitsu,Photo stop near Enzan,6
+Kimitsu · Annaka and Enzan Loop · short version,Japan,https://curvescout.com/rides/tokyo-kanto-rides-tomiura-to-nojimazaki-cape-loop-arc.html,1605,Fuel stop near Kimitsu,Photo stop near Enzan,6
 Kyoto day out · Tôshôdai-ji,Japan,https://curvescout.com/rides/city-kyoto-dayout.html,117,Kyoto,Kyoto,9
 Kyoto long day · Komoyamazuka Kofun,Japan,https://curvescout.com/rides/city-kyoto-longday.html,89,Kyoto,Kyoto,9
 Kyoto · Arashiyama to Miyama Thatched Village,Japan,https://curvescout.com/rides/kyoto-arashiyama-to-miyama-thatched-village.html,421,Arashiyama gate,back to Arashiyama,5
-Machida · Ishige and Kukichūō Loop · short arc,Japan,https://curvescout.com/rides/tokyo-kanto-rides-gunma-three-mountain-day-arc.html,128,Fuel stop near Machida,Near Tokyo,7
-Machida · Ōami and Satte Loop · short arc,Japan,https://curvescout.com/rides/tokyo-kanto-rides-mount-haruna-and-ikaho-onsen-arc.html,140,Fuel stop near Machida,Food stop near Kisarazu,7
-Matsudo · Uenohara and Zushi Loop · short arc,Japan,https://curvescout.com/rides/tokyo-kanto-rides-shosenkyo-gorge-and-lake-kawaguchi-arc.html,450,Food stop near Kurihashi,Back to Kurihashi,7
+Machida · Ishige and Kukichūō Loop · short version,Japan,https://curvescout.com/rides/tokyo-kanto-rides-gunma-three-mountain-day-arc.html,128,Fuel stop near Machida,Near Tokyo,7
+Machida · Ōami and Satte Loop · short version,Japan,https://curvescout.com/rides/tokyo-kanto-rides-mount-haruna-and-ikaho-onsen-arc.html,140,Fuel stop near Machida,Food stop near Kisarazu,7
+Matsudo · Uenohara and Zushi Loop · short version,Japan,https://curvescout.com/rides/tokyo-kanto-rides-shosenkyo-gorge-and-lake-kawaguchi-arc.html,450,Food stop near Kurihashi,Back to Kurihashi,7
 Nagano day out · Takayama-sha Sericulture School,Japan,https://curvescout.com/rides/city-nagano-dayout.html,1186,Nagano,Nagano,9
 Nagoya day out · Kiyomizu-dera,Japan,https://curvescout.com/rides/city-nagoya-dayout.html,699,Nagoya,Nagoya,9
 Naha day ride · Nakijin-jô site,Japan,https://curvescout.com/rides/city-naha-afternoon.html,145,Naha,Naha,9
@@ -549,22 +549,22 @@ Noto Peninsula Coastal Loop,Japan,https://curvescout.com/rides/core-noto-peninsu
 Okutama and Chichibu Mountain Loop,Japan,https://curvescout.com/rides/okutama-and-chichibu-mountain-loop.html,795,Ome exit roads,Back to Ome exit roads,6
 Osaka afternoon · Itasuke Kofun,Japan,https://curvescout.com/rides/city-osaka-afternoon.html,22,Osaka,Osaka,9
 Osaka day out · Historic Monuments of Ancient Nara,Japan,https://curvescout.com/rides/city-osaka-dayout.html,493,Osaka,Osaka,9
-Osaka · Koyasan Mountain Road,Japan,https://curvescout.com/rides/osaka-koyasan-mountain-road.html,846,Hashimoto fuel,Back to Hashimoto fuel,5
+Osaka · Koyasan Mountain Road,Japan,https://curvescout.com/rides/osaka-koyasan-mountain-road.html,846,Hashimoto (fuel),Back to Hashimoto (fuel),5
 Sakado · Tateyama and Narutō Loop,Japan,https://curvescout.com/rides/tokyo-kanto-rides-ashinoko-skyline-short-attack.html,1539,Fuel stop near Sakado,Back to Sakado,8
 Sapporo day out · Kitakogane Site,Japan,https://curvescout.com/rides/city-sapporo-dayout.html,527,Sapporo,Sapporo,9
 Sapporo long day · Ofune Site,Japan,https://curvescout.com/rides/city-sapporo-longday.html,739,Sapporo,Sapporo,9
 Shiretoko Peninsula and Pass,Japan,https://curvescout.com/rides/core-shiretoko-peninsula-and-pass.html,738,Abashiri,Nemuro Strait,5
 Tokyo · Chichibu Green Line and Hanno Hills,Japan,https://curvescout.com/rides/tokyo-chichibu-green-line.html,866,Tokyo north-west edge,Back to Tokyo,6
-Tokyo · Hakone Turnpike and Fuji Lakes,Japan,https://curvescout.com/rides/tokyo-hakone-turnpike-and-fuji-lakes.html,1122,Odawara fuel gate,Back to Odawara,5
+Tokyo · Hakone Turnpike and Fuji Lakes,Japan,https://curvescout.com/rides/tokyo-hakone-turnpike-and-fuji-lakes.html,1122,Odawara (fuel),Back to Odawara,5
 Tokyo · Hakone Turnpike and Lake Ashi Short Loop,Japan,https://curvescout.com/rides/tokyo-hakone-ashi-short-loop.html,958,Tokyo south-west exit,Back to Tokyo,6
 Tokyo · Izu Skyline and Ocean Return,Japan,https://curvescout.com/rides/tokyo-izu-skyline-and-ocean-return.html,595,Atami fuel and coast gate,back to Atami fuel and,5
 Tokyo · Miura Peninsula Coastal Morning,Japan,https://curvescout.com/rides/tokyo-miura-peninsula-coastal-loop.html,85,Tokyo bay exit,Back to Tokyo bay exit,6
-Tokyo · Nikko Irohazaka and Lake Chuzenji,Japan,https://curvescout.com/rides/tokyo-nikko-irohazaka-and-lake-chuzenji.html,1297,Utsunomiya fuel gate,Back to Utsunomiya,5
+Tokyo · Nikko Irohazaka and Lake Chuzenji,Japan,https://curvescout.com/rides/tokyo-nikko-irohazaka-and-lake-chuzenji.html,1297,Utsunomiya (fuel),Back to Utsunomiya,5
 Tokyo · Okutama Lake and Forest Road Day,Japan,https://curvescout.com/rides/tokyo-okutama-lake-forest-day.html,1146,Tokyo west exit,Back to Tokyo west exit,6
-Tokyo · Okutama and Chichibu Mountain Loop,Japan,https://curvescout.com/rides/tokyo-okutama-and-chichibu-mountain-loop.html,535,Hachioji fuel gate,Back to Hachioji,5
+Tokyo · Okutama and Chichibu Mountain Loop,Japan,https://curvescout.com/rides/tokyo-okutama-and-chichibu-mountain-loop.html,535,Hachioji (fuel),Back to Hachioji,5
 Yashio · Itsukaichi and Fujisawa Loop,Japan,https://curvescout.com/rides/tokyo-kanto-rides-izu-skyline-and-jogasaki-coast.html,340,Fuel stop near Yashio,Back to Yashio,8
 Yokosuka · Yoshii and Kashima-shi Loop,Japan,https://curvescout.com/rides/tokyo-kanto-rides-boso-peninsula-pacific-sweep.html,935,Fuel stop near Yokosuka,Back to Boso,8
-Ōme · Minamibōsō and Narita Loop · short arc,Japan,https://curvescout.com/rides/tokyo-kanto-rides-venus-line-long-day-arc.html,1044,Fuel stop near Ōme,Tanashichō,7
+Ōme · Minamibōsō and Narita Loop · short version,Japan,https://curvescout.com/rides/tokyo-kanto-rides-venus-line-long-day-arc.html,1044,Fuel stop near Ōme,Tanashichō,7
 Amman afternoon · Baptism Site “Bethany Beyond the Jordan”,Jordan,https://curvescout.com/rides/city-amman-afternoon.html,1033,Amman,Amman,9
 Amman day out · Ancient Jericho/Tell es-Sultan,Jordan,https://curvescout.com/rides/city-amman-dayout.html,923,Amman,Amman,9
 Jordan Dead Sea Highway,Jordan,https://curvescout.com/rides/jordan-dead-sea-highway.html,1456,Amman,Aqaba,5
@@ -613,7 +613,7 @@ Fes long day · Ville nouvelle,Morocco,https://curvescout.com/rides/city-fes-lon
 Morocco Atlantic Coast Road,Morocco,https://curvescout.com/rides/morocco-atlantic-coast-road.html,357,Agadir,El Jadida,5
 Morocco Tizi n Test,Morocco,https://curvescout.com/rides/morocco-tizi-n-test.html,2100,Marrakech,Taroudant,4
 Morocco Tizi n Tichka (198 km),Morocco,https://curvescout.com/rides/morocco-tizi-n-tichka.html,2260,Marrakech,Ouarzazate,5
-Morocco · Tizi n’Tichka Atlas Crossing,Morocco,https://curvescout.com/rides/morocco-tizi-n-tichka-atlas-crossing.html,2260,Taddert fuel,Back to Taddert fuel,5
+Morocco · Tizi n’Tichka Atlas Crossing,Morocco,https://curvescout.com/rides/morocco-tizi-n-tichka-atlas-crossing.html,2260,Taddert (fuel),Back to Taddert (fuel),5
 Ouarzazate long day · Jardin de la Menara,Morocco,https://curvescout.com/rides/city-ouarzazate-longday.html,2165,Ouarzazate,Ouarzazate,7
 Tizi n'Tichka and Ounila Valley,Morocco,https://curvescout.com/rides/core-tizi-n-tichka-and-ounila-valley.html,2205,Marrakesh,Ait Benhaddou,5
 Tizi nTichka and Ait Benhaddou,Morocco,https://curvescout.com/rides/x-ma-tizi-ntichka-and-ait-benhaddou.html,2260,Marrakech,Ouarzazate,5
@@ -635,9 +635,9 @@ The Hague day out · Woerden-Centrum,Netherlands,https://curvescout.com/rides/ci
 The Hague long day · Culvert near Offerhausweg,Netherlands,https://curvescout.com/rides/city-the-hague-longday.html,15,The Hague,The Hague,9
 Utrecht afternoon · Fort along the Pampus,Netherlands,https://curvescout.com/rides/city-utrecht-afternoon.html,23,Utrecht,Utrecht,9
 Zeeland Delta Works Route (135 km),Netherlands,https://curvescout.com/rides/zeeland-delta-works-route.html,7,Rotterdam,Middelburg,5
-Arrowtown · Queenstown and Kingston Loop · short arc,New Zealand,https://curvescout.com/rides/queenstown-south-island-milford-road-expedition-arc.html,1654,Fuel stop near Arrowtown,Scenic stretch near Cromwell,7
+Arrowtown · Queenstown and Kingston Loop · short version,New Zealand,https://curvescout.com/rides/queenstown-south-island-milford-road-expedition-arc.html,1654,Fuel stop near Arrowtown,Scenic stretch near Cromwell,7
 Arthur Pass Highway (243 km),New Zealand,https://curvescout.com/rides/arthur-pass-highway.html,920,Christchurch,Greymouth,5
-Auckland · Coromandel Peninsula Loop,New Zealand,https://curvescout.com/rides/auckland-coromandel-peninsula-loop.html,363,Thames fuel,back to Thames fuel,5
+Auckland · Coromandel Peninsula Loop,New Zealand,https://curvescout.com/rides/auckland-coromandel-peninsula-loop.html,363,Thames (fuel),back to Thames (fuel),5
 Coromandel Peninsula Loop from Thames,New Zealand,https://curvescout.com/rides/coromandel-peninsula-loop.html,373,Thames,Thames,6
 Crown Range Road from Queenstown,New Zealand,https://curvescout.com/rides/crown-range-road.html,1579,Queenstown,Wānaka,5
 Crown Range and Glenorchy Loop,New Zealand,https://curvescout.com/rides/core-crown-range-and-glenorchy-loop.html,1121,Wānaka,Back to Wanaka,4
@@ -651,8 +651,8 @@ Molesworth Station Road (323 km),New Zealand,https://curvescout.com/rides/molesw
 Queenstown · Crown Range and Milford Approach,New Zealand,https://curvescout.com/rides/queenstown-crown-range-and-milford-approach.html,834,Crown Range Road,Back to Crown Range Road,5
 Southern Scenic Route,New Zealand,https://curvescout.com/rides/legend-southern-scenic-route.html,441,Dunedin,Queenstown,5
 Southern Scenic Route,New Zealand,https://curvescout.com/rides/southern-scenic-route.html,444,Dunedin,Queenstown,5
-Titirangi · Thames and Warkworth Loop · short arc,New Zealand,https://curvescout.com/rides/auckland-new-zealand-east-cape-long-adventure-arc.html,349,Fuel stop near Titirangi,Food stop near Pukekohe East,7
-Waitākere Ranges and Piha · short arc,New Zealand,https://curvescout.com/rides/auckland-new-zealand-wait-kere-ranges-and-piha-arc.html,142,Murrays Bay,Scenic stretch near Pakuranga,7
+Titirangi · Thames and Warkworth Loop · short version,New Zealand,https://curvescout.com/rides/auckland-new-zealand-east-cape-long-adventure-arc.html,349,Fuel stop near Titirangi,Food stop near Pukekohe East,7
+Waitākere Ranges and Piha · short version,New Zealand,https://curvescout.com/rides/auckland-new-zealand-wait-kere-ranges-and-piha-arc.html,142,Murrays Bay,Scenic stretch near Pakuranga,7
 West Coast Glacier Highway (419 km),New Zealand,https://curvescout.com/rides/west-coast-glacier-highway.html,348,Westport,Haast,6
 Ohrid afternoon · Rrajca,North Macedonia,https://curvescout.com/rides/city-ohrid-afternoon.html,1410,Ohrid,Ohrid,7
 Geiranger-Trollstigen Norwegian Scenic Route,Norway,https://curvescout.com/rides/legend-geiranger-trollstigen-norwegian-scenic-route.html,1012,Geiranger-Trollstigen Norwegian Scenic Route point 1,Åndalsnes,6
@@ -675,7 +675,7 @@ Norwegian Scenic Route Ryfylke,Norway,https://curvescout.com/rides/norwegian-sce
 Norwegian Scenic Route Senja,Norway,https://curvescout.com/rides/norwegian-scenic-route-senja.html,409,Gryllefjord,Botnhamn,5
 Norwegian Scenic Route Sognefjellet from Fossbergom,Norway,https://curvescout.com/rides/norwegian-scenic-route-sognefjellet.html,1434,Lom,Gaupne,4
 Norwegian Scenic Route Valdresflye,Norway,https://curvescout.com/rides/norwegian-scenic-route-valdresflye.html,1389,Garli,Vagamo,4
-Røyken · Rømskog and Maura Loop · short arc,Norway,https://curvescout.com/rides/oslo-norway-scenic-roads-telemark-canal-roads-arc.html,412,Fuel stop near Røyken,Food stop near Mysen,7
+Røyken · Rømskog and Maura Loop · short version,Norway,https://curvescout.com/rides/oslo-norway-scenic-roads-telemark-canal-roads-arc.html,412,Fuel stop near Røyken,Food stop near Mysen,7
 Trollstigen · Geiranger Golden Route,Norway,https://curvescout.com/rides/trollstigen-geiranger-golden-route.html,1048,Åndalsnes,Åndalsnes,11
 Tromsø long day · Storsteinen,Norway,https://curvescout.com/rides/city-tromso-longday.html,239,Tromsø,Tromsø,9
 Ålesund long day · Urnes Stave Church,Norway,https://curvescout.com/rides/city-alesund-longday.html,475,Ålesund,Ålesund,9
@@ -704,7 +704,7 @@ Katowice day out · Historic Centre of Kraków,Poland,https://curvescout.com/rid
 Kazimierz and the Vistula,Poland,https://curvescout.com/rides/kazimierz-and-the-vistula.html,204,Puławy,Janowiec,4
 Krakow day out · Birkenau,Poland,https://curvescout.com/rides/city-krakow-dayout.html,328,Krakow,Krakow,9
 Krakow long day · Tvrdosin,Poland,https://curvescout.com/rides/city-krakow-longday.html,662,Krakow,Krakow,9
-Krakow · Tatra Foothills and Zakopane,Poland,https://curvescout.com/rides/krakow-tatra-foothills-and-zakopane.html,1119,Myślenice fuel,Back to Myślenice fuel,5
+Krakow · Tatra Foothills and Zakopane,Poland,https://curvescout.com/rides/krakow-tatra-foothills-and-zakopane.html,1119,Myślenice (fuel),Back to Myślenice (fuel),5
 Mazury Lakes Road,Poland,https://curvescout.com/rides/mazury-lakes-road.html,174,Ostróda,Giżycko,4
 Polish Eagles Nests Route,Poland,https://curvescout.com/rides/polish-eagles-nests-route.html,458,Krakow,Czestochowa,5
 Rzeszów day out · Church of the Archangel Michael,Poland,https://curvescout.com/rides/city-rzeszow-dayout.html,400,Rzeszów,Rzeszów,9
@@ -714,7 +714,7 @@ Zakopane day ride · Kezmarok,Poland,https://curvescout.com/rides/city-zakopane-
 Zakopane long day · Vlkolínec,Poland,https://curvescout.com/rides/city-zakopane-longday.html,927,Zakopane,Zakopane,9
 Świętokrzyskie Hills Road,Poland,https://curvescout.com/rides/swietokrzyskie-hills-road.html,590,Kielce,Opatów,4
 Algarve Coastal Route,Portugal,https://curvescout.com/rides/algarve-coastal-route.html,136,Faro,Sagres,5
-Arrábida and Setúbal Sweep · short arc,Portugal,https://curvescout.com/rides/lisbon-portugal-arr-bida-and-set-bal-sweep-arc.html,236,Fuel stop near Samora Correia,Scenic stretch near Pinhal Novo,7
+Arrábida and Setúbal Sweep · short version,Portugal,https://curvescout.com/rides/lisbon-portugal-arr-bida-and-set-bal-sweep-arc.html,236,Fuel stop near Samora Correia,Scenic stretch near Pinhal Novo,7
 Atlantic Coast N247 from Lisbon,Portugal,https://curvescout.com/rides/atlantic-coast-n247.html,274,Lisbon,Peniche,5
 Braga long day · Fonte Frieira,Portugal,https://curvescout.com/rides/city-braga-longday.html,671,Braga,Braga,9
 Douro Valley N222 from Porto,Portugal,https://curvescout.com/rides/douro-valley-n222.html,719,Porto,Vila Nova de Foz Coa,5
@@ -795,11 +795,11 @@ Bratislava day out · Historic Centre of Vienna,Slovakia,https://curvescout.com/
 Slovak High Tatras Freedom Road (67 km),Slovakia,https://curvescout.com/rides/slovak-high-tatras-freedom-road.html,1332,Poprad,Zdiar,5
 Zilina long day · Hronsek,Slovakia,https://curvescout.com/rides/city-zilina-longday.html,847,Zilina,Zilina,9
 Koper long day · Snežnik-Ždrocle,Slovenia,https://curvescout.com/rides/city-koper-longday.html,1330,Koper,Koper,9
-Cape Town · Cederberg Red-Rock Weekend,South Africa,https://curvescout.com/rides/cape-town-cederberg-red-rock-weekend.html,945,Piketberg fuel,Back to Piketberg fuel,4
+Cape Town · Cederberg Red-Rock Weekend,South Africa,https://curvescout.com/rides/cape-town-cederberg-red-rock-weekend.html,945,Piketberg (fuel),Back to Piketberg (fuel),4
 Cape Town · Chapman’s Peak and Cape Peninsula,South Africa,https://curvescout.com/rides/cape-town-chapman-s-peak-and-cape-peninsula.html,185,Hout Bay,Back to Hout Bay,5
 Chapmans Peak and Cape Point,South Africa,https://curvescout.com/rides/x-za-chapmans-peak-and-cape-point.html,183,Cape Town,Cape Town,5
 Constantia · Atlantis and Stellenbosch Loop,South Africa,https://curvescout.com/rides/cape-town-western-cape-bainskloof-and-du-toitskloof.html,219,Fuel stop near Constantia,Back to Constantia,8
-Constantia · Grabouw and Atlantis Loop · short arc,South Africa,https://curvescout.com/rides/cape-town-western-cape-west-coast-flower-road-arc.html,430,Constantia,Grabouw,7
+Constantia · Grabouw and Atlantis Loop · short version,South Africa,https://curvescout.com/rides/cape-town-western-cape-west-coast-flower-road-arc.html,430,Constantia,Grabouw,7
 Franschhoek Pass and Winelands,South Africa,https://curvescout.com/rides/cape-town-western-cape-franschhoek-pass-and-winelands.html,183,Fuel stop near Kraaifontein,Back to Franschhoek Pass,8
 Garden Route,South Africa,https://curvescout.com/rides/legend-garden-route.html,278,Mossel Bay,Garden Route point 6,6
 Grabouw · Moorreesburg and Ceres Loop,South Africa,https://curvescout.com/rides/cape-town-western-cape-route-62-and-swartberg-pass.html,396,Grabouw,Back to Grabouw,8
@@ -817,14 +817,14 @@ Anyang-si · Yangp'yŏng and Beobwon Loop,South Korea,https://curvescout.com/rid
 Busan afternoon · Petroglyphs along the Bangucheon Stream,South Korea,https://curvescout.com/rides/city-busan-afternoon.html,153,Busan,Busan,9
 Busan day out · Marisan Tumuli,South Korea,https://curvescout.com/rides/city-busan-dayout.html,185,Busan,Busan,9
 Gyeongju day out · Daeseong-dong Tumuli,South Korea,https://curvescout.com/rides/city-gyeongju-dayout.html,754,Gyeongju,Gyeongju,9
-Incheon · Pubal and Yangju Loop · short arc,South Korea,https://curvescout.com/rides/seoul-south-korea-east-sea-coastal-long-day-arc.html,270,Fuel stop near Incheon,Food stop near Icheon-si,7
+Incheon · Pubal and Yangju Loop · short version,South Korea,https://curvescout.com/rides/seoul-south-korea-east-sea-coastal-long-day-arc.html,270,Fuel stop near Incheon,Food stop near Icheon-si,7
 Jeju Island Coastal Loop from Jeju City,South Korea,https://curvescout.com/rides/jeju-island-coastal-loop.html,343,Jeju City,Jeju City,6
 Jeju afternoon · Geomunoreum Lava Tube System - 1,South Korea,https://curvescout.com/rides/city-jeju-afternoon.html,1193,Jeju,Jeju,9
 Jirisan Mountain Roads,South Korea,https://curvescout.com/rides/core-jirisan-mountain-roads.html,1004,Jeonju,Back to Jeonju,6
 Seoul day out · Seosan Getbol,South Korea,https://curvescout.com/rides/city-seoul-dayout.html,64,Seoul,Seoul,9
 Seoul day ride · Hongyureung Cluster,South Korea,https://curvescout.com/rides/city-seoul-afternoon.html,444,Seoul,Seoul,9
 Seoul · Bukhan River and Gapyeong Roads,South Korea,https://curvescout.com/rides/seoul-bukhan-river-and-gapyeong-roads.html,255,Namyangju river gate,Back to Namyangju,4
-Seoul · Gangwon Mountain Run,South Korea,https://curvescout.com/rides/seoul-gangwon-mountain-run.html,833,Hongcheon fuel,Back to Hongcheon fuel,5
+Seoul · Gangwon Mountain Run,South Korea,https://curvescout.com/rides/seoul-gangwon-mountain-run.html,833,Hongcheon (fuel),Back to Hongcheon (fuel),5
 Alicante afternoon · Cimbarrillo ma Antonia I,Spain,https://curvescout.com/rides/city-alicante-afternoon.html,102,Alicante,Alicante,9
 Alicante day out · Port de Penaguila- Abric II,Spain,https://curvescout.com/rides/city-alicante-dayout.html,1008,Alicante,Alicante,9
 Alicante long day · Barranc de les Coves- Abrigo III,Spain,https://curvescout.com/rides/city-alicante-longday.html,846,Alicante,Alicante,9
@@ -833,7 +833,7 @@ Aranjuez · Torrecuadradilla and Sangarcía Loop,Spain,https://curvescout.com/ri
 Barcelona afternoon · Abric de Can Castellvi,Spain,https://curvescout.com/rides/city-barcelona-afternoon.html,244,Barcelona,Barcelona,9
 Barcelona day out · Roca Roja,Spain,https://curvescout.com/rides/city-barcelona-dayout.html,755,Barcelona,Barcelona,9
 Barcelona long day · The,Spain,https://curvescout.com/rides/city-barcelona-longday.html,670,Barcelona,Barcelona,9
-Barcelona · Collada de Toses Pyrenean Doorway,Spain,https://curvescout.com/rides/barcelona-collada-de-toses-pyrenean-doorway.html,1816,Vic fuel gate,Back to Vic,5
+Barcelona · Collada de Toses into the Pyrenees,Spain,https://curvescout.com/rides/barcelona-collada-de-toses-pyrenean-doorway.html,1816,Vic (fuel),Back to Vic,5
 Barcelona · Montserrat and Priorat Long Sweep,Spain,https://curvescout.com/rides/barcelona-montserrat-and-priorat-long-sweep.html,769,Montserrat mountain road,Back to Montserrat,5
 Basque Coast Route,Spain,https://curvescout.com/rides/basque-coast-route.html,244,Bilbao,San Sebastián,5
 Costa da Morte Scenic Road,Spain,https://curvescout.com/rides/costa-da-morte-scenic-road.html,214,A Coruna,Cape Finisterre,6
@@ -870,7 +870,7 @@ Serra de Tramuntana North to South,Spain,https://curvescout.com/rides/core-serra
 Teide National Park Road (68 km),Spain,https://curvescout.com/rides/teide-national-park-road.html,2358,La Orotava,Vilaflor,5
 Teide Volcano and Masca Loop,Spain,https://curvescout.com/rides/core-teide-volcano-and-masca-loop.html,1363,La Laguna,Back to La Laguna,4
 Tibidabo Dawn Short Loop · part 1,Spain,https://curvescout.com/rides/barcelona-catalonia-tibidabo-dawn-short-loop-part-1.html,815,Fuel stop near Castelldefels,Photo stop near Centelles,5
-Tibidabo Dawn Short Loop · short arc,Spain,https://curvescout.com/rides/barcelona-catalonia-tibidabo-dawn-short-loop-arc.html,690,Fuel stop near Castelldefels,la Marina del Prat Vermell,7
+Tibidabo Dawn Short Loop · short version,Spain,https://curvescout.com/rides/barcelona-catalonia-tibidabo-dawn-short-loop-arc.html,690,Fuel stop near Castelldefels,la Marina del Prat Vermell,7
 Toledo long day · Monastery and Site of the Escurial,Spain,https://curvescout.com/rides/city-toledo-longday.html,1021,Toledo,Toledo,9
 Valencia afternoon · Barranc de la falaguera- Abric I,Spain,https://curvescout.com/rides/city-valencia-afternoon.html,102,Valencia,Valencia,9
 Valencia day out · Abric del Ciervo,Spain,https://curvescout.com/rides/city-valencia-dayout.html,551,Valencia,Valencia,9
@@ -893,8 +893,8 @@ Brünig · Glaubenbielen · Entlebuch Flow,Switzerland,https://curvescout.com/ri
 Chur day out · Abbey of St Gall,Switzerland,https://curvescout.com/rides/city-chur-dayout.html,2136,Chur,Chur,9
 Chur long day · Hurden Seefeld,Switzerland,https://curvescout.com/rides/city-chur-longday.html,779,Chur,Chur,9
 Davos day out · Swiss Tectonic Arena Sardona,Switzerland,https://curvescout.com/rides/city-davos-dayout.html,2208,Davos,Davos,9
-Dolomites Sella Ronda Overnight Scout · part 1,Switzerland,https://curvescout.com/rides/dolomites-sella-ronda-overnight-scout-part-1.html,2394,Chur eastbound gate,Campolongo Pass,4
-Dolomites Sella Ronda Overnight Scout · short arc,Switzerland,https://curvescout.com/rides/dolomites-sella-ronda-overnight-scout-arc.html,2421,Chur eastbound gate,Val Gardena overnight base,6
+Dolomites Sella Ronda Overnight · part 1,Switzerland,https://curvescout.com/rides/dolomites-sella-ronda-overnight-scout-part-1.html,2394,Chur (eastbound),Campolongo Pass,4
+Dolomites Sella Ronda Overnight · short version,Switzerland,https://curvescout.com/rides/dolomites-sella-ronda-overnight-scout-arc.html,2421,Chur (eastbound),Val Gardena (overnight stop),6
 Emmental Panorama Road from Bern,Switzerland,https://curvescout.com/rides/emmental-panorama-road.html,850,Bern,Entlebuch,5
 Engadin Lakes Road from Silvaplana,Switzerland,https://curvescout.com/rides/engadin-lakes-road.html,1828,Maloja,Zernez,5
 Furka-Grimsel-Susten Pass Loop from Andermatt,Switzerland,https://curvescout.com/rides/road-furka-grimsel-susten-pass-loop.html,2429,Andermatt,Andermatt,7
@@ -919,10 +919,10 @@ Great St Bernard Pass Road (79 km),Switzerland,https://curvescout.com/rides/grea
 Grimsel Pass (34 km),Switzerland,https://curvescout.com/rides/grimsel-pass.html,2164,Innertkirchen,Gletsch,5
 Hirzel · Einsiedeln · Sihlsee Sunset Run,Switzerland,https://curvescout.com/rides/hirzel-einsiedeln-sihlsee-sunset-run.html,1066,Hirzel sweepers,back to Hirzel sweepers,6
 Ibergeregg · Sihlsee · Muotathal Short Alpine,Switzerland,https://curvescout.com/rides/ibergeregg-sihlsee-muotathal-short-alpine.html,1406,Ratenpass warm-up,Back to Ratenpass warm-up,6
-Julier · Albula · Flüela Graubünden Triangle,Switzerland,https://curvescout.com/rides/julier-albula-fl-ela-graub-nden-triangle.html,2383,Chur fuel gate,back to Chur,8
+Julier · Albula · Flüela Graubünden Triangle,Switzerland,https://curvescout.com/rides/julier-albula-fl-ela-graub-nden-triangle.html,2383,Chur (fuel),back to Chur,8
 Jura Crest Scenic Road from Nyon,Switzerland,https://curvescout.com/rides/jura-crest-scenic-road.html,1379,Nyon,Creux du Van,6
 Jura Staffelegg · Passwang · Solothurn Sweep,Switzerland,https://curvescout.com/rides/jura-staffelegg-passwang-solothurn-sweep.html,1048,Bremgarten old bridge,back to Bremgarten old bridge,6
-Klausen · Pragel · Walensee Precision Loop,Switzerland,https://curvescout.com/rides/klausen-pragel-walensee-precision-loop.html,1954,Glarus valley fuel,back to Glarus valley fuel,6
+Klausen · Pragel · Walensee Loop,Switzerland,https://curvescout.com/rides/klausen-pragel-walensee-precision-loop.html,1954,Glarus valley (fuel),back to Glarus valley (fuel),6
 Konstanz day out · Schreckensee,Switzerland,https://curvescout.com/rides/city-konstanz-dayout.html,713,Konstanz,Konstanz,9
 Konstanz day ride · Insel Werd,Switzerland,https://curvescout.com/rides/city-konstanz-afternoon.html,592,Konstanz,Konstanz,9
 Lake Constance · Appenzell · Säntis View Loop,Switzerland,https://curvescout.com/rides/lake-constance-appenzell-s-ntis-view-loop.html,1358,Rorschach lakefront,Back to Rorschach,5
@@ -933,8 +933,8 @@ Lausanne long day · Môtier I,Switzerland,https://curvescout.com/rides/city-lau
 Lucerne day ride · Sumpf,Switzerland,https://curvescout.com/rides/city-lucerne-afternoon.html,681,Lucerne,Lucerne,9
 Lugano day out · Mercurago,Switzerland,https://curvescout.com/rides/city-lugano-dayout.html,566,Lugano,Lugano,9
 Lugano day ride · Rempart du bourg,Switzerland,https://curvescout.com/rides/city-lugano-afternoon.html,845,Lugano,Lugano,9
-Lukmanier · Oberalp · Vorderrhein High Roads,Switzerland,https://curvescout.com/rides/lukmanier-oberalp-vorderrhein-high-roads.html,2044,Chur fuel gate,Back to Chur,7
-Lukmanier · Oberalp · Vorderrhein High Roads · part 1,Switzerland,https://curvescout.com/rides/lukmanier-oberalp-vorderrhein-high-roads-part-1.html,2028,Chur fuel gate,Andermatt base reset,3
+Lukmanier · Oberalp · Vorderrhein High Roads,Switzerland,https://curvescout.com/rides/lukmanier-oberalp-vorderrhein-high-roads.html,2044,Chur (fuel),Back to Chur,7
+Lukmanier · Oberalp · Vorderrhein High Roads · part 1,Switzerland,https://curvescout.com/rides/lukmanier-oberalp-vorderrhein-high-roads-part-1.html,2028,Chur (fuel),Andermatt base reset,3
 Nufenen Pass Road,Switzerland,https://curvescout.com/rides/nufenen-pass-road.html,2480,Ulrichen,Airolo,4
 Nufenen · Gotthard Tremola · Furka Highline,Switzerland,https://curvescout.com/rides/nufenen-gotthard-tremola-furka-highline.html,2478,Andermatt base check,back to Andermatt base check,7
 Ofen Pass and Val Mustair (39 km),Switzerland,https://curvescout.com/rides/ofen-pass-and-val-mustair.html,2151,Zernez,Müstair,4
@@ -942,17 +942,17 @@ Pragel and Ibergeregg Loop (64 km),Switzerland,https://curvescout.com/rides/prag
 Raten · Ägerisee · Albis Afterwork Special,Switzerland,https://curvescout.com/rides/raten-gerisee-albis-afterwork-special.html,1077,Albis ridge warm-up,back to Albis ridge warm-up,5
 Rigi · Sattel · Lake Lucerne Balcony,Switzerland,https://curvescout.com/rides/rigi-sattel-lake-lucerne-balcony.html,1100,Zug lakeside exit,Back to Zug lakeside exit,6
 San Bernardino Pass Road,Switzerland,https://curvescout.com/rides/san-bernardino-pass-road.html,2067,Thusis,Mesocco,4
-San Bernardino · Splügen Long Alpine Day,Switzerland,https://curvescout.com/rides/san-bernardino-spl-gen-long-alpine-day.html,2114,Chur fuel and status gate,Back to Chur fuel,6
-San Bernardino · Splügen Long Alpine Day · part 1,Switzerland,https://curvescout.com/rides/san-bernardino-spl-gen-long-alpine-day-part-1.html,2083,Chur fuel and status gate,Mesocco food reset,3
-San Bernardino · Splügen Long Alpine Day · part 2,Switzerland,https://curvescout.com/rides/san-bernardino-spl-gen-long-alpine-day-part-2.html,2114,Mesocco food reset,Back to Chur fuel,4
+San Bernardino · Splügen Long Alpine Day,Switzerland,https://curvescout.com/rides/san-bernardino-spl-gen-long-alpine-day.html,2114,Chur (fuel and road check),Back to Chur (fuel),6
+San Bernardino · Splügen Long Alpine Day · part 1,Switzerland,https://curvescout.com/rides/san-bernardino-spl-gen-long-alpine-day-part-1.html,2083,Chur (fuel and road check),Mesocco food reset,3
+San Bernardino · Splügen Long Alpine Day · part 2,Switzerland,https://curvescout.com/rides/san-bernardino-spl-gen-long-alpine-day-part-2.html,2114,Mesocco food reset,Back to Chur (fuel),4
 Sion day out · Lavaux,Switzerland,https://curvescout.com/rides/city-sion-dayout.html,542,Sion,Sion,9
 Splügen Pass Road from Hinterrhein,Switzerland,https://curvescout.com/rides/splugen-pass-road.html,2114,Splügen,Chiavenna,4
 St Gallen day out · Litzelstetten-Krähenhorn 32,Switzerland,https://curvescout.com/rides/city-st-gallen-dayout.html,717,St Gallen,St Gallen,9
-Susten · Grimsel · Furka Triple Crown,Switzerland,https://curvescout.com/rides/susten-grimsel-furka-triple-crown.html,2433,Altdorf fuel gate,Back to Altdorf,7
+Susten · Grimsel · Furka Triple Crown,Switzerland,https://curvescout.com/rides/susten-grimsel-furka-triple-crown.html,2433,Altdorf (fuel),Back to Altdorf,7
 Three Passes Loop: Susten Grimsel Furka from Andermatt,Switzerland,https://curvescout.com/rides/three-passes-loop-susten-grimsel-furka.html,2429,Andermatt,Andermatt,8
 Ticino Lakes and Valleys Route,Switzerland,https://curvescout.com/rides/ticino-lakes-and-valleys-route.html,739,Bellinzona,Lugano,5
-Ticino Tremola Weekend Warmth,Switzerland,https://curvescout.com/rides/ticino-tremola-weekend-warmth.html,2106,Andermatt base check,Back to Andermatt,6
-Valais Glacier Weekend Seed,Switzerland,https://curvescout.com/rides/valais-glacier-weekend-seed.html,2777,Andermatt overnight option,Back to Andermatt,6
+Ticino Tremola Weekend,Switzerland,https://curvescout.com/rides/ticino-tremola-weekend-warmth.html,2106,Andermatt base check,Back to Andermatt,6
+Valais Glacier Weekend,Switzerland,https://curvescout.com/rides/valais-glacier-weekend-seed.html,2777,Andermatt overnight option,Back to Andermatt,6
 Valais Wine Road,Switzerland,https://curvescout.com/rides/valais-wine-road.html,1215,Martigny,Brig,5
 Viamala and Rhine Gorge Route,Switzerland,https://curvescout.com/rides/viamala-and-rhine-gorge-route.html,1062,Thusis,Ruinaulta Viewpoint,5
 Vierwaldstättersee · Axen · Schwyz Balcony,Switzerland,https://curvescout.com/rides/vierwaldst-ttersee-axen-schwyz-balcony.html,799,Lucerne lakefront gate,Back to Lucerne,6
@@ -967,8 +967,8 @@ Wakhan Corridor Road from Khorugh,Tajikistan,https://curvescout.com/rides/wakhan
 Wakhan Corridor Road: Yamchun to Murghab,Tajikistan,https://curvescout.com/rides/wakhan-corridor-road-yamchun-murghab.html,4344,Yamchun,Murghab,4
 Tanzania Ngorongoro and Serengeti Route (401 km),"Tanzania, United Republic of",https://curvescout.com/rides/tanzania-ngorongoro-and-serengeti-route.html,2385,Arusha,Seronera,5
 Tanzania Ngorongoro and Serengeti Route: Arusha to Ngorongoro Crater rim,"Tanzania, United Republic of",https://curvescout.com/rides/tanzania-ngorongoro-and-serengeti-route-arusha-ngorongoro-crater-rim.html,2355,Arusha,Ngorongoro Crater rim,3
-Bangkok · Khao Yai Green Escape,Thailand,https://curvescout.com/rides/bangkok-khao-yai-green-escape.html,789,Saraburi fuel,Back to Saraburi fuel,5
-Chiang Mai · Mae Hong Son Loop Stage,Thailand,https://curvescout.com/rides/chiang-mai-mae-hong-son-loop-stage.html,2342,Mae Rim fuel,Back to Mae Rim fuel,5
+Bangkok · Khao Yai Green Escape,Thailand,https://curvescout.com/rides/bangkok-khao-yai-green-escape.html,789,Saraburi (fuel),Back to Saraburi (fuel),5
+Chiang Mai · Mae Hong Son Loop Stage,Thailand,https://curvescout.com/rides/chiang-mai-mae-hong-son-loop-stage.html,2342,Mae Rim (fuel),Back to Mae Rim (fuel),5
 Mae Hong Son Loop,Thailand,https://curvescout.com/rides/mae-hong-son-loop.html,2250,Chiang Mai,Chiang Mai,6
 Nan Bo Kluea Loop,Thailand,https://curvescout.com/rides/legend-nan-bo-kluea-loop.html,1715,Nan,Nan,6
 Pattaya Coast and Silverlake,Thailand,https://curvescout.com/rides/bangkok-thailand-pattaya-coast-and-silverlake.html,64,Bangkok,Bangkok,3
@@ -989,7 +989,7 @@ Abu Dhabi long day · Al Qattara Oasis,United Arab Emirates,https://curvescout.c
 A82 Glencoe and Great Glen (276 km),United Kingdom,https://curvescout.com/rides/a82-glencoe-and-great-glen.html,333,Glasgow,Inverness,7
 Aberystwyth day out · Nantlle Valley Slate Quarry Landscape,United Kingdom,https://curvescout.com/rides/city-aberystwyth-dayout.html,222,Aberystwyth,Aberystwyth,9
 Aberystwyth long day · The Slate Landscape of Northwest Wales,United Kingdom,https://curvescout.com/rides/city-aberystwyth-longday.html,219,Aberystwyth,Aberystwyth,9
-Amersham · Pevensey and Mayland Loop · short arc,United Kingdom,https://curvescout.com/rides/london-motorcycle-escapes-essex-saltmarsh-and-suffolk-villages-arc.html,180,Fuel stop near Amersham,Wembley,7
+Amersham · Pevensey and Mayland Loop · short version,United Kingdom,https://curvescout.com/rides/london-motorcycle-escapes-essex-saltmarsh-and-suffolk-villages-arc.html,180,Fuel stop near Amersham,Wembley,7
 Bath afternoon · Stonehenge,United Kingdom,https://curvescout.com/rides/city-bath-afternoon.html,208,Bath,Bath,7
 Betws-y-Coed afternoon · Dinorwig Slate Quarry Mountain Landscape,United Kingdom,https://curvescout.com/rides/city-betws-y-coed-afternoon.html,312,Betws-y-Coed,Betws-y-Coed,9
 Betws-y-Coed day out · Pontcysyllte Aqueduct and Canal,United Kingdom,https://curvescout.com/rides/city-betws-y-coed-dayout.html,424,Betws-y-Coed,Betws-y-Coed,9
@@ -1018,8 +1018,8 @@ North Coast 500: Inverness to Ullapool,United Kingdom,https://curvescout.com/rid
 Penzance afternoon · Wendron Mining District,United Kingdom,https://curvescout.com/rides/city-penzance-afternoon.html,213,Penzance,Penzance,9
 Penzance day out · The Luxulyan Valley,United Kingdom,https://curvescout.com/rides/city-penzance-dayout.html,146,Penzance,Penzance,9
 Penzance long day · Tamar Valley Mining District,United Kingdom,https://curvescout.com/rides/city-penzance-longday.html,210,Penzance,Penzance,9
-"Scotland · Applecross, Torridon and West Coast",United Kingdom,https://curvescout.com/rides/scotland-applecross-torridon-and-west-coast.html,624,Lochcarron fuel gate,Back to Lochcarron,5
-Scotland · Loch Ness and Glen Affric,United Kingdom,https://curvescout.com/rides/scotland-loch-ness-and-glen-affric.html,251,Drumnadrochit fuel gate,Back to Drumnadrochit,5
+"Scotland · Applecross, Torridon and West Coast",United Kingdom,https://curvescout.com/rides/scotland-applecross-torridon-and-west-coast.html,624,Lochcarron (fuel),Back to Lochcarron,5
+Scotland · Loch Ness and Glen Affric,United Kingdom,https://curvescout.com/rides/scotland-loch-ness-and-glen-affric.html,251,Drumnadrochit (fuel),Back to Drumnadrochit,5
 Snow Roads Scenic Route (128 km),United Kingdom,https://curvescout.com/rides/snow-roads-scenic-route.html,648,Blairgowrie,Grantown on Spey,5
 Snowdonia Llanberis Pass,United Kingdom,https://curvescout.com/rides/snowdonia-llanberis-pass.html,375,Caernarfon,Beddgelert,4
 York day out · Saltaire,United Kingdom,https://curvescout.com/rides/city-york-dayout.html,193,York,York,9
@@ -1045,11 +1045,11 @@ Blue Ridge Parkway: Mabry Mill to Mount Mitchell,United States,https://curvescou
 Blue Ridge Parkway: Mount Mitchell to Cherokee,United States,https://curvescout.com/rides/blue-ridge-parkway-mount-mitchell-cherokee.html,2011,Mount Mitchell,Cherokee,5
 Blue Ridge · Asheville to Linn Cove Viaduct,United States,https://curvescout.com/rides/blue-ridge-asheville-to-linn-cove-viaduct.html,2011,Mount Mitchell gate,Back to Mount,5
 Boston North Shore Historic Harbors,United States,https://curvescout.com/rides/core-boston-north-shore-historic-harbors.html,59,Boston,Gloucester,5
-California · Big Sur Highway 1 Dream Section,United States,https://curvescout.com/rides/california-big-sur-highway-1-dream-section.html,245,Bixby Creek Bridge,Bixby Creek Bridge,7
-California · Palomar Mountain and East Grade,United States,https://curvescout.com/rides/california-palomar-mountain-and-east-grade.html,1613,Escondido fuel gate,Back to Escondido,5
+California · Big Sur Highway 1,United States,https://curvescout.com/rides/california-big-sur-highway-1-dream-section.html,245,Bixby Creek Bridge,Bixby Creek Bridge,7
+California · Palomar Mountain and East Grade,United States,https://curvescout.com/rides/california-palomar-mountain-and-east-grade.html,1613,Escondido (fuel),Back to Escondido,5
 Castle Rock · Fort Morgan and Estes Park Loop,United States,https://curvescout.com/rides/denver-colorado-rockies-million-dollar-highway-weekend.html,3247,Fuel stop near Castle Rock,Back to Castle Rock,8
 Castle Rock · Fort Morgan and Estes Park Loop · part 2,United States,https://curvescout.com/rides/denver-colorado-rockies-million-dollar-highway-weekend-part-2.html,2863,Photo stop near Estes Park,Back to Estes Park,5
-Catskills Mountain Sweep,United States,https://curvescout.com/rides/catskills-mountain-sweep.html,608,Harriman exit fuel,Back to Harriman,6
+Catskills Mountain Sweep,United States,https://curvescout.com/rides/catskills-mountain-sweep.html,608,Harriman (fuel on the way out),Back to Harriman,6
 Chattahoochee Gaps Road,United States,https://curvescout.com/rides/chattahoochee-gaps-road.html,900,Clayton,Helen,5
 Cherohala Skyway (82 km),United States,https://curvescout.com/rides/cherohala-skyway.html,1624,Tellico Plains,Robbinsville,4
 Chief Joseph Scenic Byway (123 km),United States,https://curvescout.com/rides/chief-joseph-scenic-byway.html,2452,Cody,Cooke City,4
@@ -1061,7 +1061,7 @@ Delaware Water Gap Backroads,United States,https://curvescout.com/rides/delaware
 Delaware Water Gap Long Day,United States,https://curvescout.com/rides/new-york-hudson-valley-rides-delaware-water-gap-long-day.html,265,Sea Bright,Back to Sea Bright,8
 Denali Highway (246 km),United States,https://curvescout.com/rides/denali-highway.html,1245,Paxson,Cantwell,4
 Denver · Evans Loop,United States,https://curvescout.com/rides/denver-colorado-rockies-mount-evans-and-squaw-pass.html,1617,Denver,Denver,3
-Denver · Peak to Peak and Trail Ridge,United States,https://curvescout.com/rides/denver-peak-to-peak-and-trail-ridge.html,3688,Golden fuel gate,Back to Golden,5
+Denver · Peak to Peak and Trail Ridge,United States,https://curvescout.com/rides/denver-peak-to-peak-and-trail-ridge.html,3688,Golden (fuel),Back to Golden,5
 Desert View Drive Grand Canyon (47 km),United States,https://curvescout.com/rides/desert-view-drive-grand-canyon.html,2291,Grand Canyon Village,Desert View,5
 Door County Coastal Byway,United States,https://curvescout.com/rides/door-county-coastal-byway.html,240,Sturgeon Bay,Gills Rock,5
 East Palo Alto · Dixon and Allendale Loop,United States,https://curvescout.com/rides/san-francisco-bay-area-napa-silverado-trail-backroads.html,163,Fuel stop near East Palo Alto,Back to East Palo Alto,8
@@ -1092,14 +1092,14 @@ Lakes to Locks Passage,United States,https://curvescout.com/rides/lakes-to-locks
 Lassen Volcanic National Park Highway,United States,https://curvescout.com/rides/lassen-volcanic-national-park-highway.html,2602,Kohm Yah mah nee Visitor Center,Manzanita Lake,4
 Litchfield Hills Road,United States,https://curvescout.com/rides/litchfield-hills-road.html,402,Kent,Norfolk,5
 Long Branch · Branford Center and Milford Loop,United States,https://curvescout.com/rides/new-york-hudson-valley-rides-taconic-parkway-backroads.html,268,Long Branch,Back to Long Branch,8
-Los Angeles · Angeles Crest High Road,United States,https://curvescout.com/rides/los-angeles-angeles-crest-high-road.html,2343,La Cañada fuel gate,Back to La Cañada,5
-Los Angeles · Malibu Canyons and Mulholland,United States,https://curvescout.com/rides/los-angeles-malibu-canyons-and-mulholland.html,607,Calabasas fuel gate,back to Calabasas,5
+Los Angeles · Angeles Crest High Road,United States,https://curvescout.com/rides/los-angeles-angeles-crest-high-road.html,2343,La Cañada (fuel),Back to La Cañada,5
+Los Angeles · Malibu Canyons and Mulholland,United States,https://curvescout.com/rides/los-angeles-malibu-canyons-and-mulholland.html,607,Calabasas (fuel),back to Calabasas,5
 Marin Headlands and Point Reyes,United States,https://curvescout.com/rides/san-francisco-bay-area-marin-headlands-and-point-reyes.html,652,Fuel stop near Fairview,Back to Marin Headlands,8
 Million Dollar Highway,United States,https://curvescout.com/rides/million-dollar-highway.html,3383,Silverton,Ouray,4
 Mount Greylock Scenic Byway,United States,https://curvescout.com/rides/mount-greylock-scenic-byway.html,1063,Lanesborough,North Adams,5
 Mount Tam and Point Reyes,United States,https://curvescout.com/rides/mount-tam-and-point-reyes.html,754,Mount Tamalpais road,Back to Mount,5
 Natchez Trace Parkway,United States,https://curvescout.com/rides/natchez-trace-parkway.html,286,Nashville,Natchez,7
-New York · Hawk’s Nest and Delaware River Cut,United States,https://curvescout.com/rides/new-york-hawk-s-nest-and-delaware-river-cut.html,387,Middletown fuel gate,Back to Middletown,5
+New York · Hawk’s Nest and Delaware River Cut,United States,https://curvescout.com/rides/new-york-hawk-s-nest-and-delaware-river-cut.html,387,Middletown (fuel),Back to Middletown,5
 Newport Ocean Drive,United States,https://curvescout.com/rides/newport-ocean-drive.html,57,Narragansett,Newport,5
 North Cascades Scenic Highway,United States,https://curvescout.com/rides/north-cascades-scenic-highway.html,1671,Sedro Woolley,Winthrop,4
 North Shore Harbors to Cape Ann,United States,https://curvescout.com/rides/core-north-shore-harbors-to-cape-ann.html,59,Salem,Rockport,5
@@ -1114,7 +1114,7 @@ Overseas Highway,United States,https://curvescout.com/rides/overseas-highway.htm
 Pacific Coast Highway,United States,https://curvescout.com/rides/pacific-coast-highway.html,514,Dana Point,Leggett,10
 Pacific Coast Highway (CA-1) · part 3,United States,https://curvescout.com/rides/road-pacific-coast-highway-ca-1-part-3.html,364,Morro Bay,Near Sausalito,5
 "Pacific Coast Highway, California State Route 1 · part 4",United States,https://curvescout.com/rides/road-pacific-coast-highway-california-state-route-1-part-4.html,310,San Luis Obispo,San Francisco,10
-"Pacific Coast Highway, California State Route 1 · short arc",United States,https://curvescout.com/rides/road-pacific-coast-highway-california-state-route-1-arc.html,487,Monterey,Malibu,5
+"Pacific Coast Highway, California State Route 1 · short version",United States,https://curvescout.com/rides/road-pacific-coast-highway-california-state-route-1-arc.html,487,Monterey,Malibu,5
 Pacific Coast Highway: Big Sur Bixby Bridge to Leggett,United States,https://curvescout.com/rides/pacific-coast-highway-big-sur-bixby-bridge-leggett.html,480,Big Sur Bixby Bridge,Leggett,6
 Pacific Coast Highway: Morro Bay to San Francisco,United States,https://curvescout.com/rides/pacific-coast-highway-morro-bay-san-francisco.html,456,Morro Bay,San Francisco,4
 Pacifica · American Canyon and Pleasanton Loop,United States,https://curvescout.com/rides/san-francisco-bay-area-yosemite-tioga-overnight.html,142,Pacifica,Back to Pacifica,8
