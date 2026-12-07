@@ -1,2 +1,3 @@
 # r127: status files written by parallel deploy runs merge instead of conflicting (after-deploy.mjs repairs the JSON)
+# r127: status files written by parallel deploy runs merge instead of conflicting (after-deploy.mjs repairs the JSON)
 ops/*.json merge=union

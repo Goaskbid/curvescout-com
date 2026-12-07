@@ -1,5 +1,17 @@
 # CurveScout changelog (repository record)
 
+## r128 - 7 December 2026
+- 20 rides whose stored road took a car-carrying train instead of a road (BLS Autoverlad Brig-Iselle, Autoverlad
+  Furka, Le Shuttle) are held out of the planner and out of search until they are re-routed over the road: among them
+  "Simplon Pass Road" and "Valais Glacier Weekend". Lists that offered held rides (pass pages, ride lists, German pages,
+  rankings, best-rides download) no longer do. Gate 22 checks both rules on every release.
+- Rides with a real ferry crossing (Orkney) stay; their pages name the ferry.
+- Quality rules Q1-Q5 run again on every release: 21 rides the weekly release offered today failed them (misleading
+  addresses, one duplicate) and are held back again.
+- Weekly release (Mondays): it could have re-offered rides that are held on purpose (632 held rides and 30 quality
+  holds were still in its plan); it now skips every ride in the route flags or the quality decisions.
+- App footer: the group heading said "Thursday Ride" although it is paused; it now says "Your week" (the personal pick of the week stays).
+
 ## r127 - 7 December 2026
 Supersedes r126 (never uploaded); contains all of it.
 - Thursday Ride paused (owner: dormant until it is excellent and has social media accounts): every edition noindex and

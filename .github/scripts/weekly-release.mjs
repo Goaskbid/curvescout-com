@@ -15,8 +15,12 @@ if (last && !A.includes('--force') && (Date.parse(today) - Date.parse(last)) / 8
 const NOI = /<meta name="robots" content="noindex,follow">/;
 let indexed = 0; for (const f of fs.readdirSync(P('rides'))) { if (!f.endsWith('.html')) continue; const h = fs.readFileSync(P('rides/' + f), 'utf8').split('</head>')[0]; if (!/<meta[^>]+robots[^>]+noindex/.test(h)) indexed++; }
 const want = Math.max(1, Math.ceil(indexed * 0.10)); const done = new Set(log.batches.flatMap(b => b.ids)); const ids = [];
+/* r128: never release a ride that is held - out of the planner (route flags) or held back by a quality rule
+   (data/index/ride-quality.json): those pages are noindex on purpose */
+const HELD = new Set(); try { Object.keys(JSON.parse(rd('data/route-flags.json')).blocked || {}).forEach(k => HELD.add(k)); } catch (e) {}
+try { Object.keys(JSON.parse(rd('data/index/ride-quality.json'))).forEach(k => HELD.add(k)); } catch (e) {}
 for (const id of plan) {
-  if (ids.length >= want) break; if (done.has(id)) continue;
+  if (ids.length >= want) break; if (done.has(id) || HELD.has(id)) continue;
   const f = 'rides/' + id + '.html'; if (!fs.existsSync(P(f))) continue;
   let t = rd(f); const head = t.split('</head>')[0];
   if (!NOI.test(head) || !head.includes('<link rel="canonical" href="https://curvescout.com/' + f + '">')) continue;

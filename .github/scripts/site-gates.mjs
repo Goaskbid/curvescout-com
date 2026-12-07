@@ -96,6 +96,8 @@ for (const [f, p] of P) { if (p.stub) continue; const t = vis(p.s);
   for (const [re, pick, want, raw] of CLAIMS) for (const m of (raw ? p.s : t).matchAll(re)) { const got = pick(m[1], m[2]).map(x => +x.replace(/[,.]/g, ''));
     got.every((g, i) => g === want[i]) ? pass('13-count-consistency') : fail('13-count-consistency', f + ': "' + m[0] + '" but the registry says ' + want.map(fmt).join(' / ')); } }
 
+{ const nIdxRides = IDX.filter(f => f.startsWith('rides/') && !f.startsWith('rides/motorcycle-roads-')).length;
+  nIdxRides === REG.ridePagesIndexable ? pass('13-count-consistency') : fail('13-count-consistency', 'registry says ' + REG.ridePagesIndexable + ' indexable ride pages, the site has ' + nIdxRides); }
 /* 14 empty template variables and 15 placeholders / working titles in visible text of indexable pages */
 const TPL = /\{\{|\}\}|\$\{|\bundefined\b|\bNaN\b|\[object Object\]|\bnull\b(?! (?:hypothesis|island))/; const PH = /lorem ipsum|\bTODO\b|\bTBD\b|\bFIXME\b|\bXXX\b|\bplaceholder\b|\b(?:Seed|Scout) \d|short arc\b|\bSegment \d|Near Near/i; const PH2 = /Named road road|\d h {2}(?:in|riding|of)/;
 for (const f of IDX) { const t = vis(P.get(f).s); const a = t.match(TPL), b = t.match(PH) || t.match(PH2);
@@ -130,6 +132,20 @@ if (ex('data/thursday.json')) { const TD = new Intl.DateTimeFormat('en-CA', { ti
   for (const f of ['thursday.html', 'site-index.html', ...ed.filter(e => !TJ.dormant && e.date <= TD).map(e => 'thursday/' + e.slug + '.html')]) { const p = P.get(f); if (!p) continue;
     const html = p.s.replace(/<script[\s\S]*?<\/script>/g, ''); const bad = [...html.matchAll(/href="(\/thursday\/[^"]+)"/g)].map(m => m[1]).filter(h => futSet.has(h));
     bad.length ? fail('21-thursday', f + ' links an edition before its date: ' + bad[0]) : pass('21-thursday'); } }
+/* 22 planner integrity: no ride in the planner takes a car-carrying train, and no list offers a held ride */
+try { const flags = JSON.parse(rd('data/route-flags.json')); const B = new Set(Object.keys(flags.blocked || {}));
+  const core = JSON.parse(rd('data/index/core.json')); const FI = core.fields.indexOf('tier'); const TR = (core.codes || {}).tier || [];
+  const offered = new Set(core.rows.filter(r => !B.has(r[0]) && !(Number.isInteger(r[FI]) && TR[r[FI]] === 'REJECTED')).map(r => r[0]));
+  const TRAIN = /Autoverlad|Autozug|Autoschleuse|Tauernschleuse|Le Shuttle|Eurotunnel|Motorail|car ?train/i; let trains = 0;
+  (function scan(d) { for (const e of fs.readdirSync(path.join(ROOT, d), { withFileTypes: true })) { const r = d + '/' + e.name;
+    if (e.isDirectory()) scan(r); else if (r.endsWith('.json.gz')) { const rides = JSON.parse(zlib.gunzipSync(fs.readFileSync(path.join(ROOT, r)))).rides || {};
+      for (const [k, v] of Object.entries(rides)) if (offered.has(k) && (v.sections || []).some(s => (s.roads || []).some(x => TRAIN.test(x)))) { trains++; fail('22-planner-integrity', k + ' in the planner takes a car train'); } } } })('data/ride');
+  if (!trains) pass('22-planner-integrity');
+  const LIST = [...P.keys()].filter(f => /^(rides\.html|site-index\.html|index\.html|passes\/|de\/|rankings\/|guides\/|rides\/motorcycle-roads-)/.test(f));
+  for (const f of LIST) { if (!P.get(f).idx) continue; const s = P.get(f).s.replace(/<script(?![^>]*ld\+json)[\s\S]*?<\/script>/g, '');
+    const bad = [...s.matchAll(/href="(?:https:\/\/curvescout\.com)?\/(?:rides\/([^"#?\/]+)\.html|#\/ride\/([^"#?&]+))"/g)].map(m => m[1] || m[2]).filter(i => B.has(i) && !i.startsWith('motorcycle-roads'));
+    bad.length ? fail('22-planner-integrity', f + ' offers a held ride: ' + bad[0]) : pass('22-planner-integrity'); } }
+catch (e) { fail('22-planner-integrity', 'check could not run: ' + e.message); }
 /* 20 performance and GitHub budget: page weight, no file over 10 MB, site under the release budget */
 let total = 0, big = [];
 (function sz(d) { for (const e of fs.readdirSync(path.join(ROOT, d), { withFileTypes: true })) { if (d === '' && /^(\.git|inbox)$/.test(e.name)) continue; const r = d ? d + '/' + e.name : e.name;
