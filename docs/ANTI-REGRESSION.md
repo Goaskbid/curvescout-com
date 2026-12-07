@@ -26,7 +26,9 @@ changed only to make it stricter, or with the owner's written approval recorded 
 | 18 | Images and assets | site-gates 18 | missing og:image or its file; `<img>` without alt |
 | 19 | Mobile layout | site-gates 19 + browser test | no viewport tag; horizontal scroll or overlap at 360/390/768/1280 px |
 | 20 | App functionality | browser tests | planner, ride, round trip, GPX import and export, pass page, navigator start |
-| 21 | Performance and budget | site-gates 20 + Lighthouse | site over 945 MiB, a file over 10 MB, an indexable HTML over 400 KB, render-blocking script in head |
+| 21 | Thursday Ride | site-gates 21 | an edition indexable or linked before its date |
+| 22 | Phone memory | browser test (iPhone profile) | a 10-day trip pushing the page above 700 MB |
+| 23 | Performance and budget | site-gates 20 + Lighthouse | site over 945 MiB, a file over 10 MB, an indexable HTML over 400 KB, render-blocking script in head |
 
 Browser tests and Lighthouse run before packaging (they need a browser); their results go into the release report.
 Content rules that the gates check are described in docs/SEO-STANDARD.md.

@@ -51,13 +51,16 @@ export async function run({ wait = true, commit = true } = {}) {
     const failed = Object.entries(gj.gates || {}).filter(([, v]) => v.failures.length).map(([k, v]) => ({ gate: k, failures: v.failures.length, first: v.failures.slice(0, 3) }));
     rep.offline = { exit: g.status, pages: gj.pages, indexable: gj.indexable, siteMiB: gj.siteMiB, failed };
     const coreBroken = failed.some(x => x.gate === '01-build');
+    /* Thursday runway: warn four weeks before the last written edition */
+    try { const th = JSON.parse(fs.readFileSync('data/thursday.json', 'utf8')); const last = (th.editions || []).slice(-1)[0];
+      if (last && (Date.parse(last.date) - Date.now()) / 864e5 < 28) rep.actions.push('Thursday Ride: the last written edition is ' + last.date + ' - new editions are needed'); } catch {}
     /* 3 live */
     let liveV = null; const until = Date.now() + (wait ? 14 * 60e3 : 0);
     do { const r = await get(HOST + '/sw.js?gate=' + Date.now(), 1); liveV = (r.text.match(/const V = '([^']+)'/) || [])[1] || null; if (liveV === V || Date.now() > until) break; await sleep(30e3); } while (true);
     rep.live.versionServed = liveV; rep.live.versionMatches = liveV === V;
     const reg = JSON.parse(fs.readFileSync('data/index/site-counts.json', 'utf8'));
-    const sm = (await get(HOST + '/sitemap.xml')).text; const parts = [...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
-    const sample = []; for (const p of parts.slice(0, 4)) { const t = (await get(p)).text; const locs = [...t.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]); if (locs.length) sample.push(locs[Math.floor(locs.length / 2)]); }
+    /* sample pages from the sitemap just built here (the live one can lag a few minutes behind) */
+    const sample = []; for (const f of fs.readdirSync('.').filter(f => /^sitemap-.*\.xml$/.test(f)).sort()) { const locs = [...fs.readFileSync(f, 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]); if (locs.length) sample.push(locs[Math.floor(locs.length / 2)].replace('https://curvescout.com', HOST)); }
     const urls = [HOST + '/', HOST + '/facts.html', HOST + '/compare/', HOST + '/de/', HOST + '/rides.html', HOST + '/passes/', ...sample];
     const checks = [];
     for (const u of urls) { const r = await get(u); const c = { url: u, status: r.status };

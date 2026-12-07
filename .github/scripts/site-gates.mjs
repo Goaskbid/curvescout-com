@@ -65,7 +65,7 @@ const missingFromSm = IDX.filter(f => !seen.has(urlOf(f))); missingFromSm.length
 /* 8 metadata: title and description present and unique among indexable pages; 9 one H1 and real text; 10 server-rendered */
 const T = new Map(), D = new Map();
 for (const f of IDX) { const s = P.get(f).s; const t = attr(s, /<title>([^<]*)<\/title>/); const d = attr(s, /<meta name="description" content="([^"]*)"/);
-  if (!t || t.trim().length < 10) fail('08-metadata', f + ' title missing'); else { (T.get(t) || T.set(t, []).get(t)).push(f); }
+  if (!t || t.trim().length < 10) fail('08-metadata', f + ' title missing'); else if ((t.match(/\(/g) || []).length !== (t.match(/\)/g) || []).length) fail('08-metadata', f + ' title cut off: ' + t); else { (T.get(t) || T.set(t, []).get(t)).push(f); }
   if (!d || d.trim().length < 50) fail('08-metadata', f + ' description missing or short'); else { (D.get(d) || D.set(d, []).get(d)).push(f); }
   const h1 = (s.match(/<h1[\s>]/g) || []).length; h1 === 1 ? pass('09-h1') : fail('09-h1', f + ' has ' + h1 + ' H1');
   const main = (s.match(/<main[\s\S]*?<\/main>/) || [s])[0]; const words = vis(main).split(' ').length; words >= 80 ? pass('10-server-rendered') : fail('10-server-rendered', f + ' only ' + words + ' words in the HTML'); }
@@ -91,13 +91,13 @@ for (const [f, p] of P) { if (p.stub) continue; for (const m of p.s.matchAll(/<s
 
 /* 13 count consistency: every page that states a headline count states the registry's number */
 const REG = JSON.parse(rd('data/index/site-counts.json')); const fmt = n => n.toLocaleString('en-US'); const fmtDe = n => n.toLocaleString('de-CH').replace(/[’']/g, '.');
-const CLAIMS = [[/([\d,.]+) rides? in ([\d,.]+) countries/gi, (a, b) => [a, b], [REG.ridesInPlanner, REG.countries]], [/([\d,.]+) Touren in ([\d,.]+) Ländern/gi, (a, b) => [a, b], [REG.ridesInPlanner, REG.countries]], [/([\d,.]{3,}) (?:mountain |Alpine )?passes (?:with their own page|we track|tracked|with a page)/gi, a => [a], [REG.passes]]];
+const CLAIMS = [[/([\d,.]+) rides? in ([\d,.]+) countries/gi, (a, b) => [a, b], [REG.ridesInPlanner, REG.countries]], [/([\d,.]+) Touren in ([\d,.]+) Ländern/gi, (a, b) => [a, b], [REG.ridesInPlanner, REG.countries]], [/<b class="num">([\d,]+)<\/b><span>countries/g, a => [a], [REG.countries], 1], [/<b class="num">([\d,]+)<\/b><span>rides<\/span>/g, a => [a], [REG.ridesInPlanner], 1], [/([\d,.]{3,}) (?:mountain |Alpine )?passes (?:with their own page|we track|tracked|with a page)/gi, a => [a], [REG.passes]]];
 for (const [f, p] of P) { if (p.stub) continue; const t = vis(p.s);
-  for (const [re, pick, want] of CLAIMS) for (const m of t.matchAll(re)) { const got = pick(m[1], m[2]).map(x => +x.replace(/[,.]/g, ''));
+  for (const [re, pick, want, raw] of CLAIMS) for (const m of (raw ? p.s : t).matchAll(re)) { const got = pick(m[1], m[2]).map(x => +x.replace(/[,.]/g, ''));
     got.every((g, i) => g === want[i]) ? pass('13-count-consistency') : fail('13-count-consistency', f + ': "' + m[0] + '" but the registry says ' + want.map(fmt).join(' / ')); } }
 
 /* 14 empty template variables and 15 placeholders / working titles in visible text of indexable pages */
-const TPL = /\{\{|\}\}|\$\{|\bundefined\b|\bNaN\b|\[object Object\]|\bnull\b(?! (?:hypothesis|island))/; const PH = /lorem ipsum|\bTODO\b|\bTBD\b|\bFIXME\b|\bXXX\b|\bplaceholder\b|\b(?:Seed|Scout) \d|short arc\b|\bSegment \d|Near Near/i; const PH2 = /Named road road/;
+const TPL = /\{\{|\}\}|\$\{|\bundefined\b|\bNaN\b|\[object Object\]|\bnull\b(?! (?:hypothesis|island))/; const PH = /lorem ipsum|\bTODO\b|\bTBD\b|\bFIXME\b|\bXXX\b|\bplaceholder\b|\b(?:Seed|Scout) \d|short arc\b|\bSegment \d|Near Near/i; const PH2 = /Named road road|\d h {2}(?:in|riding|of)/;
 for (const f of IDX) { const t = vis(P.get(f).s); const a = t.match(TPL), b = t.match(PH) || t.match(PH2);
   const dbl = [...P.get(f).s.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, '').matchAll(/>([^<]{8,})</g)].map(m => m[1].match(/\b([a-z]{4,}) \1\b/)).find(Boolean);
   dbl ? fail('15-placeholders', f + ': doubled word "' + dbl[0] + '"') : pass('15-placeholders');
@@ -119,6 +119,17 @@ for (const f of IDX) { const s = P.get(f).s; const og = attr(s, /<meta property=
   for (const m of s.matchAll(/<img\b[^>]*>/g)) /\salt="/.test(m[0]) ? pass('18-images') : fail('18-images', f + ' img without alt: ' + m[0].slice(0, 80));
   /<meta name="viewport" content="width=device-width/.test(s) ? pass('19-mobile') : fail('19-mobile', f + ' no viewport'); }
 
+/* 21 Thursday Ride: an edition before its date is not indexable and no server-rendered list links to it */
+if (ex('data/thursday.json')) { const TD = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Zurich' }).format(new Date());
+  const ed = JSON.parse(rd('data/thursday.json')).editions || []; const fut = ed.filter(e => e.date > TD).map(e => 'thursday/' + e.slug + '.html');
+  for (const f of fut) { const p = P.get(f); if (p && p.idx) fail('21-thursday', f + ' is indexable before its date'); else pass('21-thursday'); }
+  for (const e of ed) { const p = P.get('thursday/' + e.slug + '.html'); if (!p) { fail('21-thursday', 'edition page missing ' + e.slug); continue; }
+    const secs = p.s.match(/<section class="stop"[\s\S]*?<\/section>/g) || []; const empty = secs.filter(x => !/<p>/.test(x)).length;
+    secs.length && empty / secs.length <= 0.4 ? pass('21-thursday') : fail('21-thursday', e.slug + ' has ' + empty + ' of ' + secs.length + ' stops without text'); }
+  const futSet = new Set(fut.map(f => '/' + f));
+  for (const f of ['thursday.html', 'site-index.html', ...ed.filter(e => e.date <= TD).map(e => 'thursday/' + e.slug + '.html')]) { const p = P.get(f); if (!p) continue;
+    const html = p.s.replace(/<script[\s\S]*?<\/script>/g, ''); const bad = [...html.matchAll(/href="(\/thursday\/[^"]+)"/g)].map(m => m[1]).filter(h => futSet.has(h));
+    bad.length ? fail('21-thursday', f + ' links an edition before its date: ' + bad[0]) : pass('21-thursday'); } }
 /* 20 performance and GitHub budget: page weight, no file over 10 MB, site under the release budget */
 let total = 0, big = [];
 (function sz(d) { for (const e of fs.readdirSync(path.join(ROOT, d), { withFileTypes: true })) { if (d === '' && /^(\.git|inbox)$/.test(e.name)) continue; const r = d ? d + '/' + e.name : e.name;
