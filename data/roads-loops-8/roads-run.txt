@@ -1,165 +1,300 @@
-07:03:38 rides in the catalogue: 9145
-07:03:38 reading the Geofabrik region index
-07:03:41 network coverage: cs-autopilot (1).yml checks du [ "$S" -ge 950 ] - site 859.4 MiB (du), at most 945 MiB for road growth
-07:03:41 network coverage: Pages package 938465280 bytes of 1000000000 (exact tar), road files 338539808 bytes - road-file budget this run 397977376 bytes (59437568 bytes of room)
-07:03:41 network coverage: 34 regions left out at the size cap are worked again (budget 379.5 MB, last cap 377.3 MB)
-07:03:41 network coverage: 44_2 missing or changed - auvergne is built again
-07:03:41 network coverage: 47_5 missing or changed - franche-comte is built again
-07:03:41 network coverage: 43_4 missing or changed - provence-alpes-cote-d-azur is built again
-07:03:41 network coverage: 46_3 missing or changed - bourgogne is built again
-07:03:41 network coverage: 48_5 missing or changed - lorraine is built again
-07:03:41 network coverage: 49_6 missing or changed - saarland is built again
-07:03:41 network coverage: 47_5 missing or changed - champagne-ardenne is built again
-07:03:41 network coverage: 42_8 missing or changed - corse is built again
-07:03:41 network coverage: 49_6 missing or changed - rheinland-pfalz is built again
-07:03:41 network coverage: 49_6 missing or changed - luxembourg is built again
-07:03:41 network coverage: 43_2 missing or changed - languedoc-roussillon is built again
-07:03:41 network coverage: 45_0 missing or changed - limousin is built again
-07:03:41 network coverage: 51_10 missing or changed - hessen is built again
-07:03:41 network coverage: 41_12 missing or changed - centro is built again
-07:03:41 network coverage: 48_1 missing or changed - ile-de-france is built again
-07:03:41 network coverage: 46_0 missing or changed - centre is built again
-07:03:41 network coverage: 50_7 missing or changed - koeln-regbez is built again
-07:03:41 network coverage: 45_14 missing or changed - slovenia is built again
-07:03:41 network coverage: 43_-1 missing or changed - midi-pyrenees is built again
-07:03:41 network coverage: 49_1 missing or changed - picardie is built again
-07:03:41 network coverage: 51_7 missing or changed - arnsberg-regbez is built again
-07:03:41 network coverage: 50_13 missing or changed - karlovarsky is built again
-07:03:41 network coverage: 51_10 missing or changed - thueringen is built again
-07:03:41 network coverage: 51_6 missing or changed - limburg is built again
-07:03:41 network coverage: 49_14 missing or changed - jihocesky is built again
-07:03:41 network coverage: 51_6 missing or changed - duesseldorf-regbez is built again
-07:03:41 network coverage: 45_-1 missing or changed - poitou-charentes is built again
-07:03:41 network coverage: 51_6 missing or changed - muenster-regbez is built again
-07:03:41 network coverage: 43_-1 missing or changed - aquitaine is built again
-07:03:41 network coverage: 48_0 missing or changed - haute-normandie is built again
-07:03:41 network coverage: 51_8 missing or changed - detmold-regbez is built again
-07:03:41 network coverage: 42_16 missing or changed - croatia is built again
-07:03:41 network coverage: 41_2 missing or changed - cataluna is built again
-07:03:41 network coverage: 49_14 missing or changed - stredocesky is built again
-07:03:41 network coverage: 50_13 missing or changed - ustecky is built again
-07:03:41 network coverage: 50_13 missing or changed - sachsen is built again
-07:03:41 network coverage: 51_6 missing or changed - gelderland is built again
-07:03:41 network coverage: 49_16 missing or changed - vysocina is built again
-07:03:41 network coverage: 46_-1 missing or changed - pays-de-la-loire is built again
-07:03:41 network coverage: 52_5 missing or changed - utrecht is built again
-07:03:41 network coverage: 52_6 missing or changed - overijssel is built again
-07:03:41 network coverage: 51_10 missing or changed - sachsen-anhalt is built again
-07:03:41 network coverage: 52_4 missing or changed - zuid-holland is built again
-07:03:41 network coverage: 48_-1 missing or changed - basse-normandie is built again
-07:03:41 network coverage: 52_5 missing or changed - flevoland is built again
-07:03:41 network coverage: 49_16 missing or changed - jihomoravsky is built again
-07:03:41 network coverage: 51_10 missing or changed - niedersachsen is built again
-07:03:41 network coverage: 50_14 missing or changed - liberecky is built again
-07:03:41 network coverage: 49_16 missing or changed - pardubicky is built again
-07:03:41 network coverage: 52_6 missing or changed - drenthe is built again
-07:03:41 network coverage: 50_15 missing or changed - kralovehradecky is built again
-07:03:41 network coverage: 42_18 missing or changed - bosnia-herzegovina is built again
-07:03:41 network coverage: 52_4 missing or changed - noord-holland is built again
-07:03:41 network coverage: 51_0 missing or changed - kent is built again
-07:03:41 network coverage: 50_0 missing or changed - east-sussex is built again
-07:03:41 network coverage: 53_6 missing or changed - groningen is built again
-07:03:41 network coverage: 51_13 missing or changed - brandenburg is built again
-07:03:41 network coverage: 52_5 missing or changed - friesland is built again
-07:03:41 network coverage: 42_-3 missing or changed - navarra is built again
-07:03:41 network coverage: 49_17 missing or changed - zlinsky is built again
-07:03:41 network coverage: 38_1 missing or changed - islas-baleares is built again
-07:03:41 network coverage: 49_16 missing or changed - olomoucky is built again
-07:03:41 network coverage: 50_15 missing or changed - dolnoslaskie is built again
-07:03:41 network coverage: 50_-1 missing or changed - west-sussex is built again
-07:03:41 network coverage: 51_0 missing or changed - essex is built again
-07:03:41 network coverage: 53_10 missing or changed - hamburg is built again
-07:03:41 network coverage: 51_-1 missing or changed - greater-london is built again
-07:03:41 network coverage: 51_-1 missing or changed - surrey is built again
-07:03:41 network coverage: 52_0 missing or changed - suffolk is built again
-07:03:41 network coverage: 42_-3 missing or changed - pais-vasco is built again
-07:03:41 network coverage: 49_17 missing or changed - moravskoslezky is built again
-07:03:41 network coverage: 51_14 missing or changed - lubuskie is built again
-07:03:41 network coverage: 45_17 missing or changed - hungary is built again
-07:03:41 network coverage: 51_-1 missing or changed - hertfordshire is built again
-07:03:41 network coverage: 50_17 missing or changed - opolskie is built again
-07:03:41 network coverage: 50_-2 missing or changed - hampshire is built again
-07:03:41 network coverage: 49_-3 missing or changed - guernsey-jersey is built again
-07:03:41 network coverage: 47_-2 missing or changed - bretagne is built again
-07:03:41 network coverage: 53_10 missing or changed - schleswig-holstein is built again
-07:03:41 network coverage: 51_-1 missing or changed - berkshire is built again
-07:03:41 network coverage: 52_0 missing or changed - norfolk is built again
-07:03:41 network coverage: 51_-1 missing or changed - bedfordshire is built again
-07:03:41 network coverage: 52_-1 missing or changed - cambridgeshire is built again
-07:03:41 network coverage: 51_-1 missing or changed - buckinghamshire is built again
-07:03:41 network coverage: 41_19 missing or changed - montenegro is built again
-07:03:41 network coverage: 47_17 missing or changed - slovakia is built again
-07:03:41 network coverage: 53_10 missing or changed - mecklenburg-vorpommern is built again
-07:03:41 network coverage: 50_-2 missing or changed - dorset is built again
-07:03:41 network coverage: 38_-1 missing or changed - valencia is built again
-07:03:41 network coverage: 51_-2 missing or changed - oxfordshire is built again
-07:03:41 network coverage: 51_-2 missing or changed - wiltshire is built again
-07:03:41 network coverage: 49_18 missing or changed - slaskie is built again
-07:03:41 network coverage: 43_-4 missing or changed - cantabria is built again
-07:03:41 network coverage: 52_-1 missing or changed - northamptonshire is built again
-07:03:41 network coverage: 51_-2 missing or changed - gloucestershire is built again
-07:03:41 network coverage: 51_16 missing or changed - wielkopolskie is built again
-07:03:41 network coverage: 52_-1 missing or changed - lincolnshire is built again
-07:03:41 network coverage: 52_-2 missing or changed - warwickshire is built again
-07:03:41 network coverage: 42_21 missing or changed - serbia is built again
-07:03:41 network coverage: 52_-1 missing or changed - leicestershire is built again
-07:03:41 network coverage: 50_-3 missing or changed - somerset is built again
-07:03:41 network coverage: 49_19 missing or changed - malopolskie is built again
-07:03:41 network coverage: 52_14 missing or changed - zachodniopomorskie is built again
-07:03:41 network coverage: 52_-2 missing or changed - west-midlands is built again
-07:03:41 network coverage: 52_-3 missing or changed - worcestershire is built again
-07:03:41 network coverage: 50_-4 missing or changed - devon is built again
-07:03:41 network coverage: 52_-2 missing or changed - nottinghamshire is built again
-07:03:41 network coverage: 42_20 missing or changed - kosovo is built again
-07:03:41 network coverage: 52_-3 missing or changed - herefordshire is built again
-07:03:41 network coverage: 51_18 missing or changed - lodzkie is built again
-07:03:41 network coverage: 52_-2 missing or changed - derbyshire is built again
-07:03:41 network coverage: 52_-2 missing or changed - staffordshire is built again
-07:03:41 network coverage: 53_-1 missing or changed - east-yorkshire-with-hull is built again
-07:03:41 network coverage: 40_-4 missing or changed - madrid is built again
-07:03:41 network coverage: 53_-2 missing or changed - south-yorkshire is built again
-07:03:41 network coverage: 43_-5 missing or changed - asturias is built again
-07:03:41 network coverage: 52_-3 missing or changed - shropshire is built again
-07:03:41 network coverage: 50_19 missing or changed - swietokrzyskie is built again
-07:03:41 network coverage: 52_17 missing or changed - kujawsko-pomorskie is built again
-07:03:41 network coverage: 53_-2 missing or changed - west-yorkshire is built again
-07:03:41 network coverage: 53_-3 missing or changed - cheshire is built again
-07:03:41 network coverage: 49_-6 missing or changed - cornwall is built again
-07:03:41 network coverage: 37_-1 missing or changed - murcia is built again
-07:03:41 network coverage: 53_-3 missing or changed - greater-manchester is built again
-07:03:41 network coverage: 53_-2 missing or changed - north-yorkshire is built again
-07:03:41 network coverage: 54_10 missing or changed - denmark is built again
-07:03:41 network coverage: 41_20 missing or changed - macedonia is built again
-07:03:41 network coverage: 53_-4 missing or changed - merseyside is built again
-07:03:41 network coverage: 49_21 missing or changed - podkarpackie is built again
-07:03:41 network coverage: 51_-3 missing or changed - wales is built again
-07:03:41 network coverage: 53_17 missing or changed - pomorskie is built again
-07:03:41 network coverage: 35_14 missing or changed - malta is built again
-07:03:41 network coverage: 51_20 missing or changed - mazowieckie is built again
-07:03:41 network coverage: 50_21 missing or changed - lubelskie is built again
-07:03:41 network coverage: 41_-9 missing or changed - galicia is built again
-07:03:41 network coverage: 38_-6 missing or changed - extremadura is built again
-07:03:41 network coverage: 53_19 missing or changed - warminsko-mazurskie is built again
-07:03:41 network coverage: 35_10 missing or changed - tunisia is built again
-07:03:41 network coverage: 43_22 missing or changed - romania is built again
-07:03:41 network coverage: 36_-2 missing or changed - andalucia is built again
-07:03:41 network coverage: 52_22 missing or changed - podlaskie is built again
-07:03:41 network coverage: 41_23 missing or changed - bulgaria is built again
-07:03:41 network coverage: 43_8 missing or changed - nord-ovest is built again
-07:03:41 network coverage: 44_4 missing or changed - rhone-alpes is built again
-07:03:41 network coverage: 47_7 missing or changed - alsace is built again
-07:03:41 network coverage: 44_12 missing or changed - nord-est is built again
-07:03:41 network coverage: 49_12 missing or changed - plzensky is built again
-07:03:41 network coverage: 51_2 missing or changed - belgium is built again
-07:03:41 network coverage: 51_5 missing or changed - noord-brabant is built again
-07:03:41 network coverage: 51_3 missing or changed - zeeland is built again
-07:03:41 network coverage: 54_-2 missing or changed - durham is built again
-07:03:41 network coverage: 54_-2 missing or changed - tyne-and-wear is built again
-07:03:41 network coverage: 45_7 missing or changed - switzerland is built again
-07:03:41 network coverage: 46_10 missing or changed - austria is built again
-07:03:41 network coverage: 42_1 missing or changed - andorra is built again
-07:03:41 network coverage: 50_1 missing or changed - nord-pas-de-calais is built again
-07:03:41 network coverage: 41_-1 missing or changed - aragon is built again
-07:03:43 network coverage switzerland 46_8 45_7
-07:05:00 network: 46_8 - 1 superseded road pieces and 0 changed turn restrictions retired
-07:05:00 network (coverage): 2 squares written, 0 capped, 180 ways refused (access/class/direction), 10615 turn restrictions kept, 302 via-way restrictions not encoded
+08:13:15 network (coverage): 5 squares written, 0 capped, 3 ways refused (access/class/direction), 2518 turn restrictions kept, 32 via-way restrictions not encoded
+08:13:21 saved on disk - committed and pushed with the next 2-hourly push
+08:13:21 network coverage detmold-regbez 51_8 51_9 52_8
+08:14:44 network: 51_8 - 2 superseded road pieces and 0 changed turn restrictions retired
+08:14:44 network: 51_9 - 4 superseded road pieces and 0 changed turn restrictions retired
+08:14:45 network: 52_8 - 11 superseded road pieces and 0 changed turn restrictions retired
+08:14:45 network (coverage): 3 squares written, 0 capped, 9 ways refused (access/class/direction), 2582 turn restrictions kept, 73 via-way restrictions not encoded
+08:14:50 saved on disk - committed and pushed with the next 2-hourly push
+08:14:50 network coverage croatia 42_16 42_17 42_18 43_14 43_15 43_16 43_17 44_13 44_14 44_15 44_16 45_14 45_15 45_16 45_17 45_18 45_19 46_17 45_13 46_15 46_16 42_15
+08:16:41 network: 45_15 - 4 superseded road pieces and 0 changed turn restrictions retired
+08:16:41 network: 45_16 - 6 superseded road pieces and 0 changed turn restrictions retired
+08:16:41 network: 46_16 - 8 superseded road pieces and 0 changed turn restrictions retired
+08:16:41 network: 45_13 - 59 superseded road pieces and 0 changed turn restrictions retired
+08:16:41 network: 43_15 - 22 superseded road pieces and 5 changed turn restrictions retired
+08:16:41 network: 44_15 - 26 superseded road pieces and 0 changed turn restrictions retired
+08:16:41 network: 43_16 - 61 superseded road pieces and 0 changed turn restrictions retired
+08:16:41 network: 45_17 - 2 superseded road pieces and 0 changed turn restrictions retired
+08:16:41 network: 45_14 - 12 superseded road pieces and 0 changed turn restrictions retired
+08:16:41 network: 44_14 - 2 superseded road pieces and 0 changed turn restrictions retired
+08:16:41 network: 44_16 - 15 superseded road pieces and 0 changed turn restrictions retired
+08:16:41 network: 45_18 - 10 superseded road pieces and 0 changed turn restrictions retired
+08:16:41 network: 46_15 - 5 superseded road pieces and 0 changed turn restrictions retired
+08:16:41 network: 44_13 - 23 superseded road pieces and 0 changed turn restrictions retired
+08:16:41 network: 43_17 - 4 superseded road pieces and 0 changed turn restrictions retired
+08:16:42 network: 46_17 - 2 superseded road pieces and 0 changed turn restrictions retired
+08:16:42 network (coverage): 20 squares written, 0 capped, 180 ways refused (access/class/direction), 4019 turn restrictions kept, 42 via-way restrictions not encoded
+08:16:48 saved on disk - committed and pushed with the next 2-hourly push
+08:16:48 network coverage cataluna 40_1 40_2 40_0 41_2 41_3 41_1 42_3
+08:17:41 network: 41_2 - 2 superseded road pieces and 0 changed turn restrictions retired
+08:17:41 network: 41_1 - 2 superseded road pieces and 0 changed turn restrictions retired
+08:17:42 network (coverage): 5 squares written, 0 capped, 104 ways refused (access/class/direction), 19979 turn restrictions kept, 173 via-way restrictions not encoded
+08:17:48 saved on disk - committed and pushed with the next 2-hourly push
+08:17:48 network coverage stredocesky 49_14 50_13 50_14 50_15 49_13 49_15
+08:18:54 network: 50_14 - 10 superseded road pieces and 0 changed turn restrictions retired
+08:18:54 network: 49_14 - 7 superseded road pieces and 0 changed turn restrictions retired
+08:18:54 network: 50_15 - 5 superseded road pieces and 0 changed turn restrictions retired
+08:18:54 network: 49_15 - 5 superseded road pieces and 0 changed turn restrictions retired
+08:18:55 network: 49_13 - 5 superseded road pieces and 0 changed turn restrictions retired
+08:18:55 network: 50_13 - 1 superseded road pieces and 0 changed turn restrictions retired
+08:18:55 network (coverage): 6 squares written, 0 capped, 99 ways refused (access/class/direction), 3060 turn restrictions kept, 276 via-way restrictions not encoded
+08:19:01 saved on disk - committed and pushed with the next 2-hourly push
+08:19:01 network coverage ustecky 50_13 50_14
+08:20:25 network: 50_14 - 7 superseded road pieces and 0 changed turn restrictions retired
+08:20:25 network: 50_13 - 8 superseded road pieces and 0 changed turn restrictions retired
+08:20:25 network (coverage): 2 squares written, 0 capped, 43 ways refused (access/class/direction), 986 turn restrictions kept, 22 via-way restrictions not encoded
+08:20:32 saved on disk - committed and pushed with the next 2-hourly push
+08:20:32 network coverage sachsen 50_13 50_14 51_12 51_13 51_14 50_11 50_12
+08:22:00 network: 51_13 - 7 superseded road pieces and 1 changed turn restrictions retired
+08:22:00 network: 51_14 - 7 superseded road pieces and 0 changed turn restrictions retired
+08:22:00 network: 51_12 - 27 superseded road pieces and 0 changed turn restrictions retired
+08:22:00 network: 50_13 - 3 superseded road pieces and 0 changed turn restrictions retired
+08:22:00 network: 50_12 - 9 superseded road pieces and 0 changed turn restrictions retired
+08:22:01 network: 50_14 - 2 superseded road pieces and 0 changed turn restrictions retired
+08:22:01 network (coverage): 7 squares written, 0 capped, 74 ways refused (access/class/direction), 5411 turn restrictions kept, 125 via-way restrictions not encoded
+08:22:08 saved on disk - committed and pushed with the next 2-hourly push
+08:22:08 network coverage zeeland 51_4 51_3
+08:22:31 network: 51_4 - 2 superseded road pieces and 0 changed turn restrictions retired
+08:22:31 network (coverage): 2 squares written, 0 capped, 35 ways refused (access/class/direction), 834 turn restrictions kept, 20 via-way restrictions not encoded
+08:22:37 saved on disk - committed and pushed with the next 2-hourly push
+08:22:37 network coverage gelderland 51_6 52_5 52_6 51_5
+08:24:50 network: 51_6 - 2 superseded road pieces and 0 changed turn restrictions retired
+08:24:50 network: 52_6 - 1 superseded road pieces and 0 changed turn restrictions retired
+08:24:50 network: 52_5 - 5 superseded road pieces and 0 changed turn restrictions retired
+08:24:51 network: 51_5 - 26 superseded road pieces and 0 changed turn restrictions retired
+08:24:51 network (coverage): 4 squares written, 0 capped, 15 ways refused (access/class/direction), 2048 turn restrictions kept, 106 via-way restrictions not encoded
+08:24:57 saved on disk - committed and pushed with the next 2-hourly push
+08:24:57 network coverage vysocina 49_16 49_15
+08:25:19 network: 49_15 - 25 superseded road pieces and 0 changed turn restrictions retired
+08:25:20 network: 49_16 - 4 superseded road pieces and 0 changed turn restrictions retired
+08:25:20 network (coverage): 2 squares written, 0 capped, 4 ways refused (access/class/direction), 672 turn restrictions kept, 66 via-way restrictions not encoded
+08:25:26 saved on disk - committed and pushed with the next 2-hourly push
+08:25:26 network coverage pays-de-la-loire 46_-3 46_-2 46_-1 47_-3 47_-2 47_-1 47_0 48_-1 48_0
+08:28:28 network: 48_0 - 16 superseded road pieces and 0 changed turn restrictions retired
+08:28:29 network: 47_-2 - 19 superseded road pieces and 1 changed turn restrictions retired
+08:28:29 network: 46_-2 - 16 superseded road pieces and 0 changed turn restrictions retired
+08:28:29 network: 47_0 - 14 superseded road pieces and 0 changed turn restrictions retired
+08:28:29 network: 47_-3 - 3 superseded road pieces and 0 changed turn restrictions retired
+08:28:29 network: 47_-1 - 12 superseded road pieces and 0 changed turn restrictions retired
+08:28:30 network: 48_-1 - 33 superseded road pieces and 0 changed turn restrictions retired
+08:28:30 network: 46_-1 - 6 superseded road pieces and 0 changed turn restrictions retired
+08:28:30 network (coverage): 9 squares written, 0 capped, 30 ways refused (access/class/direction), 9572 turn restrictions kept, 285 via-way restrictions not encoded
+08:28:36 saved on disk - committed and pushed with the next 2-hourly push
+08:28:36 network coverage utrecht 52_5 51_5
+08:29:23 network: 52_5 - 24 superseded road pieces and 0 changed turn restrictions retired
+08:29:23 network (coverage): 2 squares written, 0 capped, 22 ways refused (access/class/direction), 1219 turn restrictions kept, 56 via-way restrictions not encoded
+08:29:29 saved on disk - committed and pushed with the next 2-hourly push
+08:29:29 network coverage overijssel 52_6
+08:30:07 network: 52_6 - 10 superseded road pieces and 0 changed turn restrictions retired
+08:30:07 network (coverage): 1 squares written, 0 capped, 3 ways refused (access/class/direction), 1952 turn restrictions kept, 40 via-way restrictions not encoded
+08:30:12 saved on disk - committed and pushed with the next 2-hourly push
+08:30:12 network coverage sachsen-anhalt 51_10 51_11 51_12 52_11 52_12
+08:31:58 network: 51_12 - 6 superseded road pieces and 0 changed turn restrictions retired
+08:31:59 network: 51_11 - 105 superseded road pieces and 0 changed turn restrictions retired
+08:31:59 network: 52_11 - 8 superseded road pieces and 0 changed turn restrictions retired
+08:31:59 network (coverage): 5 squares written, 0 capped, 62 ways refused (access/class/direction), 3337 turn restrictions kept, 55 via-way restrictions not encoded
+08:32:04 saved on disk - committed and pushed with the next 2-hourly push
+08:32:04 network coverage zuid-holland 52_3 52_4 51_4 51_3
+08:34:11 network: 51_4 - 223 superseded road pieces and 2 changed turn restrictions retired
+08:34:12 network: 52_4 - 139 superseded road pieces and 0 changed turn restrictions retired
+08:34:12 network (coverage): 3 squares written, 0 capped, 43 ways refused (access/class/direction), 3123 turn restrictions kept, 154 via-way restrictions not encoded
+08:34:17 saved on disk - committed and pushed with the next 2-hourly push
+08:34:17 network coverage basse-normandie 48_-2 48_-1 48_0 49_-2 49_-1 49_0
+08:35:03 network: 49_-1 - 8 superseded road pieces and 0 changed turn restrictions retired
+08:35:03 network: 49_0 - 1 superseded road pieces and 0 changed turn restrictions retired
+08:35:03 network: 48_-1 - 7 superseded road pieces and 0 changed turn restrictions retired
+08:35:03 network: 49_-2 - 2 superseded road pieces and 1 changed turn restrictions retired
+08:35:03 network: 48_0 - 17 superseded road pieces and 0 changed turn restrictions retired
+08:35:04 network: 48_-2 - 16 superseded road pieces and 1 changed turn restrictions retired
+08:35:04 network (coverage): 6 squares written, 0 capped, 13 ways refused (access/class/direction), 3554 turn restrictions kept, 33 via-way restrictions not encoded
+08:35:09 saved on disk - committed and pushed with the next 2-hourly push
+08:35:09 network coverage flevoland 52_5
+08:35:30 network: 52_5 - 14 superseded road pieces and 0 changed turn restrictions retired
+08:35:30 network (coverage): 1 squares written, 0 capped, 25 ways refused (access/class/direction), 789 turn restrictions kept, 15 via-way restrictions not encoded
+08:35:35 saved on disk - committed and pushed with the next 2-hourly push
+08:35:35 network coverage jihomoravsky 49_16 49_17 48_16 48_15 48_17
+08:36:04 network: 49_16 - 8 superseded road pieces and 0 changed turn restrictions retired
+08:36:05 network: 49_17 - 1 superseded road pieces and 0 changed turn restrictions retired
+08:36:05 network: 48_16 - 7 superseded road pieces and 0 changed turn restrictions retired
+08:36:05 network: 48_17 - 1 superseded road pieces and 0 changed turn restrictions retired
+08:36:05 network: 48_15 - 0 superseded road pieces and 2 changed turn restrictions retired
+08:36:05 network (coverage): 5 squares written, 0 capped, 30 ways refused (access/class/direction), 1565 turn restrictions kept, 58 via-way restrictions not encoded
+08:36:10 saved on disk - committed and pushed with the next 2-hourly push
+08:36:10 network coverage niedersachsen 51_9 51_10 52_6 52_7 52_8 52_9 52_10 53_6 53_7 53_8 53_9 53_10 53_11 54_7
+08:39:30 network: 52_8 - 7 superseded road pieces and 0 changed turn restrictions retired
+08:39:30 network: 53_9 - 7 superseded road pieces and 1 changed turn restrictions retired
+08:39:30 network: 53_8 - 22 superseded road pieces and 1 changed turn restrictions retired
+08:39:30 network: 53_10 - 2 superseded road pieces and 0 changed turn restrictions retired
+08:39:31 network: 52_9 - 21 superseded road pieces and 0 changed turn restrictions retired
+08:39:31 network: 51_9 - 3 superseded road pieces and 0 changed turn restrictions retired
+08:39:31 network: 51_10 - 1 superseded road pieces and 4 changed turn restrictions retired
+08:39:31 network: 52_10 - 22 superseded road pieces and 2 changed turn restrictions retired
+08:39:31 network: 53_7 - 0 superseded road pieces and 3 changed turn restrictions retired
+08:39:32 network: 52_6 - 1 superseded road pieces and 0 changed turn restrictions retired
+08:39:32 network: 53_11 - 2 superseded road pieces and 0 changed turn restrictions retired
+08:39:32 network (coverage): 13 squares written, 0 capped, 202 ways refused (access/class/direction), 13438 turn restrictions kept, 169 via-way restrictions not encoded
+08:39:38 saved on disk - committed and pushed with the next 2-hourly push
+08:39:38 network coverage liberecky 50_14 50_15
+08:39:59 network: 50_15 - 2 superseded road pieces and 0 changed turn restrictions retired
+08:39:59 network: 50_14 - 2 superseded road pieces and 0 changed turn restrictions retired
+08:39:59 network (coverage): 2 squares written, 0 capped, 8 ways refused (access/class/direction), 473 turn restrictions kept, 10 via-way restrictions not encoded
+08:40:04 saved on disk - committed and pushed with the next 2-hourly push
+08:40:04 network coverage pardubicky 49_16 50_16 49_15
+08:40:27 network: 49_16 - 16 superseded road pieces and 0 changed turn restrictions retired
+08:40:27 network: 50_16 - 2 superseded road pieces and 0 changed turn restrictions retired
+08:40:27 network: 49_15 - 12 superseded road pieces and 0 changed turn restrictions retired
+08:40:27 network (coverage): 3 squares written, 0 capped, 34 ways refused (access/class/direction), 1050 turn restrictions kept, 91 via-way restrictions not encoded
+08:40:32 saved on disk - committed and pushed with the next 2-hourly push
+08:40:32 network coverage drenthe 52_6 53_6
+08:41:08 network: 52_6 - 2 superseded road pieces and 0 changed turn restrictions retired
+08:41:08 network (coverage): 2 squares written, 0 capped, 14 ways refused (access/class/direction), 670 turn restrictions kept, 13 via-way restrictions not encoded
+08:41:13 saved on disk - committed and pushed with the next 2-hourly push
+08:41:13 network coverage kralovehradecky 50_15 50_16
+08:41:38 network: 50_15 - 8 superseded road pieces and 0 changed turn restrictions retired
+08:41:38 network (coverage): 2 squares written, 0 capped, 71 ways refused (access/class/direction), 513 turn restrictions kept, 10 via-way restrictions not encoded
+08:41:43 saved on disk - committed and pushed with the next 2-hourly push
+08:41:43 network coverage bosnia-herzegovina 42_18 43_16 43_17 43_18 43_19 44_15 44_16 44_17 44_18 44_19 45_15 45_16 45_17
+08:43:11 network: 43_18 - 2 superseded road pieces and 0 changed turn restrictions retired
+08:43:11 network: 44_18 - 2 superseded road pieces and 0 changed turn restrictions retired
+08:43:11 network: 44_17 - 7 superseded road pieces and 0 changed turn restrictions retired
+08:43:11 network: 43_17 - 5 superseded road pieces and 0 changed turn restrictions retired
+08:43:11 network: 45_15 - 2 superseded road pieces and 0 changed turn restrictions retired
+08:43:11 network: 44_15 - 5 superseded road pieces and 0 changed turn restrictions retired
+08:43:11 network: 42_18 - 2 superseded road pieces and 0 changed turn restrictions retired
+08:43:11 network: 44_19 - 9 superseded road pieces and 0 changed turn restrictions retired
+08:43:11 network: 45_17 - 1 superseded road pieces and 0 changed turn restrictions retired
+08:43:11 network (coverage): 13 squares written, 0 capped, 122 ways refused (access/class/direction), 958 turn restrictions kept, 21 via-way restrictions not encoded
+08:43:16 saved on disk - committed and pushed with the next 2-hourly push
+08:43:16 network coverage noord-holland 52_4 52_5 53_4
+08:45:01 network: 52_5 - 0 superseded road pieces and 1 changed turn restrictions retired
+08:45:02 network: 52_4 - 19 superseded road pieces and 0 changed turn restrictions retired
+08:45:02 network (coverage): 3 squares written, 0 capped, 100 ways refused (access/class/direction), 2003 turn restrictions kept, 121 via-way restrictions not encoded
+08:45:07 saved on disk - committed and pushed with the next 2-hourly push
+08:45:07 network coverage kent 51_0 51_1
+08:45:29 network: 51_0 - 27 superseded road pieces and 0 changed turn restrictions retired
+08:45:29 network (coverage): 2 squares written, 0 capped, 37 ways refused (access/class/direction), 909 turn restrictions kept, 66 via-way restrictions not encoded
+08:45:34 saved on disk - committed and pushed with the next 2-hourly push
+08:45:34 network coverage east-sussex 50_0
+08:45:43 network: 50_0 - 4 superseded road pieces and 0 changed turn restrictions retired
+08:45:43 network (coverage): 1 squares written, 0 capped, 8 ways refused (access/class/direction), 227 turn restrictions kept, 14 via-way restrictions not encoded
+08:45:48 saved on disk - committed and pushed with the next 2-hourly push
+08:45:48 network coverage groningen 53_6 53_7
+08:46:14 network: 53_6 - 5 superseded road pieces and 0 changed turn restrictions retired
+08:46:14 network (coverage): 2 squares written, 0 capped, 5 ways refused (access/class/direction), 762 turn restrictions kept, 26 via-way restrictions not encoded
+08:46:19 saved on disk - committed and pushed with the next 2-hourly push
+08:46:19 network coverage brandenburg 51_13 51_14 52_12 52_13 52_14 53_11 53_12 53_13 53_14
+08:48:36 network: 52_13 - 34 superseded road pieces and 0 changed turn restrictions retired
+08:48:36 network: 53_12 - 4 superseded road pieces and 0 changed turn restrictions retired
+08:48:36 network: 52_12 - 1 superseded road pieces and 0 changed turn restrictions retired
+08:48:36 network: 51_13 - 3 superseded road pieces and 0 changed turn restrictions retired
+08:48:36 network: 53_13 - 2 superseded road pieces and 0 changed turn restrictions retired
+08:48:36 network: 53_11 - 5 superseded road pieces and 0 changed turn restrictions retired
+08:48:36 network: 51_14 - 1 superseded road pieces and 0 changed turn restrictions retired
+08:48:36 network (coverage): 9 squares written, 0 capped, 90 ways refused (access/class/direction), 3255 turn restrictions kept, 119 via-way restrictions not encoded
+08:48:42 saved on disk - committed and pushed with the next 2-hourly push
+08:48:42 network coverage friesland 52_5 53_5 53_6
+08:49:23 network: 53_6 - 1 superseded road pieces and 0 changed turn restrictions retired
+08:49:23 network: 53_5 - 6 superseded road pieces and 0 changed turn restrictions retired
+08:49:23 network (coverage): 3 squares written, 0 capped, 53 ways refused (access/class/direction), 951 turn restrictions kept, 27 via-way restrictions not encoded
+08:49:29 saved on disk - committed and pushed with the next 2-hourly push
+08:49:29 network coverage navarra 42_-3 43_-2 42_-1 42_-2
+08:49:46 network: 42_-3 - 7 superseded road pieces and 0 changed turn restrictions retired
+08:49:46 network: 42_-2 - 7 superseded road pieces and 0 changed turn restrictions retired
+08:49:46 network: 43_-2 - 3 superseded road pieces and 0 changed turn restrictions retired
+08:49:46 network (coverage): 4 squares written, 0 capped, 1 ways refused (access/class/direction), 1643 turn restrictions kept, 14 via-way restrictions not encoded
+08:49:51 saved on disk - committed and pushed with the next 2-hourly push
+08:49:51 network coverage zlinsky 49_17 49_18 48_17
+08:50:13 network: 48_17 - 1 superseded road pieces and 0 changed turn restrictions retired
+08:50:13 network: 49_17 - 15 superseded road pieces and 0 changed turn restrictions retired
+08:50:13 network (coverage): 3 squares written, 0 capped, 18 ways refused (access/class/direction), 789 turn restrictions kept, 13 via-way restrictions not encoded
+08:50:18 saved on disk - committed and pushed with the next 2-hourly push
+08:50:18 network coverage islas-baleares 38_0 38_1 38_2 38_3 39_0 39_1 39_2 39_3 39_4 40_2 40_3 40_4
+08:50:44 network: 38_1 - 1 superseded road pieces and 0 changed turn restrictions retired
+08:50:44 network: 39_3 - 3 superseded road pieces and 0 changed turn restrictions retired
+08:50:45 network (coverage): 7 squares written, 0 capped, 7 ways refused (access/class/direction), 2113 turn restrictions kept, 5 via-way restrictions not encoded
+08:50:50 saved on disk - committed and pushed with the next 2-hourly push
+08:50:50 network coverage olomoucky 49_16 49_17 50_16 50_17
+08:51:14 network: 49_17 - 15 superseded road pieces and 0 changed turn restrictions retired
+08:51:15 network (coverage): 4 squares written, 0 capped, 9 ways refused (access/class/direction), 512 turn restrictions kept, 63 via-way restrictions not encoded
+08:51:20 saved on disk - committed and pushed with the next 2-hourly push
+08:51:20 network coverage dolnoslaskie 50_15 50_16 50_17 51_15 51_16 51_17
+08:52:50 network: 50_15 - 2 superseded road pieces and 0 changed turn restrictions retired
+08:52:50 network: 51_15 - 5 superseded road pieces and 0 changed turn restrictions retired
+08:52:50 network: 50_16 - 6 superseded road pieces and 0 changed turn restrictions retired
+08:52:50 network: 51_17 - 1 superseded road pieces and 0 changed turn restrictions retired
+08:52:51 network: 51_16 - 20 superseded road pieces and 1 changed turn restrictions retired
+08:52:51 network: 50_17 - 6 superseded road pieces and 0 changed turn restrictions retired
+08:52:51 network (coverage): 6 squares written, 0 capped, 46 ways refused (access/class/direction), 3143 turn restrictions kept, 215 via-way restrictions not encoded
+08:52:56 saved on disk - committed and pushed with the next 2-hourly push
+08:52:56 network coverage aragon 41_-1 41_-2 41_0
+08:53:38 network (coverage): 3 squares written, 0 capped, 30 ways refused (access/class/direction), 5093 turn restrictions kept, 90 via-way restrictions not encoded
+08:53:44 saved on disk - committed and pushed with the next 2-hourly push
+08:53:44 network coverage west-sussex 50_-1 51_-1
+08:54:11 network: 51_-1 - 9 superseded road pieces and 0 changed turn restrictions retired
+08:54:11 network: 50_-1 - 2 superseded road pieces and 0 changed turn restrictions retired
+08:54:11 network (coverage): 2 squares written, 0 capped, 22 ways refused (access/class/direction), 351 turn restrictions kept, 44 via-way restrictions not encoded
+08:54:18 saved on disk - committed and pushed with the next 2-hourly push
+08:54:18 network coverage essex 51_0 51_1
+08:54:46 network: 51_0 - 4 superseded road pieces and 0 changed turn restrictions retired
+08:54:47 network (coverage): 2 squares written, 0 capped, 28 ways refused (access/class/direction), 592 turn restrictions kept, 43 via-way restrictions not encoded
+08:54:53 saved on disk - committed and pushed with the next 2-hourly push
+08:54:53 network coverage hamburg 53_9 53_10
+08:55:15 network: 53_9 - 7 superseded road pieces and 1 changed turn restrictions retired
+08:55:16 network: 53_10 - 7 superseded road pieces and 0 changed turn restrictions retired
+08:55:16 network (coverage): 2 squares written, 0 capped, 83 ways refused (access/class/direction), 3724 turn restrictions kept, 272 via-way restrictions not encoded
+08:55:21 saved on disk - committed and pushed with the next 2-hourly push
+08:55:21 network coverage greater-london 51_-1 51_0
+08:56:10 network: 51_-1 - 71 superseded road pieces and 3 changed turn restrictions retired
+08:56:11 network: 51_0 - 10 superseded road pieces and 0 changed turn restrictions retired
+08:56:11 network (coverage): 2 squares written, 0 capped, 234 ways refused (access/class/direction), 4003 turn restrictions kept, 567 via-way restrictions not encoded
+08:56:17 saved on disk - committed and pushed with the next 2-hourly push
+08:56:17 network coverage surrey 51_-1
+08:56:41 network: 51_-1 - 8 superseded road pieces and 0 changed turn restrictions retired
+08:56:41 network (coverage): 1 squares written, 0 capped, 34 ways refused (access/class/direction), 509 turn restrictions kept, 49 via-way restrictions not encoded
+08:56:46 saved on disk - committed and pushed with the next 2-hourly push
+08:56:46 network coverage suffolk 52_0 52_1
+08:57:00 network: 52_1 - 9 superseded road pieces and 0 changed turn restrictions retired
+08:57:00 network: 52_0 - 16 superseded road pieces and 0 changed turn restrictions retired
+08:57:00 network (coverage): 2 squares written, 0 capped, 0 ways refused (access/class/direction), 272 turn restrictions kept, 17 via-way restrictions not encoded
+08:57:06 saved on disk - committed and pushed with the next 2-hourly push
+08:57:06 network coverage pais-vasco 42_-3 43_-4 43_-3 43_-2
+08:57:29 network: 43_-3 - 2 superseded road pieces and 0 changed turn restrictions retired
+08:57:29 network: 43_-2 - 13 superseded road pieces and 2 changed turn restrictions retired
+08:57:30 network: 42_-3 - 7 superseded road pieces and 0 changed turn restrictions retired
+08:57:30 network: 43_-4 - 1 superseded road pieces and 0 changed turn restrictions retired
+08:57:30 network (coverage): 4 squares written, 0 capped, 21 ways refused (access/class/direction), 5850 turn restrictions kept, 63 via-way restrictions not encoded
+08:57:35 saved on disk - committed and pushed with the next 2-hourly push
+08:57:35 network coverage sud 41_18 41_13 39_16 40_14 39_18 40_18 40_17 41_15 40_15 38_15 42_14 41_16 40_16 40_13 39_15 38_16 41_17 38_17 39_17 42_15 37_16
+09:00:08 network (coverage): 1 squares written, 0 capped, 308 ways refused (access/class/direction), 33011 turn restrictions kept, 1156 via-way restrictions not encoded
+09:00:14 saved on disk - committed and pushed with the next 2-hourly push
+09:00:14 network coverage moravskoslezky 49_17 49_18 50_17
+09:00:56 network: 49_17 - 15 superseded road pieces and 0 changed turn restrictions retired
+09:00:56 network: 49_18 - 18 superseded road pieces and 0 changed turn restrictions retired
+09:00:56 network: 50_17 - 1 superseded road pieces and 0 changed turn restrictions retired
+09:00:56 network (coverage): 3 squares written, 0 capped, 21 ways refused (access/class/direction), 1047 turn restrictions kept, 62 via-way restrictions not encoded
+09:01:02 saved on disk - committed and pushed with the next 2-hourly push
+09:01:02 network coverage isole 35_11 35_13 36_13 37_11 38_7 38_10 38_11 39_7 39_10 39_11 39_12 39_13 39_14 40_7 40_10 40_11 41_7 41_10 40_12 38_15 40_13 39_15 37_15 40_9 39_9 41_9 40_8 36_14 37_14 36_15 38_14 38_13 37_12 38_12 39_8 41_8 37_13 38_8 38_9 36_11 36_12 35_12
+09:03:06 network (coverage): 2 squares written, 0 capped, 215 ways refused (access/class/direction), 17095 turn restrictions kept, 165 via-way restrictions not encoded
+09:03:12 saved on disk - committed and pushed with the next 2-hourly push
+09:03:12 network coverage lubuskie 51_14 51_15 51_16 52_14 52_15
+09:03:43 network: 52_15 - 13 superseded road pieces and 0 changed turn restrictions retired
+09:03:43 network: 51_15 - 6 superseded road pieces and 0 changed turn restrictions retired
+09:03:44 network: 51_14 - 1 superseded road pieces and 0 changed turn restrictions retired
+09:03:44 network (coverage): 5 squares written, 0 capped, 22 ways refused (access/class/direction), 966 turn restrictions kept, 54 via-way restrictions not encoded
+09:03:49 saved on disk - committed and pushed with the next 2-hourly push
+09:03:49 network coverage hungary 45_17 45_18 46_17 46_18 46_19 46_20 46_21 47_18 47_19 47_20 47_21 47_22 48_19 48_20 48_21 48_22 47_16 47_17 46_16
+09:06:36 network: 46_18 - 2 superseded road pieces and 0 changed turn restrictions retired
+09:06:36 network: 47_19 - 11 superseded road pieces and 1 changed turn restrictions retired
+09:06:36 network: 45_18 - 2 superseded road pieces and 0 changed turn restrictions retired
+09:06:36 network: 46_17 - 1 superseded road pieces and 0 changed turn restrictions retired
+09:06:36 network: 47_18 - 4 superseded road pieces and 0 changed turn restrictions retired
+09:06:36 network: 47_16 - 7 superseded road pieces and 0 changed turn restrictions retired
+09:06:36 network: 47_17 - 9 superseded road pieces and 0 changed turn restrictions retired
+09:06:36 network: 46_19 - 5 superseded road pieces and 0 changed turn restrictions retired
+09:06:36 network: 47_20 - 2 superseded road pieces and 0 changed turn restrictions retired
+09:06:37 network: 48_21 - 1 superseded road pieces and 0 changed turn restrictions retired
+09:06:37 network: 47_21 - 1 superseded road pieces and 0 changed turn restrictions retired
+09:06:37 network: 46_20 - 3 superseded road pieces and 0 changed turn restrictions retired
+09:06:37 network: 46_21 - 1 superseded road pieces and 0 changed turn restrictions retired
+09:06:37 network: 47_22 - 1 superseded road pieces and 0 changed turn restrictions retired
+09:06:37 network (coverage): 19 squares written, 0 capped, 87 ways refused (access/class/direction), 16814 turn restrictions kept, 232 via-way restrictions not encoded
