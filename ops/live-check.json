@@ -1,22 +1,12 @@
 {
- "at": "2026-12-07T14:19:16.746Z",
+ "at": "2026-12-07T14:47:35.415Z",
  "version": "curvescout-app-r125-20261207",
  "offline": {
-  "exit": 1,
+  "exit": 0,
   "pages": 44307,
   "indexable": 5619,
-  "siteMiB": 932.3,
-  "failed": [
-   {
-    "gate": "07-sitemap",
-    "failures": 330,
-    "first": [
-     "listed but not indexable https://curvescout.com/chapters/agerisee-water-stop-0b60263a2915.html",
-     "listed but not indexable https://curvescout.com/chapters/ahrensburg-clean-exit-37616e656542.html",
-     "listed but not indexable https://curvescout.com/chapters/airolo-fuel-and-water-af67ad2ac7ed.html"
-    ]
-   }
-  ]
+  "siteMiB": 932.2,
+  "failed": []
  },
  "live": {
   "versionServed": "curvescout-app-r125-20261207",
@@ -124,7 +114,7 @@
     "ok": true
    },
    {
-    "url": "https://curvescout.com/this-page-does-not-exist-1796653288618.html",
+    "url": "https://curvescout.com/this-page-does-not-exist-1796654873832.html",
     "status": 404,
     "ok": true
    }
@@ -133,6 +123,8 @@
    "https://curvescout.com/read/lk/index.html"
   ]
  },
- "actions": [],
+ "actions": [
+  "sitemap rebuilt and published"
+ ],
  "status": "fail"
 }
