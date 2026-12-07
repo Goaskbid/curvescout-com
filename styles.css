@@ -1112,7 +1112,7 @@ body.mapOpen{overflow:hidden}
   .rbThumb{display:none!important}
   h1,h2,h3,h4{color:#000}}
 
-.rideChar h2{font:700 19px/1 'Barlow Condensed',Arial Narrow,sans-serif;text-transform:uppercase;color:#ff6a4d;margin:4px 0 10px}
+.rideChar h2{font:700 19px/1 'Bricolage Condensed',Arial Narrow,sans-serif;text-transform:uppercase;color:#ff6a4d;margin:4px 0 10px}
 .rideChar p{color:#c9c6bf;font-size:15px;line-height:1.7;margin:0 0 12px}
 .rideChar b{color:#f4f2ec}
 
@@ -1149,8 +1149,8 @@ body:has(#staleBar) .top{top:78px}
 .legalRow a{color:#ff6a4d;text-decoration:none;border-bottom:1px solid rgba(255,106,77,.4)}
 .legalRow a:hover{color:#fff}
 .legalBody{max-width:74ch;padding:8px 0 40px}
-.legalBody h1{font:700 italic 34px/1.06 'Barlow Condensed',Arial Narrow,sans-serif;text-transform:uppercase;margin:0 0 12px}
-.legalBody h2{font:700 19px/1.15 'Barlow Condensed',Arial Narrow,sans-serif;text-transform:uppercase;
+.legalBody h1{font:700 italic 34px/1.06 'Bricolage Condensed',Arial Narrow,sans-serif;text-transform:uppercase;margin:0 0 12px}
+.legalBody h2{font:700 19px/1.15 'Bricolage Condensed',Arial Narrow,sans-serif;text-transform:uppercase;
   color:#ff6a4d;margin:30px 0 8px;padding-top:14px;border-top:1px solid #1e2228}
 .legalBody p{color:#c9c6bf;line-height:1.72;margin:0 0 12px}
 .legalBody .lgLead{font-size:15px;color:#f4f2ec;background:#14161a;border-left:4px solid #e11b2b;
@@ -1189,7 +1189,7 @@ body:has(#staleBar) .top{top:78px}
 .mapNote .lgd.dim{color:#8f8c84;font-size:12px}
 
 /* ---- profile annotations: the summit and the passes, named on the chart ---- */
-.pfAnno{font:700 15px 'Barlow Condensed',Arial Narrow,sans-serif;text-transform:uppercase;letter-spacing:.02em;
+.pfAnno{font:700 15px 'Bricolage Condensed',Arial Narrow,sans-serif;text-transform:uppercase;letter-spacing:.02em;
   paint-order:stroke;stroke:#0b0c0e;stroke-width:4px;stroke-linejoin:round}
 .pfAnno.big{font-size:19px}
 .pfAnnoSub{font:500 11px system-ui,sans-serif;fill:#a9a69d;paint-order:stroke;stroke:#0b0c0e;stroke-width:3.5px}
@@ -1283,7 +1283,7 @@ body:has(#staleBar) .top{top:78px}
 .atrCard{display:flex;flex-direction:column;background:#14161a;border:1px solid #262a31;
   border-radius:14px;overflow:hidden;transition:border-color .16s,transform .16s}.atrCard:hover{border-color:#e11b2b;transform:translateY(-2px)}.atrPic.ph{opacity:.35;min-height:104px;display:flex;align-items:center;justify-content:center;font-size:34px;color:#31363f}
 .atrCard.noPic .atrPic{height:96px}
-.atrBody{padding:14px 16px 16px;display:flex;flex-direction:column;gap:7px}.atrBody h4{font-size:15px;font-weight:700;line-height:1.15;margin:0;font:700 15px/1.25 'Barlow Condensed',Arial Narrow,sans-serif;
+.atrBody{padding:14px 16px 16px;display:flex;flex-direction:column;gap:7px}.atrBody h4{font-size:15px;font-weight:700;line-height:1.15;margin:0;font:700 15px/1.25 'Bricolage Condensed',Arial Narrow,sans-serif;
   text-transform:uppercase;color:#f4f2ec;letter-spacing:.01em}.atrMeta{margin-top:3px;color:#8f8c84;font-size:12px;text-transform:uppercase;letter-spacing:.06em}.atrTxt{color:#a9a69d;font-size:13px;line-height:1.6;margin:0;
   display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
 .atrCard:hover .atrTxt{-webkit-line-clamp:unset;overflow:visible}.atrLinks{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto;padding-top:4px}
@@ -1427,12 +1427,12 @@ body:has(#staleBar) .top{top:78px}
   border:1px solid #31363f;border-radius:99px;padding:4px}
 .mapBar .lineMode button.on{background:#ff2d55;color:#0b0c0e}
 .pinStart{background:rgba(11,12,14,.86);color:#f4f2ec;border:1px solid #31363f;border-radius:99px;
-  padding:8px 14px;cursor:pointer;font:700 12px/1 'Barlow Condensed',sans-serif;
+  padding:8px 14px;cursor:pointer;font:700 12px/1 'Bricolage Condensed',sans-serif;
   text-transform:uppercase;letter-spacing:.06em;white-space:nowrap}
 .pinStart:hover{border-color:#ff2d55}
 .pinStart.on{background:#f2a71b;color:#0b0c0e;border-color:#f2a71b}.rideBtn{z-index:1100;background:rgba(11,12,14,.86);
   color:#f4f2ec;border:1px solid #31363f;border-radius:99px;padding:8px 15px;cursor:pointer;
-  font:700 13px/1 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.06em;position:static;left:auto;bottom:auto}
+  font:700 13px/1 'Bricolage Condensed',sans-serif;text-transform:uppercase;letter-spacing:.06em;position:static;left:auto;bottom:auto}
 
 @media(max-width:680px){.mapBar{gap:6px}.mapBar .lineMode button{padding:6px 10px;font-size:16px}}
 .rideBike .bkSpeed{stroke:#ff2d55;stroke-width:1.6;stroke-linecap:round;opacity:.85;
@@ -1481,7 +1481,7 @@ body:has(#staleBar) .top{top:78px}
 /* ---- the scenic badge ---- */
 .scenicTag span{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;
   background:rgba(11,12,14,.86);color:#fff;border-radius:99px;padding:3px 10px;
-  font:800 12px/1 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.07em;
+  font:800 12px/1 'Bricolage Condensed',sans-serif;text-transform:uppercase;letter-spacing:.07em;
   box-shadow:0 2px 8px rgba(0,0,0,.55)}
 .scenicTag.t-twisty span{border:1.5px solid #ff2d55;color:#ffd7de}
 .scenicTag.t-good span{border:1.5px solid #ffb300;color:#ffeec2}
@@ -1501,7 +1501,7 @@ body:has(#staleBar) .top{top:78px}
 .startPanel input:focus{outline:none;border-color:#ff2d55}
 .spRow{display:flex;gap:8px;margin-top:10px}
 .spRow button{flex:1;background:#ff2d55;color:#0b0c0e;border:0;border-radius:99px;padding:10px;
-  cursor:pointer;font:700 13px/1 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.06em}
+  cursor:pointer;font:700 13px/1 'Bricolage Condensed',sans-serif;text-transform:uppercase;letter-spacing:.06em}
 .spRow button:last-child{background:none;color:#c9c6bf;border:1px solid #31363f}
 .spHint{color:#8f8c84;font-size:12px;line-height:1.5;margin:10px 0 0}
 
@@ -1529,13 +1529,13 @@ body.mapOpen #buildBadge{display:none}
 /* ---- what the score has learned ---- */
 .liveTags{display:flex;gap:6px;flex-wrap:wrap;margin:2px 0 6px}
 .legendTag{background:rgba(6,42,30,.92);color:#7ee7bb;border:1px solid rgba(14,159,110,.7);border-radius:99px;
-  padding:3px 10px;font:800 12px/1 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.06em}
+  padding:3px 10px;font:800 12px/1 'Bricolage Condensed',sans-serif;text-transform:uppercase;letter-spacing:.06em}
 .liveTag{background:rgba(255,45,85,.12);border:1px solid rgba(255,45,85,.4);color:#ff8fa6;
   border-radius:99px;padding:3px 10px;font-size:12px}
 
 /* ---- where the day stops ---- */
 .restPin span{position:absolute;transform:translate(-50%,-120%);white-space:nowrap;
-  color:#8fd3f4;font:800 13px/1 'Barlow Condensed',sans-serif;letter-spacing:.06em;
+  color:#8fd3f4;font:800 13px/1 'Bricolage Condensed',sans-serif;letter-spacing:.06em;
   text-shadow:0 1px 4px rgba(0,0,0,.9)}
 .restPin i{font-style:normal;font-size:13px;opacity:.85}
 .restPin b{font-size:15px;opacity:.7}
@@ -1577,7 +1577,7 @@ body.mapOpen .speedKey span{font-size:15px}body.mapOpen .miniShow,body.mapOpen .
 .gpxCard p{color:#a9a69d;font-size:15px;line-height:1.6;margin:0 0 14px}
 .gpxCard button{display:block;width:100%;margin-top:8px;background:#ff2d55;color:#0b0c0e;
   border:0;border-radius:99px;padding:12px;cursor:pointer;
-  font:700 15px/1 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.06em}
+  font:700 15px/1 'Bricolage Condensed',sans-serif;text-transform:uppercase;letter-spacing:.06em}
 .gpxCard .gpxCancel{background:none;color:#a9a69d;border:1px solid #31363f}
 .camLaw{border-top:1px solid #262a31;margin-top:10px;padding-top:10px;color:#8f8c85}
 
@@ -1598,14 +1598,14 @@ body.mapOpen .speedKey span{font-size:15px}body.mapOpen .miniShow,body.mapOpen .
    a tail so it still reads as belonging to that spot. */
 .legendPin span{position:absolute;transform:translate(-50%,-165%);white-space:nowrap;
   background:rgba(6,42,30,.92);color:#7ee7bb;border:1px solid rgba(14,159,110,.7);border-radius:99px;
-  padding:3px 11px;font:800 12px/1 'Barlow Condensed',sans-serif;text-transform:uppercase;
+  padding:3px 11px;font:800 12px/1 'Bricolage Condensed',sans-serif;text-transform:uppercase;
   letter-spacing:.06em;box-shadow:0 2px 8px rgba(0,0,0,.6)}
 .regTag{font-style:normal;color:#8f8c84;font-size:13px;margin-left:6px}
 .regTag::before{content:'· '}
 
 /* ---- recommended, and the roads not yet ridden ---- */
 .recTag{background:#4fce7f;color:#06121a;border-radius:99px;padding:3px 11px;
-  font:800 12px/1 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.06em}
+  font:800 12px/1 'Bricolage Condensed',sans-serif;text-transform:uppercase;letter-spacing:.06em}
 .exLegends{margin:26px 0 0;background:#14161a;border:1px solid #262a31;
   border-left:4px solid #ffb300;border-radius:14px;padding:16px 19px}
 .exLegends h3{margin:0 0 6px;color:#f4f2ec;font-size:15px}
@@ -1675,7 +1675,7 @@ body.mapOpen .miniShow{bottom:auto;top:calc(50% - 90px);right:12px;z-index:2100}
 .adConsent a{color:#ffb300}
 .adConsent div{display:flex;gap:9px;justify-content:flex-end}
 .adConsent button{background:#1b1e24;color:#d7d4cc;border:1px solid #31363f;border-radius:99px;
-  padding:9px 17px;font:700 13px 'Barlow Condensed',sans-serif;text-transform:uppercase;
+  padding:9px 17px;font:700 13px 'Bricolage Condensed',sans-serif;text-transform:uppercase;
   letter-spacing:.05em;cursor:pointer}
 .adConsent button.p{background:#e6002e;border-color:#e6002e;color:#fff}
 /* an ad slot occupies no space at all until something is actually in it */
@@ -1686,7 +1686,7 @@ body.mapOpen .miniShow{bottom:auto;top:calc(50% - 90px);right:12px;z-index:2100}
 .adsbygoogle{display:block;margin:0;border:0;background:transparent;font:inherit}
 /* a button on the legal page - the withdraw-consent control */
 .lgBtn{background:#1b1e24;color:#d7d4cc;border:1px solid #31363f;border-radius:99px;
-  padding:8px 16px;font:700 13px 'Barlow Condensed',sans-serif;text-transform:uppercase;
+  padding:8px 16px;font:700 13px 'Bricolage Condensed',sans-serif;text-transform:uppercase;
   letter-spacing:.05em;cursor:pointer}
 .lgBtn:hover{border-color:#7a8190;color:#f4f2ec}
 
@@ -1694,10 +1694,10 @@ body.mapOpen .miniShow{bottom:auto;top:calc(50% - 90px);right:12px;z-index:2100}
 .flagOk{position:absolute;left:50%;transform:translateX(-50%);bottom:96px;z-index:2200;
   display:flex;align-items:center;gap:9px;background:#14161a;border:1px solid #31363f;
   border-radius:99px;padding:8px 10px 8px 16px;box-shadow:0 8px 26px rgba(0,0,0,.6)}
-.flagOk span{color:#f4f2ec;font:700 15px 'Barlow Condensed',sans-serif;text-transform:uppercase;
+.flagOk span{color:#f4f2ec;font:700 15px 'Bricolage Condensed',sans-serif;text-transform:uppercase;
   letter-spacing:.05em}
 .flagOk button{background:#e6002e;color:#fff;border:0;border-radius:99px;padding:8px 15px;
-  font:700 13px 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.05em;
+  font:700 13px 'Bricolage Condensed',sans-serif;text-transform:uppercase;letter-spacing:.05em;
   cursor:pointer}
 .flagOk button#flagNo{background:#1b1e24;color:#d7d4cc;border:1px solid #31363f}
 
@@ -1721,7 +1721,7 @@ body.mapOpen .miniShow{bottom:auto;top:calc(50% - 90px);right:12px;z-index:2100}
 
 /* ---- shared with a famous road ---- */
 .icTag{background:linear-gradient(90deg,#0e9f6e,#0b7a55);color:#fff;border-radius:99px;
-  padding:3px 11px;font:800 12px/1 'Barlow Condensed',sans-serif;text-transform:uppercase;
+  padding:3px 11px;font:800 12px/1 'Bricolage Condensed',sans-serif;text-transform:uppercase;
   letter-spacing:.05em;white-space:nowrap}
 .icBox{background:#14161a;border:1px solid #262a31;border-left:4px solid #0e9f6e;
   border-radius:14px;padding:15px 18px;margin:0 0 16px}
@@ -1790,7 +1790,7 @@ body.mapOpen .miniShow{bottom:auto;top:calc(50% - 90px);right:12px;z-index:2100}
 @media (prefers-reduced-motion: reduce){
   .rideBike .bkAxle,.rideBike .bkSpeed path{animation:none}
   .rideBike .bkSpeed path{opacity:.5}
-}.rideBike .bkZzz text{animation:bkDrift 2.6s ease-in-out infinite;fill:#7ee0c8;font:700 11px 'Barlow Condensed',sans-serif}.rideBike .bkStand{stroke:#7a8190;stroke-width:2;stroke-linecap:round;fill:none}/* ---- hover explainer ----
+}.rideBike .bkZzz text{animation:bkDrift 2.6s ease-in-out infinite;fill:#7ee0c8;font:700 11px 'Bricolage Condensed',sans-serif}.rideBike .bkStand{stroke:#7a8190;stroke-width:2;stroke-linecap:round;fill:none}/* ---- hover explainer ----
    Dark, narrow, and out of the way: it appears above the cursor so it never covers the
    thing you are pointing at, and it carries no close button because it needs none. */.rideBike .bkSuit{fill:url(#bkSuitG);stroke:#0b0c0e;stroke-width:.6}
 
@@ -1824,7 +1824,7 @@ body.mapOpen .miniShow{bottom:auto;top:calc(50% - 90px);right:12px;z-index:2100}
   .rideBike .bkRide{animation:none}
   .rideBike .bkLean,.rideBike .bkBody,.rideBike .bkHeadG{transition:none}
 }.footSocial{margin-bottom:16px;display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0 0 12px}
-.footSocial b{color:#8f8c84;font:700 12px 'Barlow Condensed',sans-serif;
+.footSocial b{color:#8f8c84;font:700 12px 'Bricolage Condensed',sans-serif;
   text-transform:uppercase;letter-spacing:.08em}
 .footSocial a{color:#a9a69d;font-size:13px;text-decoration:none;border-bottom:1px solid #31363f;
   padding-bottom:1px}
@@ -1849,7 +1849,7 @@ body.mapOpen .miniShow{bottom:auto;top:calc(50% - 90px);right:12px;z-index:2100}
 .helpBox ul{list-style:none;margin:0 0 8px;padding:0;display:flex;flex-wrap:wrap;gap:8px}
 .helpBox li{display:flex;flex-direction:column;gap:1px;background:#1b1e24;border:1px solid #31363f;
   border-radius:9px;padding:7px 12px;min-width:132px}
-.helpBox li b{color:#8f8c84;font:700 12px 'Barlow Condensed',sans-serif;
+.helpBox li b{color:#8f8c84;font:700 12px 'Bricolage Condensed',sans-serif;
   text-transform:uppercase;letter-spacing:.07em}
 .helpBox li span{color:#f4f2ec;font-size:15px}.rideClock{z-index:1100;background:rgba(11,12,14,.88);
   color:#f4f2ec;border:1px solid #31363f;border-radius:99px;padding:6px 13px;letter-spacing:.03em;pointer-events:none;position:static;left:auto;bottom:auto;font-size:13px;min-width:23ch;text-align:right;flex:0 0 auto;white-space:nowrap;
@@ -1911,7 +1911,7 @@ body.mapOpen .miniShow{bottom:auto;top:calc(50% - 90px);right:12px;z-index:2100}
    a long word may overflow a fraction, which is far better than a column of letters. */.miniInfo{padding:7px 9px;display:flex;flex-wrap:wrap;gap:4px 8px;background:#161a20;border-top:1px solid #3a414c}.miniDock .miWp{color:#d7d4cc}
 .miniDock .miWp b{color:#0b0c0e;background:#ff5a1f;border-radius:99px;
   min-width:15px;height:15px;display:inline-flex;align-items:center;justify-content:center;
-  font:800 12px/1 'Barlow Condensed',sans-serif}.miniDock .miBand{color:#7ee7bb}.miniDock .miNone{color:#8a8f98}
+  font:800 12px/1 'Bricolage Condensed',sans-serif}.miniDock .miBand{color:#7ee7bb}.miniDock .miNone{color:#8a8f98}
 /* clear of the minimap, whether or not the map is expanded */
 /* the !important rule is the one that actually decides where this button sits, so it is
    the one that must be tied to the dock's real height - a hard 206 here is what puts the
@@ -2005,7 +2005,7 @@ body.mapOpen #csLeadOpen{bottom:calc(78px + env(safe-area-inset-bottom)) !import
   .rideBike.mRace .bkWind path{animation:none;opacity:.4}
   .rideBike.atFinish .bkCloth{animation:none}
   .bkPlant{animation:none}
-}.mapBar .lineMode button{border:0;background:none;color:#c9c6bf;border-radius:99px;cursor:pointer;font:700 12px/1 'Barlow Condensed',sans-serif;
+}.mapBar .lineMode button{border:0;background:none;color:#c9c6bf;border-radius:99px;cursor:pointer;font:700 12px/1 'Bricolage Condensed',sans-serif;
   text-transform:uppercase;letter-spacing:.02em;white-space:normal;line-height:1.12;padding:7px 12px;font-size:16px}.csItem i sup{color:#8f8c84;margin-left:1px;font-size:11px}
 
 /* nowrap with no overflow handling: the text does not wrap AND cannot be scrolled to, so a
@@ -2026,9 +2026,9 @@ body.mapOpen #csLeadOpen{bottom:calc(78px + env(safe-area-inset-bottom)) !import
   border:1px solid #6b7684;
   box-shadow:0 0 0 1px rgba(255,255,255,.10), 0 8px 22px rgba(0,0,0,.7);
   color:#e8e5dd !important;
-  font:400 13px/1.42 'Barlow',system-ui,sans-serif !important;
+  font:400 13px/1.42 'Public Sans',system-ui,sans-serif !important;
   padding:7px 11px !important}.leaflet-tooltip.mapTip b{color:#ffffff !important;display:block;margin:0 0 2px;
-  font:700 15px/1.25 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.04em}.leaflet-tooltip.mapTip i{color:#8fe3c0 !important;display:block;font-style:normal;
+  font:700 15px/1.25 'Bricolage Condensed',sans-serif;text-transform:uppercase;letter-spacing:.04em}.leaflet-tooltip.mapTip i{color:#8fe3c0 !important;display:block;font-style:normal;
   font-size:12px;margin:1px 0 3px}
 
 
@@ -5629,3 +5629,6 @@ body.csSlimBoot #boot .bar{width:90px!important;height:3px!important}
 .raStreak{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:130px;text-align:center}
 .raFun .raStreak b{font:800 40px/1 var(--display,inherit)!important;color:#ffb84d!important}.raStreak span{font-size:13px;color:#b8bdc4}
 .evHead .evAll{margin-left:8px;font-size:13px;font-weight:600}
+
+/* r117 low sun on a single ride */
+.rbSun{margin:8px 0 0;font-size:14px;line-height:1.45;color:#ffd27a}

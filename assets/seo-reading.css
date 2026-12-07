@@ -27,3 +27,6 @@ a.cs-dl small{font-weight:400;opacity:.78;font-size:.82em}
 a.cs-dl:hover{border-color:#f39a9f;background:linear-gradient(160deg,rgba(243,154,159,.24),rgba(255,255,255,0))}
 .cs-analysis li b span{font-size:.62em;font-weight:600;opacity:.72;letter-spacing:0}
 .cs-pagehead{margin:1.4rem 0 .8rem}
+/* r118 type */
+body,body.cs-seo,.cs-seo,.cs-reader,main,button,input,select,textarea,.cs-seo input,.cs-seo textarea,.cs-seo button{font-family:'Public Sans',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+.cs-seo h1,.cs-seo h2,.cs-seo h3,h1,h2,h3{font-family:'Bricolage Condensed','Arial Narrow',Arial,sans-serif;letter-spacing:-.01em}

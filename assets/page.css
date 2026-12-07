@@ -9,15 +9,15 @@
 a{color:inherit}.w{max-width:1060px;margin:0 auto;padding:0 18px}
 header.top{border-bottom:1px solid var(--edge);background:rgba(11,12,14,.92);position:sticky;top:0;z-index:5}
 .topIn{display:flex;align-items:center;gap:12px;padding:12px 0}
-.brand{font:700 italic 1.25rem/1 'Barlow Condensed',Arial Narrow,sans-serif;text-transform:uppercase;text-decoration:none;letter-spacing:.02em}
+.brand{font:700 italic 1.25rem/1 'Bricolage Condensed',Arial Narrow,sans-serif;text-transform:uppercase;text-decoration:none;letter-spacing:.02em}
 .brand b{color:var(--red2)}.spacer{flex:1}
 .navl{color:var(--mut);text-decoration:none;font-size:.88rem;margin-right:14px}
 .navl:hover{color:var(--ink)}
 .cta{background:linear-gradient(180deg,var(--red2),var(--red));color:#fff;text-decoration:none;border-radius:99px;padding:9px 18px;font-weight:700;font-size:.88rem}
 nav.crumb{color:var(--dim);font-size:.82rem;padding:14px 0}
 nav.crumb a{color:var(--mut);text-decoration:none}nav.crumb a:hover{color:var(--ink)}
-h1{font:700 italic clamp(1.8rem,5vw,2.8rem)/1.05 'Barlow Condensed',Arial Narrow,sans-serif;text-transform:uppercase;margin:.2em 0}
-h2{font:700 1.35rem/1.2 'Barlow Condensed',Arial Narrow,sans-serif;text-transform:uppercase;margin:2rem 0 .6rem}
+h1{font:700 italic clamp(1.8rem,5vw,2.8rem)/1.05 'Bricolage Condensed',Arial Narrow,sans-serif;text-transform:uppercase;margin:.2em 0}
+h2{font:700 1.35rem/1.2 'Bricolage Condensed',Arial Narrow,sans-serif;text-transform:uppercase;margin:2rem 0 .6rem}
 h3{font:700 1.08rem/1.2 system-ui,sans-serif;margin:0}
 .lede{color:var(--mut);font-size:1.05rem;max-width:64ch}
 .grid{display:grid;gap:12px;grid-template-columns:1fr}@media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
@@ -36,21 +36,21 @@ h3{font:700 1.08rem/1.2 system-ui,sans-serif;margin:0}
 .hero figcaption{color:var(--dim);font-size:.72rem;padding:7px 12px}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:16px 0}
 .stat{background:var(--card);border:1px solid var(--edge);border-radius:10px;padding:12px}
-.stat b{display:block;font:700 1.3rem/1 'Barlow Condensed',Arial Narrow,sans-serif}
+.stat b{display:block;font:700 1.3rem/1 'Bricolage Condensed',Arial Narrow,sans-serif}
 .stat span{color:var(--dim);font-size:.68rem;text-transform:uppercase;letter-spacing:.1em}
 ol.book{list-style:none;padding:0;counter-reset:s}
 ol.book li{counter-increment:s;position:relative;padding:12px 0 12px 46px;border-bottom:1px solid var(--edge)}
-ol.book li:before{content:counter(s);position:absolute;left:0;top:12px;width:30px;height:30px;border-radius:99px;background:#0d0f12;border:1px solid var(--red);color:var(--red2);display:flex;align-items:center;justify-content:center;font:700 .85rem 'Barlow Condensed',sans-serif}
+ol.book li:before{content:counter(s);position:absolute;left:0;top:12px;width:30px;height:30px;border-radius:99px;background:#0d0f12;border:1px solid var(--red);color:var(--red2);display:flex;align-items:center;justify-content:center;font:700 .85rem 'Bricolage Condensed',sans-serif}
 ol.book b{font-size:1rem}ol.book span{color:var(--dim);font-size:.8rem;display:block}
 ol.book p{color:var(--mut);font-size:.88rem;margin:.4em 0 0}
 footer{border-top:1px solid var(--edge);margin-top:48px;padding:24px 0 40px;color:var(--dim);font-size:.82rem}
 footer a{color:var(--mut)}
 .kicker{color:var(--red);font-size:.76rem;text-transform:uppercase;letter-spacing:.16em;font-weight:600;margin:0 0 4px}
 .read{max-width:760px}
-.read h1{font:700 italic clamp(1.9rem,5vw,2.7rem)/1.05 'Barlow Condensed',Arial Narrow,sans-serif;text-transform:uppercase;margin:.1em 0 .3em}
+.read h1{font:700 italic clamp(1.9rem,5vw,2.7rem)/1.05 'Bricolage Condensed',Arial Narrow,sans-serif;text-transform:uppercase;margin:.1em 0 .3em}
 .read .tempt{font-size:1.22rem;line-height:1.55;color:#e6e3dc;font-style:italic;border-left:3px solid var(--red);padding-left:16px;margin:0 0 16px}
 .read .stand{color:var(--ink);font-size:1.05rem;font-weight:600;margin:0 0 18px}
-.read h2{font:700 1.3rem/1 'Barlow Condensed',Arial Narrow,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--red2,#ff3b47);margin:34px 0 10px}
+.read h2{font:700 1.3rem/1 'Bricolage Condensed',Arial Narrow,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--red2,#ff3b47);margin:34px 0 10px}
 .read h3{font:700 1.06rem/1.2 system-ui,sans-serif;margin:24px 0 6px}
 .read h3 span{color:var(--dim);font-weight:400;font-size:.85rem;margin-left:8px}
 .read p{color:#c9c6bf;line-height:1.75;margin:0 0 14px}
@@ -60,7 +60,7 @@ footer a{color:var(--mut)}
 .hl{display:flex;gap:14px;background:var(--card);border:1px solid var(--edge);border-radius:12px;padding:12px;margin-bottom:10px}
 .hl img,.hl .ph{width:160px;min-width:160px;height:112px;object-fit:cover;border-radius:9px;background:#0d0f12}
 .hl h4{margin:0;font-size:1.02rem;display:flex;align-items:center;gap:9px}
-.hl h4 b{background:var(--red);color:#fff;border-radius:99px;width:24px;height:24px;display:inline-flex;align-items:center;justify-content:center;font:700 .78rem 'Barlow Condensed',sans-serif;flex:0 0 auto}
+.hl h4 b{background:var(--red);color:#fff;border-radius:99px;width:24px;height:24px;display:inline-flex;align-items:center;justify-content:center;font:700 .78rem 'Bricolage Condensed',sans-serif;flex:0 0 auto}
 .hlm{color:var(--dim);font-size:.75rem;margin:3px 0 6px;text-transform:uppercase;letter-spacing:.06em}
 .hl p{font-size:.9rem;margin:0 0 8px}
 .hl a{color:#2bbfa4;font-size:.8rem;text-decoration:none}
@@ -199,3 +199,6 @@ a.cs-dl:hover{border-color:#f39a9f;background:linear-gradient(160deg,rgba(243,15
 /* r116 accessibility: the red "Open in the planner" button reaches 4.5:1 contrast; breadcrumb links are underlined */
 body .cs-prime-actions a.cs-app:first-child,body .cs-prime-actions a:first-child{background:#c8102e;border-color:#c8102e;color:#fff}
 nav.crumb a{text-decoration:underline;text-underline-offset:2px}
+/* r118 type */
+body,body.cs-seo,.cs-seo,.cs-reader,main,button,input,select,textarea,.cs-seo input,.cs-seo textarea,.cs-seo button{font-family:'Public Sans',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+.cs-seo h1,.cs-seo h2,.cs-seo h3,h1,h2,h3{font-family:'Bricolage Condensed','Arial Narrow',Arial,sans-serif;letter-spacing:-.01em}

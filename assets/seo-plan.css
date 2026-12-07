@@ -20,3 +20,6 @@ footer::after{content:"\00A9  2026 CurveScout \2013  Torsten Sauter, Meilen, Swi
 
 /* r81 audit: thumb-sized map zoom buttons on touch screens */
 @media (pointer:coarse){html body .maplibregl-ctrl-group button{width:40px;height:40px}}
+/* r118 type */
+body,body.cs-seo,.cs-seo,.cs-reader,main,button,input,select,textarea,.cs-seo input,.cs-seo textarea,.cs-seo button{font-family:'Public Sans',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+.cs-seo h1,.cs-seo h2,.cs-seo h3,h1,h2,h3{font-family:'Bricolage Condensed','Arial Narrow',Arial,sans-serif;letter-spacing:-.01em}

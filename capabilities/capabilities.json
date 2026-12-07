@@ -1,7 +1,7 @@
 {
  "site": "CurveScout",
  "url": "https://curvescout.com/",
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "note": "Editable register of what CurveScout does today. One entry per capability; status is live unless it says otherwise. Every new feature is added here in the same release. Coverage figures are the site's own counts on the date above.",
  "categories": [
   {
@@ -216,10 +216,16 @@
    "id": "low-sun",
    "cat": "trips",
    "name": "Low-sun warning",
-   "what": "With dates set, a leg that heads roughly into the sun when it is under 12 degrees is flagged on the stop it leads to, so a visor and sunglasses are ready.",
-   "coverage": "Trips with dates",
+   "what": "With dates set, a leg that heads roughly into the sun when it is under 12 degrees is flagged on the stop it leads to, so a visor and sunglasses are ready. On a single ride the roadbook warns the same way for today, from the departure time you set.",
+   "coverage": "Trips with dates; single rides (for today)",
    "link": "/#/trip",
-   "since": "2026-12-05"
+   "since": "2026-12-05",
+   "history": [
+    {
+     "date": "2026-12-06",
+     "change": "Also on single rides: the roadbook names the legs that head into a low sun at your departure time"
+    }
+   ]
   },
   {
    "id": "sunset",
