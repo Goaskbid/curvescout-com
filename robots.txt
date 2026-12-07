@@ -59,5 +59,9 @@ Disallow: /
 
 User-agent: *
 Allow: /
+Disallow: /ops/
+Disallow: /docs/
+Disallow: /AGENTS.md
+Disallow: /CHANGELOG.md
 
 Sitemap: https://curvescout.com/sitemap.xml

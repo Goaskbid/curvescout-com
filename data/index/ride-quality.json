@@ -1,0 +1,784 @@
+{
+ "paris-le-de-france-escapes-champagne-ridge-and-reims-long-day": {
+  "rule": "Q1",
+  "why": "Champagne Ridge and Reims Long Day promises a day ride but needs 14 h 29 of riding (797 km)"
+ },
+ "paris-provins-brie-backroads": {
+  "rule": "Q1",
+  "why": "Paris · Provins and Brie Backroads promises a day ride but needs 15 h 39 of riding (1093 km)"
+ },
+ "melbourne-victoria-mornington-peninsula-easy-scenic": {
+  "rule": "Q1",
+  "why": "Mornington Peninsula Easy Scenic promises a day ride but needs 15 h 19 of riding (870 km)"
+ },
+ "city-plovdiv-dayout": {
+  "rule": "Q1",
+  "why": "Plovdiv day out · Central Balkan - Sokolna Reserve promises a day ride but needs 12 h 34 of riding (501 km)"
+ },
+ "city-split-dayout": {
+  "rule": "Q1",
+  "why": "Split day out · The Cathedral of St James in Šibenik promises a day ride but needs 14 h 50 of riding (588 km)"
+ },
+ "city-guayaquil-dayout": {
+  "rule": "Q1",
+  "why": "Guayaquil day out · Segment Santa Martha - Santa Martha promises a day ride but needs 12 h 04 of riding (500 km)"
+ },
+ "city-podgorica-dayout": {
+  "rule": "Q1",
+  "why": "Podgorica day out · Lumi i gashit promises a day ride but needs 23 h 22 of riding (982 km)"
+ },
+ "city-tromso-longday": {
+  "rule": "Q1",
+  "why": "Tromso long day · Storsteinen promises a day ride but needs 13 h 15 of riding (779 km)"
+ },
+ "city-alesund-longday": {
+  "rule": "Q1",
+  "why": "Alesund long day · Urnes Stave Church promises a day ride but needs 18 h 25 of riding (846 km)"
+ },
+ "city-palma-longday": {
+  "rule": "Q1",
+  "why": "Palma long day · C3: Western Migjorn area promises a day ride but needs 27 h 31 of riding (1029 km)"
+ },
+ "viking-trail": {
+  "rule": "Q2",
+  "canonical": "core-viking-trail-to-l-anse-aux-meadows",
+  "why": "same ride as core-viking-trail-to-l-anse-aux-meadows (start, end, length and 80% of stops match)"
+ },
+ "greece-zagori-villages-loop": {
+  "rule": "Q2",
+  "canonical": "core-zagori-and-vikos-gorges",
+  "why": "same ride as core-zagori-and-vikos-gorges (start, end, length and 83% of stops match)"
+ },
+ "tasmania-great-eastern-drive": {
+  "rule": "Q2",
+  "canonical": "core-great-eastern-drive",
+  "why": "same ride as core-great-eastern-drive (start, end, length and 83% of stops match)"
+ },
+ "city-kiel-longday": {
+  "rule": "Q2",
+  "canonical": "kiel-eutin-luebeck-bay-old-road",
+  "why": "same ride as kiel-eutin-luebeck-bay-old-road (start, end, length and 100% of stops match)"
+ },
+ "outer-cape-dunes-road": {
+  "rule": "Q2",
+  "canonical": "core-outer-cape-dunes-run",
+  "why": "same ride as core-outer-cape-dunes-run (start, end, length and 100% of stops match)"
+ },
+ "city-lima-afternoon": {
+  "rule": "Q2",
+  "canonical": "city-lima-dayout",
+  "why": "same ride as city-lima-dayout (start, end, length and 67% of stops match)"
+ },
+ "city-chamonix-longday": {
+  "rule": "Q2",
+  "canonical": "city-chamonix-dayout",
+  "why": "same ride as city-chamonix-dayout (start, end, length and 100% of stops match)"
+ },
+ "city-timisoara-longday": {
+  "rule": "Q2",
+  "canonical": "city-timisoara-dayout",
+  "why": "same ride as city-timisoara-dayout (start, end, length and 83% of stops match)"
+ },
+ "city-barcelona-afternoon": {
+  "rule": "Q2",
+  "canonical": "city-barcelona-dayout",
+  "why": "same ride as city-barcelona-dayout (start, end, length and 78% of stops match)"
+ },
+ "city-aberystwyth-longday": {
+  "rule": "Q2",
+  "canonical": "city-aberystwyth-dayout",
+  "why": "same ride as city-aberystwyth-dayout (start, end, length and 89% of stops match)"
+ },
+ "city-cesky-krumlov-longday": {
+  "rule": "Q2",
+  "canonical": "city-cesky-krumlov-dayout",
+  "why": "same ride as city-cesky-krumlov-dayout (start, end, length and 89% of stops match)"
+ },
+ "coromandel-peninsula-loop": {
+  "rule": "Q2",
+  "canonical": "auckland-coromandel-peninsula-loop",
+  "why": "same ride as auckland-coromandel-peninsula-loop (start, end, length and 67% of stops match)"
+ },
+ "southern-scenic-route": {
+  "rule": "Q2",
+  "canonical": "legend-southern-scenic-route",
+  "why": "same ride as legend-southern-scenic-route (start, end, length and 80% of stops match)"
+ },
+ "id-trans-flores-highway": {
+  "rule": "Q2",
+  "canonical": "legend-flores-trans-island-highway",
+  "why": "same ride as legend-flores-trans-island-highway (start, end, length and 100% of stops match)"
+ },
+ "morocco-tizi-n-tichka": {
+  "rule": "Q2",
+  "canonical": "x-ma-tizi-ntichka-and-ait-benhaddou",
+  "why": "same ride as x-ma-tizi-ntichka-and-ait-benhaddou (start, end, length and 100% of stops match)"
+ },
+ "north-yungas-road": {
+  "rule": "Q2",
+  "canonical": "x-bo-la-paz-to-coroico-new-yungas-road",
+  "why": "same ride as x-bo-la-paz-to-coroico-new-yungas-road (start, end, length and 75% of stops match)"
+ },
+ "road-furka-grimsel-susten-pass-loop": {
+  "rule": "Q2",
+  "canonical": "three-passes-loop-susten-grimsel-furka",
+  "why": "same ride as three-passes-loop-susten-grimsel-furka (start, end, length and 100% of stops match)"
+ },
+ "tokyo-kanto-rides-boso-peninsula-pacific-sweep": {
+  "rule": "Q3",
+  "why": "the address names kanto, peninsula, pacific, sweep but the ride \"Yokosuka · Yoshii and Kashima-shi Loop\" visits none or few of them"
+ },
+ "lyon-rh-ne-alpes-rides-vanoise-gateway-overnight": {
+  "rule": "Q3",
+  "why": "the address names alpes, vanoise, gateway, overnight but the ride \"Tignieu · Boën-sur-Lignon and La Ricamarie Loop\" visits none or few of them"
+ },
+ "lyon-rh-ne-alpes-rides-loire-gorges-and-le-puy": {
+  "rule": "Q3",
+  "why": "the address names alpes, loire, gorges but the ride \"Saint-Jean-de-Bournay · Saint-Yan and Noirétable Loop\" visits none or few of them"
+ },
+ "new-york-hudson-valley-rides-taconic-parkway-backroads": {
+  "rule": "Q3",
+  "why": "the address names hudson, taconic, parkway but the ride \"Long Branch · Branford Center and Milford Loop\" visits none or few of them"
+ },
+ "new-york-hudson-valley-rides-catskills-high-peaks-sweep": {
+  "rule": "Q3",
+  "why": "the address names hudson, catskills, peaks, sweep but the ride \"Pelham Manor · Mendham and Lincroft Loop\" visits none or few of them"
+ },
+ "new-york-hudson-valley-rides-poconos-river-road": {
+  "rule": "Q3",
+  "why": "the address names hudson, poconos, river but the ride \"Fordham · Sayreville and Highlands Loop\" visits none or few of them"
+ },
+ "new-york-hudson-valley-rides-catskill-creek-and-kaaterskill": {
+  "rule": "Q3",
+  "why": "the address names hudson, catskill, creek, kaaterskill but the ride \"Sea Bright · Port Jervis and East Norwalk Loop\" visits none or few of them"
+ },
+ "berlin-motorcycle-escapes-saxon-switzerland-overnight": {
+  "rule": "Q3",
+  "why": "the address names motorcycle, saxon, switzerland, overnight but the ride \"Großbeeren · Waldsieversdorf and Oranienburg Loop\" visits none or few of them"
+ },
+ "madrid-central-spain-gredos-mountain-weekend": {
+  "rule": "Q3",
+  "why": "the address names central, spain, gredos, mountain but the ride \"Aranjuez · Torrecuadradilla and Sangarcía Loop\" visits none or few of them"
+ },
+ "munich-bavarian-alps-grossglockner-gateway-overnight": {
+  "rule": "Q3",
+  "why": "the address names bavarian, grossglockner, gateway, overnight but the ride \"Starnberg · Halfing and Au in der Hallertau Loop\" visits none or few of them"
+ },
+ "nice-c-te-d-azur-v-subie-and-tin-e-valleys": {
+  "rule": "Q3",
+  "why": "the address names subie, valleys but the ride \"Antibes · Finale Ligure and Borgio Loop\" visits none or few of them"
+ },
+ "san-francisco-bay-area-mount-hamilton-and-mines-road": {
+  "rule": "Q3",
+  "why": "the address names francisco, mount, hamilton, mines but the ride \"Alamo · Inverness and Boyes Hot Springs Loop\" visits none or few of them"
+ },
+ "san-francisco-bay-area-napa-silverado-trail-backroads": {
+  "rule": "Q3",
+  "why": "the address names francisco, silverado, trail but the ride \"East Palo Alto · Dixon and Allendale Loop\" visits none or few of them"
+ },
+ "san-francisco-bay-area-yosemite-tioga-overnight": {
+  "rule": "Q3",
+  "why": "the address names francisco, yosemite, tioga, overnight but the ride \"Pacifica · American Canyon and Pleasanton Loop\" visits none or few of them"
+ },
+ "seattle-pacific-northwest-mount-st-helens-windy-ridge": {
+  "rule": "Q3",
+  "why": "the address names pacific, northwest, mount, helens, windy, ridge but the ride \"Bonney Lake · Leavenworth and Sequim Loop\" visits none or few of them"
+ },
+ "seattle-pacific-northwest-chuckanut-drive-and-islands": {
+  "rule": "Q3",
+  "why": "the address names pacific, northwest, chuckanut, drive, islands but the ride \"Black Diamond · Sequim and Darrington Loop\" visits none or few of them"
+ },
+ "tokyo-kanto-rides-mount-haruna-and-ikaho-onsen-arc": {
+  "rule": "Q3",
+  "why": "the address names kanto, mount, haruna, ikaho, onsen but the ride \"Machida · Ōami and Satte Loop · short version\" visits none or few of them"
+ },
+ "tokyo-kanto-rides-tomiura-to-nojimazaki-cape-loop-arc": {
+  "rule": "Q3",
+  "why": "the address names kanto, tomiura, nojimazaki but the ride \"Kimitsu · Annaka and Enzan Loop · short version\" visits none or few of them"
+ },
+ "barcelona-catalonia-montseny-natural-park-arc": {
+  "rule": "Q3",
+  "why": "the address names catalonia, montseny, natural but the ride \"la Marina del Prat Vermell · Sant Martí Vell and Sant Aniol de Finestres Loop · short version\" visits none or few of them"
+ },
+ "cape-town-western-cape-clarence-drive-coastal-sweep-part-1": {
+  "rule": "Q3",
+  "why": "the address names western, clarence, drive, coastal, sweep but the ride \"Kraaifontein · Atlantis and Constantia Loop · part 1\" visits none or few of them"
+ },
+ "cape-town-western-cape-clarence-drive-coastal-sweep-part-2": {
+  "rule": "Q3",
+  "why": "the address names western, clarence, drive, coastal, sweep but the ride \"Kraaifontein · Atlantis and Constantia Loop · part 2\" visits none or few of them"
+ },
+ "cape-town-western-cape-west-coast-flower-road-part-1": {
+  "rule": "Q3",
+  "why": "the address names western, flower but the ride \"Constantia · Grabouw and Atlantis Loop · part 1\" visits none or few of them"
+ },
+ "melbourne-victoria-otways-rainforest-roads-arc": {
+  "rule": "Q3",
+  "why": "the address names victoria, otways, rainforest but the ride \"Point Cook · Gembrook and Wallan Loop · short version\" visits none or few of them"
+ },
+ "tokyo-kanto-rides-izu-skyline-and-jogasaki-coast": {
+  "rule": "Q4",
+  "miss": [
+   "skyline",
+   "jogasaki",
+   "coast"
+  ],
+  "why": "the address names skyline, jogasaki, coast but the ride \"Yashio · Itsukaichi and Fujisawa Loop\" does not go there"
+ },
+ "tokyo-kanto-rides-ashinoko-skyline-short-attack": {
+  "rule": "Q4",
+  "miss": [
+   "kanto",
+   "ashinoko",
+   "skyline"
+  ],
+  "why": "the address names kanto, ashinoko, skyline but the ride \"Sakado · Tateyama and Narutō Loop\" does not go there"
+ },
+ "tokyo-kanto-rides-bandai-azuma-skyline-weekend": {
+  "rule": "Q4",
+  "miss": [
+   "bandai",
+   "azuma",
+   "skyline"
+  ],
+  "why": "the address names bandai, azuma, skyline but the ride \"Honchō · Ōtsuki and Ōiso Loop\" does not go there"
+ },
+ "lyon-rh-ne-alpes-rides-bugey-lakes-and-jura-edge": {
+  "rule": "Q4",
+  "miss": [
+   "alpes",
+   "bugey",
+   "jura"
+  ],
+  "why": "the address names alpes, bugey, jura but the ride \"Épinouze · Marcigny and Valleiry Loop\" does not go there"
+ },
+ "lyon-rh-ne-alpes-rides-mont-ventoux-long-south-day": {
+  "rule": "Q4",
+  "miss": [
+   "alpes",
+   "mont",
+   "ventoux"
+  ],
+  "why": "the address names alpes, mont, ventoux but the ride \"Haute-Rivoire · Rives and Tossiat Loop\" does not go there"
+ },
+ "lyon-rh-ne-alpes-rides-vercors-balcony-roads": {
+  "rule": "Q4",
+  "miss": [
+   "alpes",
+   "vercors",
+   "balcony"
+  ],
+  "why": "the address names alpes, vercors, balcony but the ride \"Civrieux · Saint-Symphorien-sur-Coise and Vienne Loop\" does not go there"
+ },
+ "new-york-hudson-valley-rides-litchfield-hills-coffee-loop": {
+  "rule": "Q4",
+  "miss": [
+   "valley",
+   "litchfield",
+   "hills"
+  ],
+  "why": "the address names valley, litchfield, hills but the ride \"New Dorp Beach · Levittown and Ridgewood Loop\" does not go there"
+ },
+ "new-york-hudson-valley-rides-north-fork-lighthouse-easy-ride": {
+  "rule": "Q4",
+  "miss": [
+   "valley",
+   "fork",
+   "lighthouse"
+  ],
+  "why": "the address names valley, fork, lighthouse but the ride \"Parsippany · Fort Salonga and Sea Girt Loop\" does not go there"
+ },
+ "new-york-hudson-valley-rides-montauk-long-island-end-run": {
+  "rule": "Q4",
+  "miss": [
+   "valley",
+   "montauk",
+   "island"
+  ],
+  "why": "the address names valley, montauk, island but the ride \"Highlands · Hardwick and Saint James Loop\" does not go there"
+ },
+ "new-york-hudson-valley-rides-shawangunk-ridge-and-minnewaska": {
+  "rule": "Q4",
+  "miss": [
+   "shawangunk",
+   "ridge",
+   "minnewaska"
+  ],
+  "why": "the address names shawangunk, ridge, minnewaska but the ride \"Baldwin Harbor · Bradley Gardens and Kiryas Joel Loop\" does not go there"
+ },
+ "new-york-hudson-valley-rides-hudson-to-rhinebeck-food-ride": {
+  "rule": "Q4",
+  "miss": [
+   "hudson",
+   "rhinebeck",
+   "food"
+  ],
+  "why": "the address names hudson, rhinebeck, food but the ride \"Staten Island · Blauvelt and North Haledon Loop\" does not go there"
+ },
+ "new-york-hudson-valley-rides-hawk-s-nest-and-upper-delaware": {
+  "rule": "Q4",
+  "miss": [
+   "nest",
+   "upper",
+   "delaware"
+  ],
+  "why": "the address names nest, upper, delaware but the ride \"Kings Point · Manville and Little Silver Loop\" does not go there"
+ },
+ "new-york-hudson-valley-rides-bear-mountain-and-harriman-dawn": {
+  "rule": "Q4",
+  "miss": [
+   "bear",
+   "mountain",
+   "harriman"
+  ],
+  "why": "the address names bear, mountain, harriman but the ride \"Englewood Cliffs · Metuchen and Rumson Loop\" does not go there"
+ },
+ "barcelona-catalonia-cap-de-creus-coastal-ride": {
+  "rule": "Q4",
+  "miss": [
+   "catalonia",
+   "creus",
+   "coastal"
+  ],
+  "why": "the address names catalonia, creus, coastal but the ride \"Castelldefels · Canet de Mar and Castellar del Vallès Loop\" does not go there"
+ },
+ "berlin-motorcycle-escapes-m-ritz-national-park-long-day": {
+  "rule": "Q4",
+  "miss": [
+   "ritz",
+   "national",
+   "park"
+  ],
+  "why": "the address names ritz, national, park but the ride \"Bernau bei Berlin · Beelitz and Mittenwalde Loop\" does not go there"
+ },
+ "berlin-motorcycle-escapes-spreewald-canals-and-forest-roads": {
+  "rule": "Q4",
+  "miss": [
+   "spreewald",
+   "canals",
+   "forest"
+  ],
+  "why": "the address names spreewald, canals, forest but the ride \"Bernau bei Berlin · Nauen and Trebbin Loop\" does not go there"
+ },
+ "cape-town-western-cape-clarence-drive-coastal-sweep": {
+  "rule": "Q4",
+  "miss": [
+   "clarence",
+   "drive",
+   "coastal"
+  ],
+  "why": "the address names clarence, drive, coastal but the ride \"Kraaifontein · Atlantis and Constantia Loop\" does not go there"
+ },
+ "denver-colorado-rockies-million-dollar-highway-weekend": {
+  "rule": "Q4",
+  "miss": [
+   "million",
+   "dollar",
+   "highway"
+  ],
+  "why": "the address names million, dollar, highway but the ride \"Castle Rock · Fort Morgan and Estes Park Loop\" does not go there"
+ },
+ "denver-colorado-rockies-rocky-mountain-national-park-trail-ridge": {
+  "rule": "Q4",
+  "miss": [
+   "park",
+   "trail",
+   "ridge"
+  ],
+  "why": "the address names park, trail, ridge but the ride \"Aurora · Evergreen and Nederland Loop\" does not go there"
+ },
+ "denver-colorado-rockies-pikes-peak-and-deckers": {
+  "rule": "Q4",
+  "miss": [
+   "pikes",
+   "peak",
+   "deckers"
+  ],
+  "why": "the address names pikes, peak, deckers but the ride \"Ponderosa Park · Fraser and Kersey Loop\" does not go there"
+ },
+ "london-motorcycle-escapes-dorset-jurassic-coast-long-day": {
+  "rule": "Q4",
+  "miss": [
+   "dorset",
+   "jurassic",
+   "coast"
+  ],
+  "why": "the address names dorset, jurassic, coast but the ride \"Horsted Keynes · Buckingham and Thorpe le Soken Loop\" does not go there"
+ },
+ "milan-northern-italy-ticino-lakes-and-passes": {
+  "rule": "Q4",
+  "miss": [
+   "italy",
+   "ticino",
+   "passes"
+  ],
+  "why": "the address names italy, ticino, passes but the ride \"Motta Visconti · Soresina and Valmadrera-Caserta Loop\" does not go there"
+ },
+ "munich-bavarian-alps-allg-u-high-roads": {
+  "rule": "Q4",
+  "miss": [
+   "bavarian",
+   "alps",
+   "allg"
+  ],
+  "why": "the address names bavarian, alps, allg but the ride \"Rottach-Egern · Johanniskirchen and Donauwörth Loop\" does not go there"
+ },
+ "munich-bavarian-alps-walchensee-and-kochelsee-sweep": {
+  "rule": "Q4",
+  "miss": [
+   "alps",
+   "walchensee",
+   "kochelsee"
+  ],
+  "why": "the address names alps, walchensee, kochelsee but the ride \"Neufahrn bei Freising · Herrsching am Ammersee and Holzkirchen Loop\" does not go there"
+ },
+ "oslo-norway-scenic-roads-rondane-scenic-route": {
+  "rule": "Q4",
+  "miss": [
+   "oslo",
+   "norway",
+   "rondane"
+  ],
+  "why": "the address names oslo, norway, rondane but the ride \"Kirkebygda · Flå and Kongsvinger Loop\" does not go there"
+ },
+ "oslo-norway-scenic-roads-atlantic-road-coastal-bridges": {
+  "rule": "Q4",
+  "miss": [
+   "atlantic",
+   "coastal",
+   "bridges"
+  ],
+  "why": "the address names atlantic, coastal, bridges but the ride \"Kløfta · Vikersund and Tofte Loop\" does not go there"
+ },
+ "prague-bohemia-koko-nsko-sandstone-roads": {
+  "rule": "Q4",
+  "miss": [
+   "koko",
+   "nsko",
+   "sandstone"
+  ],
+  "why": "the address names koko, nsko, sandstone but the ride \"Votice · Dvůr Králové nad Labem and Litvínov Loop\" does not go there"
+ },
+ "queenstown-south-island-lindis-pass-and-tekapo": {
+  "rule": "Q4",
+  "miss": [
+   "lindis",
+   "pass",
+   "tekapo"
+  ],
+  "why": "the address names lindis, pass, tekapo but the ride \"Kingston · Wanaka and Queenstown Loop\" does not go there"
+ },
+ "queenstown-south-island-haast-pass-west-coast": {
+  "rule": "Q4",
+  "miss": [
+   "haast",
+   "pass",
+   "coast"
+  ],
+  "why": "the address names haast, pass, coast but the ride \"Kingston · Te Anau and Wanaka Loop\" does not go there"
+ },
+ "rome-central-italy-tuscany-val-d-orcia-overnight": {
+  "rule": "Q4",
+  "miss": [
+   "tuscany",
+   "orcia",
+   "overnight"
+  ],
+  "why": "the address names tuscany, orcia, overnight but the ride \"Anzio · Castelvecchio Calvisio and Canino Loop\" does not go there"
+ },
+ "seoul-south-korea-danyang-river-and-passes": {
+  "rule": "Q4",
+  "miss": [
+   "danyang",
+   "river",
+   "passes"
+  ],
+  "why": "the address names danyang, river, passes but the ride \"Anyang-si · Yangp'yŏng and Beobwon Loop\" does not go there"
+ },
+ "vancouver-british-columbia-kootenay-rockies-weekend": {
+  "rule": "Q4",
+  "miss": [
+   "columbia",
+   "kootenay",
+   "rockies"
+  ],
+  "why": "the address names columbia, kootenay, rockies but the ride \"Richmond · Maple Ridge and Lions Bay Loop\" does not go there"
+ },
+ "vancouver-british-columbia-mount-baker-cross-border-loop": {
+  "rule": "Q4",
+  "miss": [
+   "baker",
+   "cross",
+   "border"
+  ],
+  "why": "the address names baker, cross, border but the ride \"Richmond · Squamish and Aldergrove Loop\" does not go there"
+ },
+ "tokyo-kanto-rides-okutama-and-chichibu-forest-roads-arc": {
+  "rule": "Q4",
+  "miss": [
+   "okutama",
+   "chichibu",
+   "forest"
+  ],
+  "why": "the address names okutama, chichibu, forest but the ride \"Honchō · Hadano and Nagatoro Loop · short version\" does not go there"
+ },
+ "tokyo-kanto-rides-venus-line-long-day-arc": {
+  "rule": "Q4",
+  "miss": [
+   "kanto",
+   "venus",
+   "line"
+  ],
+  "why": "the address names kanto, venus, line but the ride \"Ōme · Minamibōsō and Narita Loop · short version\" does not go there"
+ },
+ "tokyo-kanto-rides-gunma-three-mountain-day-arc": {
+  "rule": "Q4",
+  "miss": [
+   "kanto",
+   "gunma",
+   "mountain"
+  ],
+  "why": "the address names kanto, gunma, mountain but the ride \"Machida · Ishige and Kukichūō Loop · short version\" does not go there"
+ },
+ "tokyo-kanto-rides-shosenkyo-gorge-and-lake-kawaguchi-arc": {
+  "rule": "Q4",
+  "miss": [
+   "shosenkyo",
+   "gorge",
+   "kawaguchi"
+  ],
+  "why": "the address names shosenkyo, gorge, kawaguchi but the ride \"Matsudo · Uenohara and Zushi Loop · short version\" does not go there"
+ },
+ "auckland-new-zealand-northland-bay-of-islands-weekend-part-2": {
+  "rule": "Q4",
+  "miss": [
+   "zealand",
+   "northland",
+   "islands"
+  ],
+  "why": "the address names zealand, northland, islands but the ride \"Pakuranga · Parakai and Warkworth Loop · part 2\" does not go there"
+ },
+ "auckland-new-zealand-northland-bay-of-islands-weekend-arc": {
+  "rule": "Q4",
+  "miss": [
+   "zealand",
+   "northland",
+   "islands"
+  ],
+  "why": "the address names zealand, northland, islands but the ride \"Pakuranga · Parakai and Warkworth Loop · short version\" does not go there"
+ },
+ "auckland-new-zealand-east-cape-long-adventure-arc": {
+  "rule": "Q4",
+  "miss": [
+   "zealand",
+   "cape",
+   "adventure"
+  ],
+  "why": "the address names zealand, cape, adventure but the ride \"Titirangi · Thames and Warkworth Loop · short version\" does not go there"
+ },
+ "bangkok-thailand-ayutthaya-river-easy-ride-part-2": {
+  "rule": "Q4",
+  "miss": [
+   "thailand",
+   "ayutthaya",
+   "river"
+  ],
+  "why": "the address names thailand, ayutthaya, river but the ride \"Sai Mai · Nakhon Pathom and Samut Sakhon Loop · part 2\" does not go there"
+ },
+ "bangkok-thailand-mae-hong-son-fly-ride-route-part-1": {
+  "rule": "Q4",
+  "miss": [
+   "bangkok",
+   "thailand",
+   "hong"
+  ],
+  "why": "the address names bangkok, thailand, hong but the ride \"Krathum Baen · Bang Pakong and Khlong Luang Loop · part 1\" does not go there"
+ },
+ "bangkok-thailand-mae-hong-son-fly-ride-route-part-2": {
+  "rule": "Q4",
+  "miss": [
+   "bangkok",
+   "thailand",
+   "hong"
+  ],
+  "why": "the address names bangkok, thailand, hong but the ride \"Krathum Baen · Bang Pakong and Khlong Luang Loop · part 2\" does not go there"
+ },
+ "barcelona-catalonia-pyrenees-n-260-weekend-part-1": {
+  "rule": "Q4",
+  "miss": [
+   "barcelona",
+   "catalonia",
+   "pyrenees"
+  ],
+  "why": "the address names barcelona, catalonia, pyrenees but the ride \"Mataró · Cunit and Aguilar de Segarra Loop · part 1\" does not go there"
+ },
+ "barcelona-catalonia-pyrenees-n-260-weekend-arc": {
+  "rule": "Q4",
+  "miss": [
+   "barcelona",
+   "catalonia",
+   "pyrenees"
+  ],
+  "why": "the address names barcelona, catalonia, pyrenees but the ride \"Mataró · Cunit and Aguilar de Segarra Loop · short version\" does not go there"
+ },
+ "berlin-motorcycle-escapes-scharm-tzelsee-water-loop-part-3": {
+  "rule": "Q4",
+  "miss": [
+   "scharm",
+   "tzelsee",
+   "water"
+  ],
+  "why": "the address names scharm, tzelsee, water but the ride \"Nauen · Lübbenau and Neulewin Loop · part 3\" does not go there"
+ },
+ "berlin-motorcycle-escapes-scharm-tzelsee-water-loop-arc": {
+  "rule": "Q4",
+  "miss": [
+   "scharm",
+   "tzelsee",
+   "water"
+  ],
+  "why": "the address names scharm, tzelsee, water but the ride \"Nauen · Lübbenau and Neulewin Loop · short version\" does not go there"
+ },
+ "berlin-motorcycle-escapes-lusatia-lakes-and-tagebau-views-part-1": {
+  "rule": "Q4",
+  "miss": [
+   "lusatia",
+   "tagebau",
+   "views"
+  ],
+  "why": "the address names lusatia, tagebau, views but the ride \"Spreenhagen · Breddin and Golzow Loop · part 1\" does not go there"
+ },
+ "berlin-motorcycle-escapes-lusatia-lakes-and-tagebau-views-part-2": {
+  "rule": "Q4",
+  "miss": [
+   "lusatia",
+   "tagebau",
+   "views"
+  ],
+  "why": "the address names lusatia, tagebau, views but the ride \"Spreenhagen · Breddin and Golzow Loop · part 2\" does not go there"
+ },
+ "berlin-motorcycle-escapes-lusatia-lakes-and-tagebau-views-arc": {
+  "rule": "Q4",
+  "miss": [
+   "lusatia",
+   "tagebau",
+   "views"
+  ],
+  "why": "the address names lusatia, tagebau, views but the ride \"Spreenhagen · Breddin and Golzow Loop · short version\" does not go there"
+ },
+ "berlin-motorcycle-escapes-barnim-forest-and-werbellinsee-part-1": {
+  "rule": "Q4",
+  "miss": [
+   "barnim",
+   "forest",
+   "werbellinsee"
+  ],
+  "why": "the address names barnim, forest, werbellinsee but the ride \"Kremmen · Schlieben and Słubice Loop · part 1\" does not go there"
+ },
+ "berlin-motorcycle-escapes-barnim-forest-and-werbellinsee-arc": {
+  "rule": "Q4",
+  "miss": [
+   "barnim",
+   "forest",
+   "werbellinsee"
+  ],
+  "why": "the address names barnim, forest, werbellinsee but the ride \"Kremmen · Schlieben and Słubice Loop · short version\" does not go there"
+ },
+ "berlin-motorcycle-escapes-uckermark-lakes-quiet-day-part-1": {
+  "rule": "Q4",
+  "miss": [
+   "berlin",
+   "uckermark"
+  ],
+  "why": "the address names berlin, uckermark but the ride \"Potsdam · Berkenbrück and Marienwerder Loop · part 1\" does not go there"
+ },
+ "berlin-motorcycle-escapes-uckermark-lakes-quiet-day-part-2": {
+  "rule": "Q4",
+  "miss": [
+   "berlin",
+   "uckermark"
+  ],
+  "why": "the address names berlin, uckermark but the ride \"Potsdam · Berkenbrück and Marienwerder Loop · part 2\" does not go there"
+ },
+ "cape-town-western-cape-west-coast-flower-road-arc": {
+  "rule": "Q4",
+  "miss": [
+   "cape",
+   "coast",
+   "flower"
+  ],
+  "why": "the address names cape, coast, flower but the ride \"Constantia · Grabouw and Atlantis Loop · short version\" does not go there"
+ },
+ "denver-colorado-rockies-million-dollar-highway-weekend-part-2": {
+  "rule": "Q4",
+  "miss": [
+   "million",
+   "dollar",
+   "highway"
+  ],
+  "why": "the address names million, dollar, highway but the ride \"Castle Rock · Fort Morgan and Estes Park Loop · part 2\" does not go there"
+ },
+ "london-motorcycle-escapes-essex-saltmarsh-and-suffolk-villages-arc": {
+  "rule": "Q4",
+  "miss": [
+   "saltmarsh",
+   "suffolk",
+   "villages"
+  ],
+  "why": "the address names saltmarsh, suffolk, villages but the ride \"Amersham · Pevensey and Mayland Loop · short version\" does not go there"
+ },
+ "munich-bavarian-alps-german-alpine-road-east-arc": {
+  "rule": "Q4",
+  "miss": [
+   "alps",
+   "german",
+   "alpine"
+  ],
+  "why": "the address names alps, german, alpine but the ride \"Moosinning · Prittriching and Penzberg Loop · short version\" does not go there"
+ },
+ "oslo-norway-scenic-roads-telemark-canal-roads-arc": {
+  "rule": "Q4",
+  "miss": [
+   "norway",
+   "telemark",
+   "canal"
+  ],
+  "why": "the address names norway, telemark, canal but the ride \"Røyken · Rømskog and Maura Loop · short version\" does not go there"
+ },
+ "prague-bohemia-umava-forest-weekend-arc": {
+  "rule": "Q4",
+  "miss": [
+   "bohemia",
+   "umava",
+   "forest"
+  ],
+  "why": "the address names bohemia, umava, forest but the ride \"Český Brod · Zaječov and Bílina Loop · short version\" does not go there"
+ },
+ "queenstown-south-island-milford-road-expedition-arc": {
+  "rule": "Q4",
+  "miss": [
+   "island",
+   "milford",
+   "expedition"
+  ],
+  "why": "the address names island, milford, expedition but the ride \"Arrowtown · Queenstown and Kingston Loop · short version\" does not go there"
+ },
+ "seoul-south-korea-east-sea-coastal-long-day-arc": {
+  "rule": "Q4",
+  "miss": [
+   "seoul",
+   "korea",
+   "coastal"
+  ],
+  "why": "the address names seoul, korea, coastal but the ride \"Incheon · Pubal and Yangju Loop · short version\" does not go there"
+ },
+ "vancouver-british-columbia-duffy-lake-road-loop-arc": {
+  "rule": "Q4",
+  "miss": [
+   "british",
+   "columbia",
+   "duffy"
+  ],
+  "why": "the address names british, columbia, duffy but the ride \"Anmore · Ganges and Sechelt Loop · short version\" does not go there"
+ }
+}
