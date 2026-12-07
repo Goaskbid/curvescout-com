@@ -5636,3 +5636,11 @@ body.csSlimBoot #boot .bar{width:90px!important;height:3px!important}
 /* r119 range guard on trip days */
 .tripFuel{margin:10px 0 0;font-size:14px;line-height:1.45}.tripFuel .warn{color:#ffb4a8}.tripFuel a{color:inherit}
 .fcStagesTrip{display:inline-block;margin-top:6px}
+/* r119 your own route (GPX) */
+.gpxWrap{max-width:860px;margin:0 auto;padding:18px 16px 40px}.gpxH{font-family:'Bricolage Condensed','Arial Narrow',Arial,sans-serif;font-size:34px;margin:6px 0 8px}.gpxLead{font-size:16px;line-height:1.55;color:#d8d8d8}
+.gpxDrop{display:block;border:2px dashed rgba(255,255,255,.35);border-radius:14px;padding:22px 16px;text-align:center;cursor:pointer;margin:14px 0;font-size:16px}.gpxDrop.over{border-color:#e11b2b;background:rgba(225,27,43,.08)}.gpxDrop input{display:block;margin:0 auto 10px;max-width:100%}
+.gpxErr{color:#ffb4a8;font-size:16px}.gpxH2{font-size:24px;margin:18px 0 10px;overflow-wrap:anywhere}.gpxH3{font-size:18px;margin:18px 0 6px}
+.gpxTiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}.gpxT{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:12px}.gpxT b{display:block;font-size:20px}.gpxT span{font-size:13px;color:#bbb}
+.gpxChar{font-size:16px;margin:14px 0}.gpxMap{height:380px;border-radius:14px;overflow:hidden;margin:10px 0}.gpxProf{width:100%;height:auto;display:block;margin:8px 0;background:rgba(255,255,255,.03);border-radius:10px}
+.gpxList{margin:0;padding-left:20px;line-height:1.6}.gpxBtns{margin:18px 0}.gpxFine{font-size:13px;color:#aaa;line-height:1.5}
+@media(max-width:600px){.gpxMap{height:300px}.gpxH{font-size:28px}}

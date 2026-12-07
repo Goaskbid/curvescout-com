@@ -264,6 +264,15 @@
    "since": "in service by Nov 2026"
   },
   {
+   "id": "gpx-import",
+   "cat": "ride",
+   "name": "Open your own GPX route",
+   "what": "Open a GPX file from any planner or navigation app. CurveScout reads it like one of its own rides: distance, riding time, climb and high point, how much the road turns, the passes on it, World Heritage within 5 km and motorcycle events near it in the next 30 days. The file stays on your device.",
+   "coverage": "Any GPX track, route or waypoint list",
+   "link": "/#/gpx",
+   "since": "2026-12-07"
+  },
+  {
    "id": "offline-map",
    "cat": "ride",
    "name": "Keep the map for no-signal valleys",
