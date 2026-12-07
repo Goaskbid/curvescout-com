@@ -14,7 +14,7 @@ export function render(root = '.', now = Date.now()) {
   const live = JSON.parse(fs.readFileSync(path.join(root, 'data/live/passes.json'), 'utf8'));
   const passes = (JSON.parse(fs.readFileSync(path.join(root, 'data/passes.json'), 'utf8')).passes || []);
   const seen = {}; for (const p of passes) { const s = slug(p.n); seen[s] = (seen[s] || 0) + 1; p.slug = seen[s] === 1 ? s : s + '-' + seen[s]; }
-  const cov = live.coverage || [], inCov = p => cov.some(g => g.bbox && p.at[0] >= g.bbox[0] && p.at[0] <= g.bbox[2] && p.at[1] >= g.bbox[1] && p.at[1] <= g.bbox[3]);
+  const cov = live.coverage || [], inCov = p => cov.some(g => g.bbox && p.at[0] >= g.bbox[0] && p.at[0] <= g.bbox[2] && p.at[1] >= g.bbox[1] && p.at[1] <= g.bbox[3] && (!g.only || g.only.includes(p.n.toLowerCase()) || !!(live.passes || {})[p.n.toLowerCase()]));
   const fresh = P.fresh(live, now), chk = P.instant(live.checked || live.updated || ''), src = (live.sources || []).map(s => s.name).join(', ') || 'the live feed';
   const rows = passes.filter(inCov).map(p => { const st = (live.passes || {})[p.n.toLowerCase()], ph = fresh ? P.phase(st, fresh, now) : 'stale'; return { p, st, ph }; });
   const rank = { closed: 0, restricted: 1, scheduled: 2, 'schedule-started': 3, ended: 4, none: 5 };
@@ -34,7 +34,7 @@ export function render(root = '.', now = Date.now()) {
     '<section class="prose"><h2>How to read it</h2><p>"Closed" and "Restricted" are what the open traffic feed of South Tyrol reported for a pass at the checked time above. This is a dated snapshot, not a continuous live display; open the pass page for an updated check. "Scheduled" starts later. "Report ended" means the last report has run out - that is not a confirmation that the road is open. Outside South Tyrol CurveScout has no live source yet, so those passes are not listed here; their pages give height, season and the rides that cross them. The signs on the road always decide.</p></section>' +
     '<table><thead><tr><th>Pass</th><th>Status</th><th>What the feed reports</th></tr></thead><tbody>' + rows.map(line).join('') + '</tbody></table>' +
     '<p><a href="/passes/">All 388 mountain passes</a> · <a href="/guides/pass-openings-versus-riding-season/">Pass openings and riding season</a></p></main>' +
-    '<footer><div class="wrap"><p class="small">Status from ' + E(src) + ' (open data), judged by the same rules as the CurveScout app. Published by CurveScout.</p></div></footer></body></html>';
+    '<footer><div class="wrap"><p class="small">Status from ' + E(src) + ' (open data), judged by the same rules as the CurveScout app. Published by CurveScout.</p></div></footer><a href="#" aria-label="Back to the top" style="display:flex;align-items:center;justify-content:center;width:44px;height:44px;margin:8px auto 22px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:#15171b;color:#fff;text-decoration:none;font-size:20px">↑</a></body></html>';
   fs.mkdirSync(path.join(root, 'passes'), { recursive: true }); const f = path.join(root, 'passes/status.html');
   const old = fs.existsSync(f) ? fs.readFileSync(f, 'utf8') : ''; if (old !== html) fs.writeFileSync(f, html); return { rows: rows.length, current: n, changed: old !== html };
 }

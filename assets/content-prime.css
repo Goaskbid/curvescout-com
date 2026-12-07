@@ -42,3 +42,35 @@ a.cs-dl:hover{border-color:#f39a9f;background:linear-gradient(160deg,rgba(243,15
 /* r118 type */
 body,body.cs-seo,.cs-seo,.cs-reader,main,button,input,select,textarea,.cs-seo input,.cs-seo textarea,.cs-seo button{font-family:'Public Sans',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
 .cs-seo h1,.cs-seo h2,.cs-seo h3,h1,h2,h3{font-family:'Bricolage Condensed','Arial Narrow',Arial,sans-serif;letter-spacing:-.01em}
+
+/* r122 design layer (owner 7 Dec: "looks homemade and 2005 - beauty up, more modern, less AI generated").
+   Calmer and more editorial: sentence-case headings instead of shouted italics, quiet links, pill buttons, softer cards,
+   a frosted header, tables that read like a results sheet. Colours, fonts and layout grid stay the same. */
+html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
+body{font-feature-settings:"kern","liga","tnum" 0}
+h1,.read h1,.cs-seo h1{text-transform:none!important;font-style:normal!important;letter-spacing:-.02em!important;line-height:1.02!important;text-wrap:balance}
+h2,.read h2,.cs-seo h2{text-transform:none!important;font-style:normal!important;letter-spacing:-.01em!important;text-wrap:balance}
+.read h2{color:inherit!important}
+h3{letter-spacing:-.005em;text-wrap:balance}
+p,li,dd{text-wrap:pretty}
+main a:not([class]),.w a:not([class]),.wrap a:not([class]),.prose a:not([class]){text-decoration-line:underline;text-decoration-thickness:1px;text-underline-offset:.24em;text-decoration-color:rgba(255,92,108,.5);transition:text-decoration-color .15s ease,color .15s ease}
+main a:not([class]):hover,.w a:not([class]):hover,.wrap a:not([class]):hover,.prose a:not([class]):hover{text-decoration-color:#ff5c6c}
+header.top{background:rgba(11,12,14,.72)!important;-webkit-backdrop-filter:saturate(1.5) blur(12px);backdrop-filter:saturate(1.5) blur(12px);border-bottom-color:rgba(255,255,255,.07)!important}
+header.top nav a{text-decoration:none!important;opacity:.82;transition:opacity .15s}header.top nav a:hover{opacity:1}
+.cs-prime-actions a,.cs-prime-toc a{text-decoration:none!important;border-radius:999px!important;border:1px solid rgba(255,255,255,.18)!important;background:rgba(255,255,255,.035);font-weight:600;justify-content:center;transition:background .15s,border-color .15s}
+.cs-prime-actions a:hover,.cs-prime-toc a:hover{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.32)!important}
+.cs-prime-actions a.cs-app:first-child,body .cs-prime-actions a:first-child{border-color:transparent!important;background:#d7193a!important}
+.cs-prime-panel,.cs-analysis,.csp-live,.csp-facts li,.rkCite,.csCap,.csStudio a{border-radius:16px!important}
+.cs-prime-panel{background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,.015))!important;border-color:rgba(255,255,255,.1)!important}
+details>summary{cursor:pointer}
+table{font-variant-numeric:tabular-nums}
+.rk table{border-collapse:separate!important;border-spacing:0}
+.rk tbody tr{transition:background .12s}.rk tbody tr:hover{background:rgba(255,255,255,.035)}
+.rk td a{text-decoration:none!important;font-weight:650;color:#f4f5f7}.rk td a:hover{color:#ff7482}
+.rk td.n{font:700 1.15rem/1.2 'Bricolage Condensed','Arial Narrow',sans-serif!important;color:#ff4a5c!important}
+.rk th{font-weight:600!important;color:#8e97a2!important;border-bottom:1px solid rgba(255,255,255,.14)!important}
+.rk td{border-bottom:1px solid rgba(255,255,255,.06)!important}
+.rkNav a,.csCapNav a{text-decoration:none!important;transition:background .15s,border-color .15s}.rkNav a:hover,.csCapNav a:hover{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.35)!important}
+pre.cite{border-radius:12px}
+::selection{background:rgba(255,74,92,.35);color:#fff}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}

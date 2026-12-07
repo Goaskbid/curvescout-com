@@ -276,7 +276,7 @@
    "id": "gpx-import",
    "cat": "ride",
    "name": "Open your own GPX route",
-   "what": "Open a GPX file from any planner or navigation app. CurveScout reads it like one of its own rides: distance, riding time, climb and high point, how much the road turns, the passes on it, World Heritage within 5 km and motorcycle events near it in the next 30 days. The file stays on your device.",
+   "what": "Open a GPX file from any planner or navigation app. CurveScout reads it like one of its own rides: distance, riding time, climb and high point, how much the road turns, the passes on it, heritage sites within 5 km and motorcycle events near it in the next 30 days. The file stays on your device.",
    "coverage": "Any GPX track, route or waypoint list",
    "link": "/#/gpx",
    "since": "2026-12-07"
@@ -556,6 +556,33 @@
      "change": "Own pages by month and country, German page, rides-near-here links, ride pages show the next four months"
     }
    ]
+  },
+  {
+   "id": "rankings",
+   "cat": "find",
+   "name": "Rankings of the best motorcycle roads",
+   "what": "The 25 best rides in the Alps and in Europe, the world top 50 and the 25 highest rides, ranked by Curve Score or height from CurveScout's own measurements. Each list says how it was made, leaves out rides with motorway legs and can be cited with a link.",
+   "coverage": "Rides with their own page",
+   "link": "/rankings/",
+   "since": "7 Dec 2026"
+  },
+  {
+   "id": "pass-card",
+   "cat": "open",
+   "name": "Pass card for other websites",
+   "what": "A free card that clubs, hotels and forums put on their own page: the pass height, its usual season and the live closure report where an official open feed covers the pass. One line of code, no cookies, no trackers.",
+   "coverage": "388 passes; live reports for 9 South Tyrol passes",
+   "link": "/widget/",
+   "since": "7 Dec 2026"
+  },
+  {
+   "id": "press-kit",
+   "cat": "open",
+   "name": "Press kit",
+   "what": "Facts at a glance, ready descriptions in three lengths, the rankings to cite, logos and screenshots to download, and a plain list of what CurveScout does not claim.",
+   "coverage": "For journalists, bloggers and clubs",
+   "link": "/press.html",
+   "since": "7 Dec 2026"
   }
  ],
  "planned": [

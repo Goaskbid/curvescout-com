@@ -21,18 +21,19 @@
     10.38,
     47.1,
     12.48
+   ],
+   "only": [
+    "brenner pass",
+    "stelvio pass",
+    "passo giovo",
+    "timmelsjoch",
+    "passo gardena",
+    "passo sella",
+    "passo campolongo",
+    "passo costalunga",
+    "staller saddle"
    ]
   }
  ],
- "passes": {
-  "stelvio pass": {
-   "status": "planned",
-   "text": "Allgemeine Verkehrsbehinderung Veranstaltung In Stilfs Ortszentrum SPERRE wegen der Veranstaltung &#34;Stilzer Adventzauber&#34;.",
-   "since": "2026-12-09T23:00:00.000Z",
-   "until": "2026-12-14T00:00:00.000Z",
-   "id": "a6079d49-7adf-5886-8f89-6685efd78e8a",
-   "version": "1",
-   "km": 10.2
-  }
- }
+ "passes": {}
 }

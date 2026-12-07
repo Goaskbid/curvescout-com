@@ -26,6 +26,7 @@ Facts about the site: made in Meilen, Switzerland; free to use; 1,172 rides rate
 - **Jump anywhere with Ctrl+K**: Press Ctrl+K (Cmd+K on a Mac) on any page of the planner, type a ride, a country or a place: rides open directly, a place starts a search from there, and every main view is one key away. Coverage: All rides. https://curvescout.com/
 - **Surprise me**: One tap picks one of today's best rides you can start from where you are, with a short slot-machine spin, and opens it. Coverage: Rides within reach of your start. https://curvescout.com/
 - **A character for every ride**: Each ride card carries one playful label read from its own figures - Cloud scraper, Pass bagger, Ride & dip, Afterwork blast, Iron butt day and more. Coverage: Every ride card. https://curvescout.com/
+- **Rankings of the best motorcycle roads**: The 25 best rides in the Alps and in Europe, the world top 50 and the 25 highest rides, ranked by Curve Score or height from CurveScout's own measurements. Each list says how it was made, leaves out rides with motorway legs and can be cited with a link. Coverage: Rides with their own page. https://curvescout.com/rankings/
 
 ### Roadbook and ride detail
 - **Curve Score**: One number for how much riding a road gives you, with the method published. Coverage: Every ride with a measured road. https://curvescout.com/curve-score.html
@@ -80,6 +81,8 @@ Facts about the site: made in Meilen, Switzerland; free to use; 1,172 rides rate
 - **Suggest a correction**: Tell us when a road, a stop or a rule is wrong. Coverage: Whole site. https://curvescout.com/corrections.html
 - **RSS and JSON feeds**: New and featured rides as RSS and as a JSON Feed. Coverage: Featured rides. https://curvescout.com/feed.xml
 - **CurveScout auf Deutsch**: German pages for Switzerland, Austria and Germany: the scouted rides with their figures, the passes on them and the rules that matter at the border. Coverage: CH, AT, DE. https://curvescout.com/de/
+- **Pass card for other websites**: A free card that clubs, hotels and forums put on their own page: the pass height, its usual season and the live closure report where an official open feed covers the pass. One line of code, no cookies, no trackers. Coverage: 388 passes; live reports for 9 South Tyrol passes. https://curvescout.com/widget/
+- **Press kit**: Facts at a glance, ready descriptions in three lengths, the rankings to cite, logos and screenshots to download, and a plain list of what CurveScout does not claim. Coverage: For journalists, bloggers and clubs. https://curvescout.com/press.html
 
 ## How the numbers are made
 Rides are measured on stored roads built from OpenStreetMap data. Each figure on a ride page says whether it was measured, recorded or estimated: https://curvescout.com/how-curvescout-works.html

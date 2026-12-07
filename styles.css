@@ -5655,3 +5655,17 @@ html body .abtn{letter-spacing:0!important}
 @media(max-width:560px){html body #rideDetail[data-ptabs] .mapBox #mapBar #lineMode button,html body #rideDetail .mapBox:not(.expanded)>#mapBar #lineMode button{font-size:14px!important;letter-spacing:0!important}}
 html body #rideDetail .abtn,html body .abtn{letter-spacing:0!important;font-size:.94em}
 @media(min-width:561px){html body #rideDetail .abtn{font-size:15px!important}}
+/* r122: the welcome card wraps - a long remembered start ("Start from Garmisch-Partenkirchen") never pushes the button off the screen */
+.welcomeBack{flex-wrap:wrap!important;row-gap:10px}.welcomeBack>div{flex:1 1 170px!important;min-width:0!important}
+#wbGo{white-space:normal!important;max-width:100%!important;flex:0 1 auto!important;overflow-wrap:anywhere;text-align:center}
+/* r122 design layer for the planner: sentence-case navigation and buttons, quieter outlines (owner: "less 2005") */
+.tbtn{text-transform:none!important;letter-spacing:0!important;font-weight:600!important;border-color:transparent!important;background:transparent!important;transition:background .15s,color .15s}
+.tbtn:hover{background:rgba(255,255,255,.07)!important;border-color:transparent!important}
+.tbtn.cur{background:rgba(255,255,255,.1)!important;color:var(--ink)!important}
+.tbtn.back{background:rgba(225,27,43,.16)!important}
+#csWall .csInt b{text-transform:none!important;letter-spacing:-.005em!important}
+.csInt{transition:transform .15s ease,background .15s ease}.csInt:hover{transform:translateY(-1px)}
+@media (prefers-reduced-motion:reduce){.csInt,.tbtn{transition:none!important}.csInt:hover{transform:none}}
+/* r122: the slide progress bars sat on the place name and the headline; they now run above the text block */
+#csWall .csHeroDots{top:-26px!important;max-width:520px}
+#bottomNav a,#bottomNav button,#bottomNav span{text-transform:none!important;letter-spacing:0!important}

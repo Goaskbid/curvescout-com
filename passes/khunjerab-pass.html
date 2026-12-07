@@ -7,7 +7,7 @@ function render(){clearTimeout(timer);var j=S.j,now=Date.now();b.setAttribute('d
  if(!P){t('The live status could not be loaded. Check the road authority before you ride.');return}
  if(!j){t(S.err?'The live status could not be loaded. Check the road authority before you ride.':'Looking for a current report...');return}
  var src=(j.sources||[]).map(function(s){return s.name}).join(', ')||'the live feed',chk=P.instant(j.checked||j.updated||''),when=isFinite(chk)?hm(chk):'unknown time',fresh=P.fresh(j,now);
- var cov=(j.coverage||[]).some(function(g){var x=g.bbox;return x&&la>=x[0]&&la<=x[2]&&lo>=x[1]&&lo<=x[3]});
+ var cov=(j.coverage||[]).some(function(g){var x=g.bbox;return x&&la>=x[0]&&la<=x[2]&&lo>=x[1]&&lo<=x[3]&&(!g.only||g.only.indexOf(n.toLowerCase())>=0||!!(j.passes||{})[n.toLowerCase()])});
  if(!cov){t('No live status source CurveScout reads covers this pass. Check the road authority or the pass operator before you ride.');return}
  if(!fresh){t('The live feed is not current (last checked '+when+'), so no status is shown. Check the road authority before you ride.'+(S.err?' The latest refresh failed.':''));return}
  var st=(j.passes||{})[n.toLowerCase()],ph=P.phase(st,fresh,now),nxt=isFinite(chk)?chk+P.maxAge:0;

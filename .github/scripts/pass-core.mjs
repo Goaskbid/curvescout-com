@@ -2,7 +2,7 @@
  * (.github/scripts/pass-status.mjs) and, after the Cloudflare move, in the scheduled Worker (cloudflare/passes-cron.mjs).
  * collect(passes, log) returns the body of data/live/passes.json, without the 'updated' stamp. */
 export const BASE = 'https://datex.api.opendatahub.com';
-const COVER = [{ name: 'South Tyrol', bbox: [46.21, 10.38, 47.1, 12.48] }];   /* [south, west, north, east] */
+const COVER = [{ name: 'South Tyrol', bbox: [46.21, 10.38, 47.1, 12.48], only: ["brenner pass", "stelvio pass", "passo giovo", "timmelsjoch", "passo gardena", "passo sella", "passo campolongo", "passo costalunga", "staller saddle"] }];   /* r122: the passes this feed reports on; the box alone also took in Gavia, Pordoi, Giau and Austrian passes */   /* [south, west, north, east] */
 const hav = (a, b) => { const r = Math.PI / 180, x = Math.sin((b[0] - a[0]) * r / 2) ** 2 + Math.cos(a[0] * r) * Math.cos(b[0] * r) * Math.sin((b[1] - a[1]) * r / 2) ** 2; return 12742 * Math.asin(Math.sqrt(x)); };
 const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 const get = async (u, kind) => { const r = await fetch(u, { headers: { 'User-Agent': 'CurveScout pass status (https://curvescout.com)', Accept: kind === 'xml' ? 'application/xml' : 'application/json, */*' } }); if (!r.ok) throw new Error(u + ' ' + r.status); return r.text(); };
@@ -78,6 +78,8 @@ export function match(recs, passes, now = Date.now()) {
       const rn = norm((r.roads || []).join(' ')).replace(/\s+/g, ''), ref = norm(p.ref || '').replace(/\s+/g, '');
       const sameRoad = !(r.roads && r.roads.length) || (ref && rn.includes(ref)) || toks.some(w => norm((r.roads || []).join(' ')).includes(w));
       if (!((named && d <= 25) || (d <= 0.6 && sameRoad))) continue;
+      /* r122: a report about a village centre ("Stilfs Ortszentrum" - Stilfs is Stelvio in Italian) names the village, not the pass road */
+      if (d > 0.6 && /\b(ortszentrum|dorfzentrum|ortsmitte|centro (?:abitato|paese|storico)|village cent(?:re|er))\b/i.test(String(r.text || '') + ' ' + (r.all || ''))) continue;
       const k = norm(p.n), cur = res[k];
       const future = Number.isFinite(st) && st > now;
       const v = { status: future ? 'planned' : closed ? 'closed' : 'restricted', text: String(r.text || '').slice(0, 240), since: r.start || '', until: r.end || '', id: r.id || '', version: r.version || '', km: Number.isFinite(d) ? Math.round(d * 10) / 10 : null };
