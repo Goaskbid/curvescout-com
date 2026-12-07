@@ -1,15 +1,23 @@
 {
- "at": "2026-12-07T20:09:19.745Z",
- "version": "curvescout-app-r130-20261207",
+ "at": "2026-12-07T21:44:34.520Z",
+ "version": "curvescout-app-r133-20261207",
  "offline": {
-  "exit": 0,
+  "exit": 1,
   "pages": 44818,
-  "indexable": 6166,
-  "siteMiB": 919.7,
-  "failed": []
+  "indexable": 6165,
+  "siteMiB": 918.9,
+  "failed": [
+   {
+    "gate": "07-sitemap",
+    "failures": 1,
+    "first": [
+     "listed but no page https://curvescout.com/events/e/h-o-g-european-rally.html"
+    ]
+   }
+  ]
  },
  "live": {
-  "versionServed": "curvescout-app-r130-20261207",
+  "versionServed": "curvescout-app-r133-20261207",
   "versionMatches": true,
   "checks": [
    {
@@ -114,7 +122,7 @@
     "ok": true
    },
    {
-    "url": "https://curvescout.com/this-page-does-not-exist-1796674300680.html",
+    "url": "https://curvescout.com/this-page-does-not-exist-1796680018139.html",
     "status": 404,
     "ok": true
    }
@@ -122,7 +130,8 @@
   "failed": []
  },
  "actions": [
+  "events calendar rebuilt (9 files)",
   "sitemap rebuilt and published"
  ],
- "status": "pass"
+ "status": "fail"
 }
