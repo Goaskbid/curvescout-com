@@ -1,15 +1,15 @@
 {
- "at": "2026-12-07T18:39:52.667Z",
- "version": "curvescout-app-r128-20261207",
+ "at": "2026-12-07T20:09:19.745Z",
+ "version": "curvescout-app-r130-20261207",
  "offline": {
   "exit": 0,
-  "pages": 44315,
-  "indexable": 5664,
-  "siteMiB": 905.9,
+  "pages": 44818,
+  "indexable": 6166,
+  "siteMiB": 919.7,
   "failed": []
  },
  "live": {
-  "versionServed": "curvescout-app-r128-20261207",
+  "versionServed": "curvescout-app-r130-20261207",
   "versionMatches": true,
   "checks": [
    {
@@ -70,7 +70,7 @@
     "ok": true
    },
    {
-    "url": "https://curvescout.com/passes/khardung-la.html",
+    "url": "https://curvescout.com/events/e/overland-expo-east.html",
     "status": 200,
     "canonicalOk": true,
     "title": true,
@@ -114,7 +114,7 @@
     "ok": true
    },
    {
-    "url": "https://curvescout.com/this-page-does-not-exist-1796668987264.html",
+    "url": "https://curvescout.com/this-page-does-not-exist-1796674300680.html",
     "status": 404,
     "ok": true
    }
