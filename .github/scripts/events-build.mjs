@@ -141,6 +141,18 @@ const GENERIC = new Set(('motorcycle motorcycles moto motor motos bike bikes bik
   'motogp mxgp speedway trial trialgp event events travellers travelers meeting horizons unlimited open house experience owners riders rider spring fall autumn summer winter ' +
   'american british german italian french spanish dutch czech austrian australian japanese malaysian indonesian thai qatar brazilian argentine portuguese hungarian catalan valencian ' +
   'community classic classics vintage custom adventure dual sport new york san la').split(' '));
+const STOPW = new Set('the of and de la le du des del der die das und in on at for a an motorcycle motorcycles moto motos motorrad'.split(' '));
+/* r131: every significant word of the event's name, as whole words (r130 matched single words inside others:
+   "Africa Eco Race" took photographs of African elephants, "24 Heures Motos" a 1957 car race at Reims) */
+export function nameWords(name) { return slug(name).split('-').filter(w => w && !STOPW.has(w)); }
+export function titleMatches(name, fileTitle) { const tw = new Set(slug(String(fileTitle).replace(/^File:/, '').replace(/\.[a-z0-9]+$/i, '')).split('-')); const nw = nameWords(name);
+  /* a one-word name (Elefantentreffen, Erzbergrodeo) needs a long word AND a motorcycle word in the title (Pinguinos must not bring penguins) */
+  if (nw.length === 1) return nw[0].length >= 8 && tw.has(nw[0]) && [...tw].some(w => /^(moto|motos|motorrad|motorraeder|motorcycle|motorcycles|motorbike|bike|bikes|biker|bikers|rally|treffen|rodeo|enduro|race|racing|rider|riders|ktm|bmw|harley)$/.test(w));
+  if ([...tw].some(w => /^(car|cars|toyota|peugeot|buggy|buggies|truck|trucks|lorry|automobile|porsche|ferrari|audi|ford|nissan|mitsubishi|hilux|elephant|elephants|bird|birds)$/.test(w))) return false;   /* not a motorcycle picture */
+  return nw.length >= 2 && nw.every(w => tw.has(w) || tw.has(w + 's') || (w.endsWith('s') && tw.has(w.slice(0, -1)))); }
+/* a logo must name the whole event, motorcycle words included ("Logo 24 heures" is the car race at Le Mans, not the 24 Heures Motos) */
+export function logoMatches(name, fileTitle) { const tw = new Set(slug(String(fileTitle).replace(/^File:/, '').replace(/\.[a-z0-9]+$/i, '')).split('-'));
+  const nw = slug(name).split('-').filter(w => w && !/^(the|of|and|de|la|le|du|des|del|der|die|das|und|in|on|at|for|a|an)$/.test(w)); return tw.has('logo') && nw.length >= 2 && nw.every(w => tw.has(w)); }
 export function photoTokens(name) { return slug(name).split('-').filter(t => t.length >= 5 && !GENERIC.has(t) && !/^\d+$/.test(t)); }
 async function photos(root, events, budget = 8) {
   /* r130 (owner: "biker events need 3 rotating pics each and a logo"): up to three photographs and one logo per event.
@@ -153,7 +165,7 @@ async function photos(root, events, budget = 8) {
   let bytes = 0; for (const f of fs.readdirSync(dir)) bytes += fs.statSync(path.join(dir, f)).size;
   const CAP = 18 * 1024 * 1024, now = Date.now(), UA = { 'User-Agent': 'CurveScout/1.0 (https://curvescout.com; events calendar photo credits)' };
   const ok = /^(CC0|CC BY(-SA)? [1-4]\.0|CC BY(-SA)? [1-4]\.0 .*|Public domain|PD.*)$/i;
-  const todo = events.filter(e => { const r = db[e.id]; const n = r && r.files ? r.files.length : 0; return photoTokens(e.name).length && n < 3 && (!r || now - Date.parse(r.tried || 0) > 30 * dayMs); }).slice(0, budget);
+  const todo = events.filter(e => { const r = db[e.id]; const n = r && r.files ? r.files.length : 0; return nameWords(e.name).length >= 1 && n < 3 && (!r || now - Date.parse(r.tried || 0) > 30 * dayMs); }).slice(0, budget);
   const credit = md => ((md.Artist || {}).value || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim().slice(0, 120) || 'Wikimedia Commons contributor';
   const search = async (q, w) => { const api = 'https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&gsrsearch=' + encodeURIComponent(q) +
       '&prop=imageinfo&iiprop=url|size|mime|extmetadata&iiurlwidth=' + w + '&iiextmetadatafilter=LicenseShortName|LicenseUrl|Artist';
@@ -164,11 +176,12 @@ async function photos(root, events, budget = 8) {
     const tok = photoTokens(e.name), rec = db[e.id] && db[e.id].files ? db[e.id] : { files: [] }; rec.tried = new Date().toISOString(); db[e.id] = rec;
     const have = new Set(rec.files.map(f => f.page));
     try {
-      for (const p of await search(tok.map(t => 'intitle:' + t).join(' ') + ' filetype:bitmap', 800)) {
+      const q = nameWords(e.name).map(t => 'intitle:' + t).join(' ');
+      for (const p of await search(q + ' filetype:bitmap', 800)) {
         if (rec.files.length >= 3 || bytes > CAP) break;
         const ii = (p.imageinfo || [])[0]; if (!ii || have.has(ii.descriptionurl)) continue;
         const title = slug(p.title.replace(/^File:/, '').replace(/\.[a-z]+$/i, ''));
-        if (!tok.every(t => title.includes(t))) continue;
+        if (!titleMatches(e.name, p.title)) continue;
         if (/logo|map|karte|poster|plakat|flyer|ticket|badge|patch|sticker|diagram|chart|coat-of-arms|wappen|portrait|signature/.test(title)) continue;
         if (!/jpeg|png/.test(ii.mime || '') || (ii.width || 0) < 800 || (ii.height || 0) < 450) continue;
         const md = ii.extmetadata || {}, lic = ((md.LicenseShortName || {}).value || '').trim(); if (!ok.test(lic)) continue;
@@ -177,9 +190,9 @@ async function photos(root, events, budget = 8) {
         const file = 'assets/events/' + e.id + (rec.files.length ? '-' + (rec.files.length + 1) : '') + '.jpg'; fs.writeFileSync(path.join(root, file), buf); bytes += buf.length; got++;
         rec.files.push({ file, w: ii.thumbwidth || 800, h: ii.thumbheight || null, page: ii.descriptionurl, license: lic, licenseUrl: (md.LicenseUrl || {}).value || null, artist: credit(md) }); have.add(ii.descriptionurl);
       }
-      if (!rec.logo) for (const p of await search(tok.map(t => 'intitle:' + t).join(' ') + ' intitle:logo', 320)) {
+      if (!rec.logo) for (const p of await search(q + ' intitle:logo', 320)) {
         const ii = (p.imageinfo || [])[0]; if (!ii) continue;
-        const title = slug(p.title.replace(/^File:/, '').replace(/\.[a-z]+$/i, '')); if (!tok.every(t => title.includes(t)) || !title.includes('logo')) continue;
+        const title = slug(p.title.replace(/^File:/, '').replace(/\.[a-z]+$/i, '')); if (!logoMatches(e.name, p.title)) continue;
         const md = ii.extmetadata || {}, lic = ((md.LicenseShortName || {}).value || '').trim(); if (!ok.test(lic)) continue;
         const buf = Buffer.from(await (await fetch(ii.thumburl || ii.url, { headers: UA, signal: AbortSignal.timeout(20000) })).arrayBuffer());
         if (buf.length < 500 || buf.length > 120000) continue;
@@ -188,7 +201,7 @@ async function photos(root, events, budget = 8) {
       }
     } catch (err) { rec.error = String(err && err.message || err).slice(0, 80); }
   }
-  fs.mkdirSync(path.dirname(F), { recursive: true }); fs.writeFileSync(F, JSON.stringify(db, null, 0));
+  fs.mkdirSync(path.dirname(F), { recursive: true }); try { fs.unlinkSync(F); } catch (e) {} fs.writeFileSync(F, JSON.stringify(db, null, 0));
   return { looked: todo.length, got, mb: +(bytes / 1048576).toFixed(1) };
 }
 
@@ -277,8 +290,17 @@ export async function build(root = '.', { today = null, withPhotos = false, stag
   let held = new Set(); try { const z = JSON.parse(fs.readFileSync(path.join(root, 'data/events/held-countries.json'), 'utf8')); held = new Set(z.cc || []); } catch (e) {}
   const all = master.events.filter(e => !held.has(e.cc));
   let photoRun = null; if (withPhotos) { try { photoRun = await photos(root, all.filter(e => e.status === 'scheduled')); } catch (e) { photoRun = { error: String(e.message || e).slice(0, 80) }; } }
-  let PH = {}; try { PH = JSON.parse(fs.readFileSync(path.join(root, 'data/events/photos.json'), 'utf8')); } catch (e) {}
   const sh = shell(root), changed = [];
+  let PH = {}; try { PH = JSON.parse(fs.readFileSync(path.join(root, 'data/events/photos.json'), 'utf8')); } catch (e) {}
+  /* every stored photograph and logo is checked against the rule again on every run; one that fails it is deleted */
+  { const byId = Object.fromEntries(all.map(e => [e.id, e])); let purged = 0; const rm = f => { try { fs.rmSync(path.join(root, f)); } catch (e) {} purged++; };
+    for (const [id, r] of Object.entries(PH)) { const e = byId[id]; const t = f => decodeURIComponent(String(f.page || '').split('/File:').pop() || '');
+      const fl = r.files || (r.file ? [r] : []); const keep = fl.filter(f => e && titleMatches(e.name, t(f))); fl.filter(f => !keep.includes(f)).forEach(f => rm(f.file));
+      if (r.logo && !(e && logoMatches(e.name, t(r.logo)))) { rm(r.logo.file); delete r.logo; }
+      PH[id] = { files: keep.map((f, i) => f), tried: r.tried, ...(r.logo ? { logo: r.logo } : {}) }; }
+    const known = new Set(Object.values(PH).flatMap(r => [].concat(r.files || [], r.logo ? [r.logo] : []).map(f => f.file)));
+    const ad = path.join(root, 'assets/events'); if (fs.existsSync(ad)) for (const f of fs.readdirSync(ad)) if (!known.has('assets/events/' + f)) { rm('assets/events/' + f); changed.push('assets/events/' + f); }
+    if (purged) { const pf = path.join(root, 'data/events/photos.json'); try { fs.unlinkSync(pf); } catch (e) {} fs.writeFileSync(pf, JSON.stringify(PH)); changed.push('data/events/photos.json'); } }
   const photosOf = e => { const p = PH[e.id]; const fl = p && (p.files || (p.file ? [p] : [])) || []; return fl.filter(f => f.file && fs.existsSync(path.join(root, f.file))).slice(0, 3); };
   const logoOf = e => { const p = PH[e.id]; return p && p.logo && fs.existsSync(path.join(root, p.logo.file)) ? p.logo : null; };
   const ogOf = e => { const f = photosOf(e)[0]; if (f) return { src: '/' + f.file, abs: B + '/' + f.file, photo: f };
@@ -390,7 +412,7 @@ export async function build(root = '.', { today = null, withPhotos = false, stag
       ...(e.series ? [['Championship', esc(e.series) + (e.round ? ', round ' + e.round + ' of ' + e.rounds : '') + (e.note && /provisional/i.test(e.note) ? ' (provisional)' : '')]] : []),
       ...(e.tags.length ? [['Associated with', e.tags.map(x => esc(x.v)).join(' · ')]] : []),
       ['Where', esc(place || e.country) + ' · <a href="/?q=' + e.lat.toFixed(4) + ',' + e.lon.toFixed(4) + '">open on the map</a>'], ['Type', esc(CLS[e.cls] || e.cls)],
-      ['Organiser', e.url ? (e.official ? '<a href="' + esc(e.url) + '" rel="noopener" target="_blank">' + esc(e.organiser || host(e.url)) + ' ↗</a>' : 'listed on <a href="' + esc(e.url) + '" rel="noopener nofollow" target="_blank">' + esc(host(e.url)) + ' ↗</a> (not the organiser’s own site)') : 'none - an informal meet'],
+      ['Organiser', e.url ? (e.official ? '<a href="' + esc(e.url) + '" rel="noopener" target="_blank">' + esc(e.organiser || host(e.url)) + ' ↗</a>' : 'listed on <a href="' + esc(e.url) + '" rel="noopener nofollow" target="_blank">' + esc(host(e.url)) + ' ↗</a> (not the organiser’s own site)') : (/informal|no organiser/i.test(e.note || '') ? 'none - an informal meet' : 'no official website on file yet - search the name before you travel')],
       ['Contact', e.contact ? esc(e.contact) : (e.url && e.official ? 'through the <a href="' + esc(e.url) + '" rel="noopener" target="_blank">official website</a>' : 'no published contact')],
       ['Dates from', (e.source ? '<a href="' + esc(e.source) + '" rel="noopener nofollow" target="_blank">' + esc(host(e.source)) + ' ↗</a>' : esc(host(e.url) || 'the organiser')) + ', checked ' + esc(stamp(D(e.checked || today)))]];
     const ph = photosOf(e), lg = logoOf(e);

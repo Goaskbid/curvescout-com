@@ -39,6 +39,10 @@ export async function run({ wait = true, commit = true } = {}) {
           sh('git', ['-c', 'user.name=curvescout-autopilot', '-c', 'user.email=41898282+github-actions[bot]@users.noreply.github.com', 'commit', '-qm', 'Autopilot: ' + V2 + ' (parts left behind: ' + left.join(', ') + ')']);
           push(); rep.actions.push('deployed parts left behind: ' + left.join(', ') + ' (site ' + mib + ' MiB)'); } }
       catch (e) { rep.actions.push('parts left behind, deploy failed: ' + String(e.message).slice(0, 160)); try { sh('git', ['checkout', '--', '.']); } catch {} } }
+    /* 2a r131: the events calendar rebuilt on the deployed tree with today's date - removes pictures that fail the
+       naming rule and pages of events that left the calendar (a release zip can add files, never delete them) */
+    try { const r = await (await import('./events-build.mjs')).build('.', { stage: true }); if (r.changed) rep.actions.push('events calendar rebuilt (' + r.changed + ' files)'); }
+    catch (e) { rep.actions.push('events rebuild failed: ' + String(e.message).slice(0, 160)); }
     /* 2b sitemap from the deployed pages */
     try { sh(process.execPath, ['.github/scripts/build-sitemap.mjs', '.']); sh(process.execPath, ['.github/scripts/build-sitemap.mjs', '.', '--check-only']);
       sh('git', ['add', '-A', '--', 'sitemap.xml', ':(glob)sitemap-*.xml', 'sitemap-state.json.gz']);

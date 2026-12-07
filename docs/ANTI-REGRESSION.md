@@ -31,6 +31,7 @@ changed only to make it stricter, or with the owner's written approval recorded 
 | 22b | Phone memory | browser test (iPhone profile) | a 10-day trip pushing the page above 700 MB |
 | 23 | Performance and budget | site-gates 20 + Lighthouse | site over 945 MiB, a file over 10 MB, an indexable HTML over 400 KB, render-blocking script in head |
 | 24 | Events calendar | site-gates 23 | a past date offered as the next edition; an event in a held country; calendar table and feed disagree; an event page without heading or canonical; a photograph without licence and credit or over the 12 MiB cap; the calendar not rebuilt for two days |
+| 24 | Events calendar | site-gates 23 | a past date offered as the next edition; an event in a held country; calendar table and feed disagree; an event page without heading or canonical; a photograph without licence and credit or over the 12 MiB cap; the calendar not rebuilt for two days |
 
 Browser tests and Lighthouse run before packaging (they need a browser); their results go into the release report.
 Content rules that the gates check are described in docs/SEO-STANDARD.md.

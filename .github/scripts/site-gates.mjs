@@ -165,6 +165,9 @@ try { const TD = new Date().toISOString().slice(0, 10), G = '23-events';
   let bytes = 0; if (ex('assets/events')) for (const f of fs.readdirSync(path.join(ROOT, 'assets/events'))) { bytes += fs.statSync(path.join(ROOT, 'assets/events', f)).size;
     const all = Object.values(ph).flatMap(x => [].concat(x.files || (x.file ? [x] : []), x.logo ? [x.logo] : [])); const r = all.find(x => x.file === 'assets/events/' + f);
     r && r.license && r.page && r.artist ? pass(G) : fail(G, 'assets/events/' + f + ' has no recorded licence and credit'); }
+  { const EB = await import(path.join(path.dirname(new URL(import.meta.url).pathname), 'events-build.mjs')); const byId = Object.fromEntries(master.events.map(e => [e.id, e]));
+    for (const [id, r] of Object.entries(ph)) for (const f of [].concat(r.files || [], r.logo ? [r.logo] : [])) { const t = decodeURIComponent(String(f.page || '').split('/File:').pop());
+      byId[id] && (f === r.logo ? EB.logoMatches(byId[id].name, t) : EB.titleMatches(byId[id].name, t)) ? pass(G) : fail(G, f.file + ' does not name the event "' + (byId[id] || {}).name + '" (' + t.slice(0, 60) + ')'); } }
   bytes <= 18 * 1048576 ? pass(G) : fail(G, 'event photographs take ' + (bytes / 1048576).toFixed(1) + ' MiB (cap 18)'); }
 catch (e) { fail('23-events', 'check could not run: ' + e.message); }
 /* 20 performance and GitHub budget: page weight, no file over 10 MB, site under the release budget */
