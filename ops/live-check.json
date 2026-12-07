@@ -1,15 +1,15 @@
 {
- "at": "2026-12-07T14:47:35.415Z",
- "version": "curvescout-app-r125-20261207",
+ "at": "2026-12-07T16:13:06.437Z",
+ "version": "curvescout-app-r126-20261207",
  "offline": {
   "exit": 0,
-  "pages": 44307,
-  "indexable": 5619,
-  "siteMiB": 932.2,
+  "pages": 44315,
+  "indexable": 5610,
+  "siteMiB": 903.5,
   "failed": []
  },
  "live": {
-  "versionServed": "curvescout-app-r125-20261207",
+  "versionServed": "curvescout-app-r126-20261207",
   "versionMatches": true,
   "checks": [
    {
@@ -62,7 +62,7 @@
     "ok": true
    },
    {
-    "url": "https://curvescout.com/chapters/lubeck-return-road-fd577d7a7c9d.html",
+    "url": "https://curvescout.com/chapters/liverpool-c8661f7b56f6.html",
     "status": 200,
     "canonicalOk": true,
     "title": true,
@@ -70,7 +70,7 @@
     "ok": true
    },
    {
-    "url": "https://curvescout.com/passes/kicking-horse-pass.html",
+    "url": "https://curvescout.com/passes/khunjerab-pass.html",
     "status": 200,
     "canonicalOk": true,
     "title": true,
@@ -78,15 +78,15 @@
     "ok": true
    },
    {
-    "url": "https://curvescout.com/read/lk/index.html",
+    "url": "https://curvescout.com/read/kp/",
     "status": 200,
-    "canonicalOk": false,
+    "canonicalOk": true,
     "title": true,
     "jsonLd": true,
-    "ok": false
+    "ok": true
    },
    {
-    "url": "https://curvescout.com/rides/geneva-chamonix-and-grand-st-bernard-doorway.html",
+    "url": "https://curvescout.com/rides/forks-of-the-credit.html",
     "status": 200,
     "canonicalOk": true,
     "title": true,
@@ -114,17 +114,16 @@
     "ok": true
    },
    {
-    "url": "https://curvescout.com/this-page-does-not-exist-1796654873832.html",
+    "url": "https://curvescout.com/this-page-does-not-exist-1796660166816.html",
     "status": 404,
     "ok": true
    }
   ],
-  "failed": [
-   "https://curvescout.com/read/lk/index.html"
-  ]
+  "failed": []
  },
  "actions": [
+  "deployed parts left behind: CurveScout-r126-part02.zip, CurveScout-r126-part03.zip, CurveScout-r126-part04.zip (site 904 MiB)",
   "sitemap rebuilt and published"
  ],
- "status": "fail"
+ "status": "pass"
 }
