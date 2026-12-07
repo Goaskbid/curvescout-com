@@ -1,0 +1,122 @@
+{
+ "at": "2026-12-07T14:02:17.978Z",
+ "version": "curvescout-app-r124-20261207",
+ "offline": {
+  "exit": 1,
+  "failed": []
+ },
+ "live": {
+  "versionServed": "curvescout-app-r124-20261207",
+  "versionMatches": true,
+  "checks": [
+   {
+    "url": "https://curvescout.com/",
+    "status": 200,
+    "canonicalOk": true,
+    "title": true,
+    "jsonLd": true,
+    "countOk": true,
+    "ok": true
+   },
+   {
+    "url": "https://curvescout.com/facts.html",
+    "status": 404,
+    "ok": false
+   },
+   {
+    "url": "https://curvescout.com/compare/",
+    "status": 404,
+    "ok": false
+   },
+   {
+    "url": "https://curvescout.com/de/",
+    "status": 200,
+    "canonicalOk": true,
+    "title": true,
+    "jsonLd": true,
+    "ok": true
+   },
+   {
+    "url": "https://curvescout.com/rides.html",
+    "status": 200,
+    "canonicalOk": true,
+    "title": true,
+    "jsonLd": true,
+    "ok": true
+   },
+   {
+    "url": "https://curvescout.com/passes/",
+    "status": 200,
+    "canonicalOk": true,
+    "title": true,
+    "jsonLd": true,
+    "ok": true
+   },
+   {
+    "url": "https://curvescout.com/chapters/lubeck-return-road-fd577d7a7c9d.html",
+    "status": 200,
+    "canonicalOk": true,
+    "title": true,
+    "jsonLd": true,
+    "ok": true
+   },
+   {
+    "url": "https://curvescout.com/passes/kicking-horse-pass.html",
+    "status": 200,
+    "canonicalOk": true,
+    "title": true,
+    "jsonLd": true,
+    "ok": true
+   },
+   {
+    "url": "https://curvescout.com/read/lk/index.html",
+    "status": 200,
+    "canonicalOk": true,
+    "title": true,
+    "jsonLd": true,
+    "ok": true
+   },
+   {
+    "url": "https://curvescout.com/rides/geneva-chamonix-and-grand-st-bernard-doorway.html",
+    "status": 200,
+    "canonicalOk": true,
+    "title": true,
+    "jsonLd": true,
+    "ok": true
+   },
+   {
+    "url": "https://curvescout.com/app.js",
+    "status": 200,
+    "ok": true
+   },
+   {
+    "url": "https://curvescout.com/sw.js",
+    "status": 200,
+    "ok": true
+   },
+   {
+    "url": "https://curvescout.com/robots.txt",
+    "status": 200,
+    "ok": true
+   },
+   {
+    "url": "https://curvescout.com/sitemap.xml",
+    "status": 200,
+    "ok": true
+   },
+   {
+    "url": "https://curvescout.com/this-page-does-not-exist-1796652145000.html",
+    "status": 404,
+    "ok": true
+   }
+  ],
+  "failed": [
+   "https://curvescout.com/facts.html",
+   "https://curvescout.com/compare/"
+  ]
+ },
+ "actions": [
+  "parts waiting, restart failed: Command failed: gh workflow run cs-upload.yml --ref main\ncould not create workflow dispatch event: HTTP 422: Cannot trig"
+ ],
+ "status": "fail"
+}
