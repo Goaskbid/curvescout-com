@@ -1,0 +1,138 @@
+/* CurveScout release gates (r125, owner mandate 7 Dec 2026, parts F, G, J, L, M, N). Offline checks over the built site
+   folder. Every release runs this before it is packaged; the deploy job runs it again on the deployed tree
+   (release-gate.mjs). A gate may only be weakened with the owner's written approval (docs/ANTI-REGRESSION.md).
+     node .github/scripts/site-gates.mjs <site-folder> [--json out.json]
+   Exit 1 when any gate fails. No dependencies. */
+import fs from 'node:fs'; import path from 'node:path'; import zlib from 'node:zlib';
+const ROOT = path.resolve(process.argv[2] || '.'); const JOUT = process.argv.includes('--json') ? process.argv[process.argv.indexOf('--json') + 1] : null;
+const HOST = 'https://curvescout.com';
+const R = {}; const fail = (g, msg) => { (R[g] ||= { fail: [], n: 0 }).fail.push(msg); }; const pass = g => { (R[g] ||= { fail: [], n: 0 }).n++; };
+const rd = p => fs.readFileSync(path.join(ROOT, p), 'utf8'); const ex = p => fs.existsSync(path.join(ROOT, p));
+const SKIP = /^(\.git|\.github|node_modules|inbox|cloudflare|ops|data|assets|vendor|docs|tools)$/;
+function walk(d, out = []) { for (const e of fs.readdirSync(path.join(ROOT, d), { withFileTypes: true })) { const r = d ? d + '/' + e.name : e.name;
+  if (e.isDirectory()) { if (!(d === '' && SKIP.test(e.name))) walk(r, out); } else if (e.name.endsWith('.html')) out.push(r); } return out; }
+const urlOf = rel => HOST + '/' + rel.replace(/(^|\/)index\.html$/, '$1');
+const relOf = u => { let p = u.replace(HOST, '').split('#')[0].split('?')[0]; if (!p.startsWith('/')) return null; p = decodeURIComponent(p.slice(1)); if (p === '' || p.endsWith('/')) p += 'index.html'; return p; };
+const vis = s => s.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<!--[\s\S]*?-->/g, ' ').replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#160;/g, ' ').replace(/\s+/g, ' ');
+const attr = (s, re) => { const m = s.match(re); return m ? m[1] : null; };
+
+/* 1 build: core files, one version everywhere */
+for (const f of ['index.html', 'app.js', 'sw.js', 'styles.css', 'config.js', 'robots.txt', 'sitemap.xml', '404.html', 'data/index/site-counts.json']) ex(f) ? pass('01-build') : fail('01-build', 'missing ' + f);
+const V = (rd('sw.js').match(/const V = '([^']+)'/) || [])[1]; const VC = (rd('config.js').match(/curvescout-app-[a-z0-9.-]+/) || [])[0];
+V && V === VC ? pass('01-build') : fail('01-build', 'sw.js version ' + V + ' differs from config.js ' + VC);
+
+/* read every page once */
+const files = walk(''); const P = new Map();
+for (const f of files) { const s = rd(f); const head = s.slice(0, 6000);
+  const stub = /http-equiv="refresh"/i.test(head); const noindex = /<meta name="robots" content="[^"]*noindex/i.test(head);
+  P.set(f, { s, stub, noindex, idx: !stub && !noindex && f !== '404.html', canon: attr(head, /<link rel="canonical" href="([^"]+)"/) }); }
+const IDX = [...P].filter(([, p]) => p.idx).map(([f]) => f);
+
+/* 2 URL patterns: lower-case ascii file names, no spaces, no double extensions */
+for (const f of files) /^[a-z0-9][a-z0-9._\/-]*\.html$/.test(f) && !/\.html\.html$|--|\/\//.test(f) ? pass('02-url-patterns') : fail('02-url-patterns', f);
+
+/* 4 internal links + 17 assets, from indexable pages; redirect stubs must land on a real page in one hop */
+const exists = rel => rel && (ex(rel) || ex(rel.replace(/\.html$/, '') + '/index.html'));
+const stubTarget = f => { const t = attr(P.get(f).s.slice(0, 2000), /url=([^"'>]+)/i); return t ? relOf(t.startsWith('/') ? t : '/' + t) : null; };
+let checkedLinks = 0; const badLinks = new Map();
+for (const f of IDX) { const s = P.get(f).s.replace(/<script(?![^>]*ld\+json)[\s\S]*?<\/script>/g, '');
+  for (const m of s.matchAll(/\s(?:href|src)="(\/[^"#?]*)/g)) { const u = m[1]; if (u === '/' || u.startsWith('//')) continue; const rel = relOf(u); checkedLinks++;
+    if (!exists(rel)) badLinks.set(f + ' -> ' + u, 1); } }
+badLinks.size ? [...badLinks.keys()].slice(0, 40).forEach(k => fail('04-internal-links', k)) : pass('04-internal-links');
+if (badLinks.size > 40) fail('04-internal-links', '... ' + (badLinks.size - 40) + ' more');
+for (const [f, p] of P) if (p.stub) { const t = stubTarget(f); if (!t || !exists(t)) fail('04-redirect-stubs', f + ' -> ' + t); else if (P.get(t)?.stub) fail('04-redirect-chains', f + ' -> ' + t + ' -> ' + stubTarget(t)); else pass('04-redirect-stubs'); }
+
+/* 5 canonicals */
+for (const f of IDX) { const p = P.get(f); p.canon === urlOf(f) ? pass('05-canonicals') : fail('05-canonicals', f + ' canonical ' + p.canon); }
+for (const [f, p] of P) if (!p.idx && p.canon && !p.stub) { const t = relOf(p.canon); exists(t) ? pass('05-canonicals') : fail('05-canonicals', f + ' canonical points nowhere: ' + p.canon); }
+
+/* 6 robots: crawlable, sitemap listed, /ops/ closed, no promise to AI training crawlers */
+const rob = rd('robots.txt'); const star = (rob.split(/User-agent:\s*\*/i)[1] || '').split(/User-agent:/i)[0];
+/Disallow:\s*\/\s*$/m.test(star) ? fail('06-robots', 'User-agent * disallows everything') : pass('06-robots');
+/^Sitemap:\s*https:\/\/curvescout\.com\/sitemap\.xml/m.test(rob) ? pass('06-robots') : fail('06-robots', 'no Sitemap line');
+/Disallow:\s*\/ops\//.test(star) ? pass('06-robots') : fail('06-robots', '/ops/ not disallowed');
+for (const bot of ['GPTBot', 'ClaudeBot', 'CCBot', 'Google-Extended']) new RegExp('User-agent:\\s*' + bot + '\\s*\\nDisallow:\\s*/\\s*\\n').test(rob) ? pass('06-robots') : fail('06-robots', bot + ' training crawler not closed although legal.html reserves training');
+
+/* 7 sitemap: every listed URL exists, is indexable, is its own canonical; homepage and every indexable page listed */
+const locs = []; const smf = ['sitemap.xml', ...fs.readdirSync(ROOT).filter(f => /^sitemap-.*\.xml$/.test(f))];
+for (const f of smf) for (const m of rd(f).matchAll(/<loc>([^<]+)<\/loc>/g)) if (!/sitemap[^/]*\.xml$/.test(m[1])) locs.push(m[1]);
+const seen = new Set();
+for (const u of locs) { if (seen.has(u)) { fail('07-sitemap', 'listed twice ' + u); continue; } seen.add(u); const rel = relOf(u); const p = P.get(rel) || P.get(rel.replace(/\.html$/, '/index.html'));
+  if (!p) fail('07-sitemap', 'listed but no page ' + u); else if (!p.idx) fail('07-sitemap', 'listed but not indexable ' + u); else pass('07-sitemap'); }
+seen.has(HOST + '/') ? pass('07-sitemap') : fail('07-sitemap', 'homepage missing from sitemap');
+const missingFromSm = IDX.filter(f => !seen.has(urlOf(f))); missingFromSm.length ? fail('07-sitemap', missingFromSm.length + ' indexable pages not in the sitemap, e.g. ' + missingFromSm.slice(0, 5).join(', ')) : pass('07-sitemap');
+
+/* 8 metadata: title and description present and unique among indexable pages; 9 one H1 and real text; 10 server-rendered */
+const T = new Map(), D = new Map();
+for (const f of IDX) { const s = P.get(f).s; const t = attr(s, /<title>([^<]*)<\/title>/); const d = attr(s, /<meta name="description" content="([^"]*)"/);
+  if (!t || t.trim().length < 10) fail('08-metadata', f + ' title missing'); else { (T.get(t) || T.set(t, []).get(t)).push(f); }
+  if (!d || d.trim().length < 50) fail('08-metadata', f + ' description missing or short'); else { (D.get(d) || D.set(d, []).get(d)).push(f); }
+  const h1 = (s.match(/<h1[\s>]/g) || []).length; h1 === 1 ? pass('09-h1') : fail('09-h1', f + ' has ' + h1 + ' H1');
+  const main = (s.match(/<main[\s\S]*?<\/main>/) || [s])[0]; const words = vis(main).split(' ').length; words >= 80 ? pass('10-server-rendered') : fail('10-server-rendered', f + ' only ' + words + ' words in the HTML'); }
+for (const [t, fs_] of T) fs_.length > 1 ? fail('08-metadata', 'title used ' + fs_.length + 'x: "' + t.slice(0, 70) + '" ' + fs_.slice(0, 3).join(', ')) : pass('08-metadata');
+for (const [d, fs_] of D) fs_.length > 1 ? fail('08-metadata', 'description used ' + fs_.length + 'x: ' + fs_.slice(0, 3).join(', ')) : pass('08-metadata');
+
+/* lang + hreflang: every page declares a language; German pages say de; hreflang pairs point at each other */
+const HL = new Map();
+for (const f of IDX) { const s = P.get(f).s; const lang = attr(s, /<html[^>]*\slang="([^"]+)"/); const want = f.startsWith('de/') ? 'de' : 'en';
+  lang === want ? pass('11-language') : fail('11-language', f + ' lang=' + lang + ' expected ' + want);
+  const alts = [...s.slice(0, s.indexOf('</head>')).matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g)].map(m => [m[1], m[2]]); if (alts.length) HL.set(urlOf(f), alts); }
+for (const [u, alts] of HL) for (const [l, h] of alts) { if (l === 'x-default') continue; const back = HL.get(h); if (h === u) continue;
+  back && back.some(([, hh]) => hh === u) ? pass('11-hreflang') : fail('11-hreflang', u + ' -> ' + l + ' ' + h + ' has no link back'); }
+
+/* 12 structured data: every JSON-LD block parses, uses schema.org, known types only, BreadcrumbList items are real pages */
+const TYPES = new Set(['WebSite', 'WebPage', 'WebApplication', 'Organization', 'Person', 'BreadcrumbList', 'ListItem', 'Dataset', 'Article', 'NewsArticle', 'Place', 'TouristAttraction', 'TouristTrip', 'Trip', 'ItemList', 'Event', 'SportsEvent', 'FAQPage', 'Question', 'Answer', 'CollectionPage', 'AboutPage', 'ContactPage', 'Mountain', 'Landform', 'GeoCoordinates', 'PostalAddress', 'ImageObject', 'DataDownload', 'PropertyValue', 'Offer', 'Country', 'AdministrativeArea', 'City', 'Road', 'Map', 'SearchAction', 'EntryPoint', 'HowTo', 'HowToStep', 'Review', 'Rating', 'AggregateRating', 'DefinedTerm', 'TechArticle', 'MediaObject', 'VirtualLocation', 'Service', 'ContactPoint', 'Thing', 'CreativeWork', 'Report', 'Table', 'QuantitativeValue', 'SoftwareApplication', 'Brand', 'MonetaryAmount', 'OpeningHoursSpecification', 'GeoShape', 'LocalBusiness', 'LodgingBusiness', 'Museum', 'Landmark', 'LandmarksOrHistoricalBuildings', 'Park', 'NaturalFeature', 'BodyOfWater', 'Lake', 'Beach', 'Accommodation', 'Restaurant', 'CafeOrCoffeeShop', 'GasStation', 'Church', 'PlaceOfWorship', 'Castle', 'Organization', 'Dataset', 'DataCatalog', 'Periodical', 'PublicationIssue', 'Blog', 'BlogPosting', 'Series', 'CreativeWorkSeries', 'EventSeries', 'Audience', 'Language', 'SpeakableSpecification', 'Distance', 'Duration']);
+const walkLd = (o, cb) => { if (Array.isArray(o)) o.forEach(x => walkLd(x, cb)); else if (o && typeof o === 'object') { cb(o); Object.values(o).forEach(x => walkLd(x, cb)); } };
+for (const [f, p] of P) { if (p.stub) continue; for (const m of p.s.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) { let j;
+  try { j = JSON.parse(m[1]); } catch (e) { fail('12-structured-data', f + ' JSON-LD does not parse'); continue; }
+  const ctx = JSON.stringify(j).includes('schema.org'); ctx ? pass('12-structured-data') : fail('12-structured-data', f + ' JSON-LD without schema.org context');
+  walkLd(j, o => { const ts = [].concat(o['@type'] || []); for (const t of ts) if (!TYPES.has(t)) fail('12-structured-data', f + ' unexpected @type ' + t);
+    if (ts.includes('ListItem') && typeof o.item === 'string' && o.item.startsWith(HOST) && !exists(relOf(o.item))) fail('12-structured-data', f + ' breadcrumb to missing page ' + o.item); }); } }
+
+/* 13 count consistency: every page that states a headline count states the registry's number */
+const REG = JSON.parse(rd('data/index/site-counts.json')); const fmt = n => n.toLocaleString('en-US'); const fmtDe = n => n.toLocaleString('de-CH').replace(/[’']/g, '.');
+const CLAIMS = [[/([\d,.]+) rides? in ([\d,.]+) countries/gi, (a, b) => [a, b], [REG.ridesInPlanner, REG.countries]], [/([\d,.]+) Touren in ([\d,.]+) Ländern/gi, (a, b) => [a, b], [REG.ridesInPlanner, REG.countries]], [/([\d,.]{3,}) (?:mountain |Alpine )?passes (?:with their own page|we track|tracked|with a page)/gi, a => [a], [REG.passes]]];
+for (const [f, p] of P) { if (p.stub) continue; const t = vis(p.s);
+  for (const [re, pick, want] of CLAIMS) for (const m of t.matchAll(re)) { const got = pick(m[1], m[2]).map(x => +x.replace(/[,.]/g, ''));
+    got.every((g, i) => g === want[i]) ? pass('13-count-consistency') : fail('13-count-consistency', f + ': "' + m[0] + '" but the registry says ' + want.map(fmt).join(' / ')); } }
+
+/* 14 empty template variables and 15 placeholders / working titles in visible text of indexable pages */
+const TPL = /\{\{|\}\}|\$\{|\bundefined\b|\bNaN\b|\[object Object\]|\bnull\b(?! (?:hypothesis|island))/; const PH = /lorem ipsum|\bTODO\b|\bTBD\b|\bFIXME\b|\bXXX\b|\bplaceholder\b|\b(?:Seed|Scout) \d|short arc\b|\bSegment \d|Near Near/i; const PH2 = /Named road road/;
+for (const f of IDX) { const t = vis(P.get(f).s); const a = t.match(TPL), b = t.match(PH) || t.match(PH2);
+  const dbl = [...P.get(f).s.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, '').matchAll(/>([^<]{8,})</g)].map(m => m[1].match(/\b([a-z]{4,}) \1\b/)).find(Boolean);
+  dbl ? fail('15-placeholders', f + ': doubled word "' + dbl[0] + '"') : pass('15-placeholders');
+  a ? fail('14-template-vars', f + ': "' + t.slice(Math.max(0, a.index - 40), a.index + 30) + '"') : pass('14-template-vars');
+  b ? fail('15-placeholders', f + ': "' + t.slice(Math.max(0, b.index - 40), b.index + 40) + '"') : pass('15-placeholders'); }
+
+/* 16 dev panels and test hooks never ship */
+for (const f of ['index.html', 'app.js', 'sw.js', 'config.js']) { const s = rd(f); /localhost:|127\.0\.0\.1|debugger;|\bdevPanel\b|__DEV__\s*=\s*true/.test(s) ? fail('16-dev-exposure', f) : pass('16-dev-exposure'); }
+for (const f of IDX) /localhost:|127\.0\.0\.1/.test(P.get(f).s) ? fail('16-dev-exposure', f) : pass('16-dev-exposure');
+
+/* 17 duplicates: one indexable page per canonical; x.html and x/index.html never both indexable */
+const C = new Map(); for (const f of IDX) { const c = P.get(f).canon; if (C.has(c)) fail('17-duplicate-urls', c + ' claimed by ' + C.get(c) + ' and ' + f); else C.set(c, f); }
+for (const f of IDX) if (f.endsWith('/index.html') && P.get(f.replace(/\/index\.html$/, '.html'))?.idx) fail('17-duplicate-urls', f + ' and ' + f.replace(/\/index\.html$/, '.html'));
+pass('17-duplicate-urls');
+
+/* 18 images: og:image exists and has its size; every <img> has alt; 19 mobile: viewport on every page */
+for (const f of IDX) { const s = P.get(f).s; const og = attr(s, /<meta property="og:image" content="([^"]+)"/);
+  if (!og) fail('18-images', f + ' no og:image'); else if (og.startsWith(HOST) && !exists(relOf(og))) fail('18-images', f + ' og:image missing ' + og); else pass('18-images');
+  for (const m of s.matchAll(/<img\b[^>]*>/g)) /\salt="/.test(m[0]) ? pass('18-images') : fail('18-images', f + ' img without alt: ' + m[0].slice(0, 80));
+  /<meta name="viewport" content="width=device-width/.test(s) ? pass('19-mobile') : fail('19-mobile', f + ' no viewport'); }
+
+/* 20 performance and GitHub budget: page weight, no file over 10 MB, site under the release budget */
+let total = 0, big = [];
+(function sz(d) { for (const e of fs.readdirSync(path.join(ROOT, d), { withFileTypes: true })) { if (d === '' && /^(\.git|inbox)$/.test(e.name)) continue; const r = d ? d + '/' + e.name : e.name;
+  if (e.isDirectory()) sz(r); else { const n = fs.statSync(path.join(ROOT, r)).size; total += n; if (n > 10 << 20) big.push(r); } } })('');
+big.length ? fail('20-performance', 'files over 10 MB: ' + big.join(', ')) : pass('20-performance');
+const MIB = total / 1048576; MIB < 945 ? pass('20-performance') : fail('20-performance', 'site ' + MIB.toFixed(1) + ' MiB - the release budget is 945 MiB (upload STOP at 950)');
+for (const f of IDX) { const n = Buffer.byteLength(P.get(f).s); n < 400 * 1024 ? pass('20-performance') : fail('20-performance', f + ' HTML ' + Math.round(n / 1024) + ' KB'); }
+for (const f of IDX) /<script src="[^"]+"(?![^>]*\b(?:defer|async)\b)[^>]*><\/script>/.test(P.get(f).s.slice(0, P.get(f).s.indexOf('</head>'))) ? fail('20-performance', f + ' render-blocking script in head') : pass('20-performance');
+
+/* report */
+const gates = Object.keys(R).sort(); let failed = 0;
+for (const g of gates) { const r = R[g]; const ok = !r.fail.length; if (!ok) failed++;
+  console.log((ok ? 'PASS ' : 'FAIL ') + g.padEnd(24) + ' checks ' + String(r.n + r.fail.length).padStart(7) + (ok ? '' : '  failures ' + r.fail.length));
+  for (const x of r.fail.slice(0, 8)) console.log('       ' + x); }
+console.log(`\n${files.length} pages read, ${IDX.length} indexable, ${checkedLinks} internal links checked, site ${MIB.toFixed(1)} MiB, ${failed} of ${gates.length} gates failed`);
+if (JOUT) fs.writeFileSync(JOUT, JSON.stringify({ at: new Date().toISOString(), version: V, pages: files.length, indexable: IDX.length, siteMiB: +MIB.toFixed(1), gates: Object.fromEntries(gates.map(g => [g, { checks: R[g].n + R[g].fail.length, failures: R[g].fail }])) }, null, 1));
+process.exit(failed ? 1 : 0);

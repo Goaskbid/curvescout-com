@@ -24,6 +24,8 @@ async function main() {
      same push; if this one saved first, the deploy could not save and was lost (r65, r66, r68). The pass status is
      simply refreshed on the next run, after the deploy. */
   const waiting = fs.readdirSync('.').filter(f => /\.zip$/i.test(f)).concat(fs.existsSync('inbox') ? fs.readdirSync('inbox').filter(f => /\.zip$/i.test(f)) : []);
+  /* r125: post-deploy release gate (offline gates, parts left behind, live check, guarded rollback) */
+  if (!DRY) { try { await (await import('./release-gate.mjs')).run(); } catch (e) { console.log('release gate not run:', String(e && e.message || e).slice(0, 160)); } }
   if (waiting.length) { console.log('site upload waiting (' + waiting.join(', ') + '): pass status left unchanged this run'); return; }
   const passes = JSON.parse(fs.readFileSync('data/passes.json', 'utf8')).passes || [];
   writeState(await collect(passes));
