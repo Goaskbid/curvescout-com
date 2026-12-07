@@ -6,6 +6,8 @@
   X-Frame-Options: SAMEORIGIN
   Strict-Transport-Security: max-age=31536000
   Permissions-Policy: camera=(), microphone=(), payment=(), usb=()
+  tdm-reservation: 1
+  tdm-policy: https://curvescout.com/legal.html#use
 /sw.js
   Cache-Control: no-cache
 /*.html

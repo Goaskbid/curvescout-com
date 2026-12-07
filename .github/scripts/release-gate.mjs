@@ -16,7 +16,11 @@
 import fs from 'node:fs'; import { execFileSync, spawnSync } from 'node:child_process';
 const HOST = process.env.CS_GATE_HOST || 'https://curvescout.com'; const OUT = 'ops/live-check.json';
 const sh = (c, a, o = {}) => execFileSync(c, a, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], ...o }).trim();
-const push = () => { for (let i = 0; i < 3; i++) { try { sh('git', ['push', '-q', 'origin', 'HEAD:main']); return; } catch { try { sh('git', ['pull', '-q', '--rebase', 'origin', 'main']); } catch {} } } throw new Error('push failed'); };
+/* r133: the pull before a retry stashes the job's other uncommitted work (pass feed, status page) and lets our commit win a
+   conflict on generated files (sitemaps, calendar pages); a half-done rebase is aborted so the next try starts clean.
+   Before r133 a plain pull refused to run on the dirty tree, so when the sitemap workflow pushed first, nothing was pushed. */
+const pullOver = () => { try { sh('git', ['-c', 'rebase.autoStash=true', 'pull', '-q', '--rebase', '-X', 'theirs', 'origin', 'main']); } catch (e) { try { sh('git', ['rebase', '--abort']); } catch {} throw e; } };
+const push = () => { for (let i = 0; i < 4; i++) { try { sh('git', ['push', '-q', 'origin', 'HEAD:main']); return; } catch { try { pullOver(); } catch {} } } throw new Error('push failed'); };
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 async function get(u, tries = 2) { for (let i = 0; i < tries; i++) { try { const r = await fetch(u, { redirect: 'manual', signal: AbortSignal.timeout(15000), headers: { 'cache-control': 'no-cache', 'user-agent': 'curvescout-release-gate' } }); return { status: r.status, text: r.status < 300 ? await r.text() : '' }; } catch (e) { await sleep(4000); } } return { status: 0, text: '' }; }
 export async function run({ wait = true, commit = true } = {}) {
@@ -87,7 +91,7 @@ export async function run({ wait = true, commit = true } = {}) {
   try { fs.mkdirSync('ops', { recursive: true }); fs.writeFileSync(OUT, JSON.stringify(rep, null, 1));
     const dig = r => JSON.stringify([r.version, r.status, r.offline && r.offline.failed, r.live && r.live.failed, r.actions, r.rolledBack]);
     if (commit && dig(rep) !== dig(prevRep)) { sh('git', ['add', OUT]); try { sh('git', ['diff', '--cached', '--quiet']); } catch { sh('git', ['-c', 'user.name=curvescout-release-gate', '-c', 'user.email=41898282+github-actions[bot]@users.noreply.github.com', 'commit', '-qm', 'Release gate: ' + rep.status + ' ' + (rep.version || '')]);
-      for (let i = 0; i < 3; i++) { try { sh('git', ['push', '-q', 'origin', 'HEAD:main']); break; } catch { try { sh('git', ['pull', '-q', '--rebase', 'origin', 'main']); } catch {} } } } }
+      try { push(); } catch (e) { console.log('release gate: report not pushed:', String(e.message).slice(0, 120)); } } }
   } catch (e) { console.log('release gate: could not record', String(e.message).slice(0, 160)); }
   console.log('release gate', rep.status, rep.version, JSON.stringify({ offline: rep.offline.failed, live: rep.live.failed, actions: rep.actions }).slice(0, 1200));
   return rep;

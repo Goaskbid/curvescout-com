@@ -29,7 +29,7 @@
         return '<li><a href="' + esc(i.href) + '" target="_blank" rel="noopener">' + (i.img ? '<img src="' + esc(i.img) + '" alt="" loading="lazy">' : '') +
           '<span class="t"><b>' + esc(i.title) + '</b>' + (i.k ? '<span class="k">' + esc(i.k) + '</span>' : '') + (i.sub ? '<span>' + esc(i.sub) + '</span>' : '') + '</span></a></li>'; }).join('') + '</ul>'
         : '<div class="e">Nothing to show here right now.</div>') +
-      '<div class="f">' + (more ? '<a href="' + esc(more) + '" target="_blank" rel="noopener">More on CurveScout</a> · ' : '') + 'Updated automatically</div></div>';
+      '<div class="f">' + (more ? '<a href="' + esc(more) + '" target="_blank" rel="noopener">More on CurveScout</a> · ' : '') + 'Updated automatically · © CurveScout</div></div>';
     el.insertBefore(host, el.firstChild);
   }
   function soon(e) {
@@ -43,6 +43,9 @@
     'events-near': function (el) { return get('/data/events/upcoming.json').then(function (j) { var la = num(el.getAttribute('data-lat')), lo = num(el.getAttribute('data-lon')), r = num(el.getAttribute('data-km'), 200), n = num(el.getAttribute('data-limit'), 5);
       var l = (j.events || []).map(function (e) { return { e: e, d: km(la, lo, e.lat, e.lon) }; }).filter(function (x) { return x.d <= r; }).slice(0, n);
       frame(el, 'Motorcycle events nearby', l.map(function (x) { return { href: x.e.page, img: x.e.img, title: x.e.name, k: soon(x.e), sub: x.e.when + ' · ' + Math.round(x.d) + ' km' }; }), B + '/events/'); }); },
+    'events-country': function (el) { return get('/data/events/upcoming.json').then(function (j) { var cc = el.getAttribute('data-cc'), n = num(el.getAttribute('data-limit'), 6);
+      var l = (j.events || []).filter(function (e) { return e.cc === cc; }).slice(0, n);
+      frame(el, 'Next motorcycle events', l.map(function (e) { return { href: e.page, img: e.img, title: e.name, k: soon(e), sub: e.when + ' · ' + e.place }; }), B + '/events/'); }); },
     ride: function (el) { return get('/data/embed/rides.json').then(function (j) { var id = el.getAttribute('data-ride'), r = (j.rides || []).filter(function (x) { return x[0] === id; })[0];
       frame(el, 'Motorcycle ride', r ? [{ href: href(r), title: r[1], sub: r[4] + ' km · Curve Score ' + r[5] }] : [], r ? href(r) : B + '/rides.html'); }); },
     'rides-near': function (el) { return get('/data/embed/rides.json').then(function (j) { var la = num(el.getAttribute('data-lat')), lo = num(el.getAttribute('data-lon')), r = num(el.getAttribute('data-km'), 60), n = num(el.getAttribute('data-limit'), 5);

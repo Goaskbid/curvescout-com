@@ -1,5 +1,14 @@
 # CurveScout changelog (repository record)
 
+## r133 - 7 December 2026
+- One click to put CurveScout on another website: every ride, pass, event and country-events page has a prominent
+  "Put this on your website" box (button copies the card code, three-step explainer); the calendar and partner pages
+  lead with the same. Cards and feeds carry the copyright line; the Cloudflare headers add the TDM reservation.
+
+## r132 - 7 December 2026
+- Partner cards: no coordinates to type any more - find your place by address, hotel or town (Photon, OpenStreetMap
+  data) or tap it on the map and drag the pin.
+
 ## r132 - 7 December 2026
 - Partner cards: no coordinates to type any more - find your place by address, hotel or town (Photon, OpenStreetMap
   data) or tap it on the map and drag the pin.
