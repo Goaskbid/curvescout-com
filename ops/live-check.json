@@ -1,15 +1,15 @@
 {
- "at": "2026-12-07T16:13:06.437Z",
- "version": "curvescout-app-r126-20261207",
+ "at": "2026-12-07T16:42:18.558Z",
+ "version": "curvescout-app-r127-20261207",
  "offline": {
   "exit": 0,
   "pages": 44315,
-  "indexable": 5610,
-  "siteMiB": 903.5,
+  "indexable": 5559,
+  "siteMiB": 903.7,
   "failed": []
  },
  "live": {
-  "versionServed": "curvescout-app-r126-20261207",
+  "versionServed": "curvescout-app-r127-20261207",
   "versionMatches": true,
   "checks": [
    {
@@ -70,7 +70,7 @@
     "ok": true
    },
    {
-    "url": "https://curvescout.com/passes/khunjerab-pass.html",
+    "url": "https://curvescout.com/passes/khardung-la.html",
     "status": 200,
     "canonicalOk": true,
     "title": true,
@@ -78,7 +78,7 @@
     "ok": true
    },
    {
-    "url": "https://curvescout.com/read/kp/",
+    "url": "https://curvescout.com/read/kg/",
     "status": 200,
     "canonicalOk": true,
     "title": true,
@@ -86,7 +86,7 @@
     "ok": true
    },
    {
-    "url": "https://curvescout.com/rides/forks-of-the-credit.html",
+    "url": "https://curvescout.com/rides/golden-circle.html",
     "status": 200,
     "canonicalOk": true,
     "title": true,
@@ -114,7 +114,7 @@
     "ok": true
    },
    {
-    "url": "https://curvescout.com/this-page-does-not-exist-1796660166816.html",
+    "url": "https://curvescout.com/this-page-does-not-exist-1796661874145.html",
     "status": 404,
     "ok": true
    }
@@ -122,7 +122,6 @@
   "failed": []
  },
  "actions": [
-  "deployed parts left behind: CurveScout-r126-part02.zip, CurveScout-r126-part03.zip, CurveScout-r126-part04.zip (site 904 MiB)",
   "sitemap rebuilt and published"
  ],
  "status": "pass"
