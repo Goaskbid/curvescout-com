@@ -1,12 +1,25 @@
 {
- "at": "2026-12-07T14:02:17.978Z",
- "version": "curvescout-app-r124-20261207",
+ "at": "2026-12-07T14:19:16.746Z",
+ "version": "curvescout-app-r125-20261207",
  "offline": {
   "exit": 1,
-  "failed": []
+  "pages": 44307,
+  "indexable": 5619,
+  "siteMiB": 932.3,
+  "failed": [
+   {
+    "gate": "07-sitemap",
+    "failures": 330,
+    "first": [
+     "listed but not indexable https://curvescout.com/chapters/agerisee-water-stop-0b60263a2915.html",
+     "listed but not indexable https://curvescout.com/chapters/ahrensburg-clean-exit-37616e656542.html",
+     "listed but not indexable https://curvescout.com/chapters/airolo-fuel-and-water-af67ad2ac7ed.html"
+    ]
+   }
+  ]
  },
  "live": {
-  "versionServed": "curvescout-app-r124-20261207",
+  "versionServed": "curvescout-app-r125-20261207",
   "versionMatches": true,
   "checks": [
    {
@@ -20,13 +33,19 @@
    },
    {
     "url": "https://curvescout.com/facts.html",
-    "status": 404,
-    "ok": false
+    "status": 200,
+    "canonicalOk": true,
+    "title": true,
+    "jsonLd": true,
+    "ok": true
    },
    {
     "url": "https://curvescout.com/compare/",
-    "status": 404,
-    "ok": false
+    "status": 200,
+    "canonicalOk": true,
+    "title": true,
+    "jsonLd": true,
+    "ok": true
    },
    {
     "url": "https://curvescout.com/de/",
@@ -71,10 +90,10 @@
    {
     "url": "https://curvescout.com/read/lk/index.html",
     "status": 200,
-    "canonicalOk": true,
+    "canonicalOk": false,
     "title": true,
     "jsonLd": true,
-    "ok": true
+    "ok": false
    },
    {
     "url": "https://curvescout.com/rides/geneva-chamonix-and-grand-st-bernard-doorway.html",
@@ -105,18 +124,15 @@
     "ok": true
    },
    {
-    "url": "https://curvescout.com/this-page-does-not-exist-1796652145000.html",
+    "url": "https://curvescout.com/this-page-does-not-exist-1796653288618.html",
     "status": 404,
     "ok": true
    }
   ],
   "failed": [
-   "https://curvescout.com/facts.html",
-   "https://curvescout.com/compare/"
+   "https://curvescout.com/read/lk/index.html"
   ]
  },
- "actions": [
-  "parts waiting, restart failed: Command failed: gh workflow run cs-upload.yml --ref main\ncould not create workflow dispatch event: HTTP 422: Cannot trig"
- ],
+ "actions": [],
  "status": "fail"
 }
