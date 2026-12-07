@@ -1,5 +1,34 @@
 # CurveScout changelog (repository record)
 
+## r130 - 7 December 2026 (includes r129)
+- Championship rounds 2027 with sources: MotoGP 22, WorldSBK 12, MXGP 20, AMA Supercross 17, AMA Pro Motocross 11,
+  British Superbike 11, MotoAmerica 10, Endurance World Championship 4; rounds dropped from 2027 marked.
+- Every event is tagged with its make (Harley-Davidson, Ducati, BMW ...), kind of racing (MotoGP, Superbike, Speedway,
+  Motocross, road racing on public roads ...) and scene (classic, custom, scooters, adventure); filters for all three.
+- Up to three rotating photographs and a freely licensed logo per event (Wikimedia Commons, credited); the map poster
+  fills in where Commons has fewer.
+- Map and globe on the calendar and country pages; "Near me" (planner start or browser location, kept on the device)
+  highlights events within 300 km, with distances; a pulsing ring marks events on now or within six weeks, also on the
+  atlas and the app globe; the app home shows "Near you and soon".
+- Biker events calendar rebuilt from one source, data/events/master.json (471 event series, 51 countries). Every event
+  has its own page (events/e/<id>.html) with the dates, the place, the type, the organiser and contact, a photograph
+  where a freely licensed one exists (credit and licence under it), the best rides and the passes nearby, an
+  add-to-calendar button and a card organisers can embed. The calendar (events/) lists the next twelve months in a
+  filterable table, with the next six weeks on top; country pages and the German DACH page follow the same data.
+- 2027 dates researched and entered with their source: all 22 MotoGP rounds, all 12 WorldSBK rounds (Valencia, Misano
+  and Shanghai added), Dakar (now Portugal to Morocco), Pre-TT Classic, December toy runs and more. BMW Motorrad Days
+  2027 (cancelled) and the rounds not on the 2027 calendars are marked so. Duplicates merged, wrong types and two wrong
+  locations corrected; 33 series whose source gave two different months now say both.
+- Always current: .github/scripts/events-build.mjs runs every three hours in the pass-feed job with today's date, so a
+  past edition never shows as the next one; it fetches event photographs from Wikimedia Commons (licence-checked, 20 MiB
+  cap) and stages the changes. The app reads the fresh feed at start, so map and globe follow the calendar too.
+- Map and globe: biker events of the next months on the atlas (switch in the corner) and on the globe (layer "Biker
+  events"); pins open the event page.
+- Partners: /partners/ with free embeddable cards (best rides near a place, events near a place, passes nearby, one
+  event; embed/cs.js, no cookies), an open calendar feed (events/curvescout-events.ics) and JSON feeds.
+- Gate 23 (events): no past date offered, no held country, table and feed agree, event pages complete, photographs
+  credited and within budget, and the rebuild not older than two days.
+
 ## r128 - 7 December 2026
 - 20 rides whose stored road took a car-carrying train instead of a road (BLS Autoverlad Brig-Iselle, Autoverlad
   Furka, Le Shuttle) are held out of the planner and out of search until they are re-routed over the road: among them

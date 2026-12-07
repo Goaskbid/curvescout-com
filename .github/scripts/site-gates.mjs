@@ -146,6 +146,27 @@ try { const flags = JSON.parse(rd('data/route-flags.json')); const B = new Set(O
     const bad = [...s.matchAll(/href="(?:https:\/\/curvescout\.com)?\/(?:rides\/([^"#?\/]+)\.html|#\/ride\/([^"#?&]+))"/g)].map(m => m[1] || m[2]).filter(i => B.has(i) && !i.startsWith('motorcycle-roads'));
     bad.length ? fail('22-planner-integrity', f + ' offers a held ride: ' + bad[0]) : pass('22-planner-integrity'); } }
 catch (e) { fail('22-planner-integrity', 'check could not run: ' + e.message); }
+/* 23 events (r129): the calendar is current - no past edition offered as the next one, no held country, the table and the
+   feed agree, every event page is complete, photographs carry their credit, and the 3-hourly rebuild is alive */
+try { const TD = new Date().toISOString().slice(0, 10), G = '23-events';
+  const master = JSON.parse(rd('data/events/master.json')); master.events.length > 400 ? pass(G) : fail(G, 'master.json holds only ' + master.events.length + ' events');
+  const up = JSON.parse(rd('data/events/upcoming.json')); const feed = JSON.parse(rd('data/events.json'));
+  const age = (Date.parse(TD) - Date.parse(feed.updated || '2000-01-01')) / 864e5; age <= 2 ? pass(G) : fail(G, 'the events feed was last rebuilt ' + feed.updated + ' - the 3-hourly rebuild is not running');
+  for (const r of feed.rows) (r[6] !== 'x' || r[5] >= TD) ? pass(G) : fail(G, 'data/events.json offers a past date: ' + r[2] + ' ' + r[5]);
+  let held = []; try { held = JSON.parse(rd('data/events/held-countries.json')).cc || []; } catch (e) {}
+  for (const e of up.events) held.includes(e.cc) ? fail(G, e.name + ' is in a held country (' + e.cc + ')') : pass(G);
+  const idx = P.get('events/index.html'); if (!idx || !idx.idx) fail(G, 'events/index.html missing or not indexable'); else {
+    const rows = (idx.s.match(/<tr data-id=/g) || []).length; rows === up.events.length ? pass(G) : fail(G, 'calendar table has ' + rows + ' rows, the feed ' + up.events.length); }
+  const pages = [...P.keys()].filter(f => /^events\/e\/[^/]+\.html$/.test(f)); pages.length >= master.events.length - 20 ? pass(G) : fail(G, 'only ' + pages.length + ' event pages');
+  for (const f of pages) { const p = P.get(f), s = p.s;
+    if (!/<h1>[^<]+<\/h1>/.test(s) || p.canon !== urlOf(f)) { fail(G, f + ' lacks a heading or its own canonical'); continue; }
+    const ends = [...s.matchAll(/"endDate":"(\d{4}-\d\d-\d\d)"/g)].map(m => m[1]).filter(d => d < TD); ends.length ? fail(G, f + ' marks up a past date ' + ends[0]) : pass(G); }
+  let ph = {}; try { ph = JSON.parse(rd('data/events/photos.json')); } catch (e) {}
+  let bytes = 0; if (ex('assets/events')) for (const f of fs.readdirSync(path.join(ROOT, 'assets/events'))) { bytes += fs.statSync(path.join(ROOT, 'assets/events', f)).size;
+    const all = Object.values(ph).flatMap(x => [].concat(x.files || (x.file ? [x] : []), x.logo ? [x.logo] : [])); const r = all.find(x => x.file === 'assets/events/' + f);
+    r && r.license && r.page && r.artist ? pass(G) : fail(G, 'assets/events/' + f + ' has no recorded licence and credit'); }
+  bytes <= 18 * 1048576 ? pass(G) : fail(G, 'event photographs take ' + (bytes / 1048576).toFixed(1) + ' MiB (cap 18)'); }
+catch (e) { fail('23-events', 'check could not run: ' + e.message); }
 /* 20 performance and GitHub budget: page weight, no file over 10 MB, site under the release budget */
 let total = 0, big = [];
 (function sz(d) { for (const e of fs.readdirSync(path.join(ROOT, d), { withFileTypes: true })) { if (d === '' && /^(\.git|inbox)$/.test(e.name)) continue; const r = d ? d + '/' + e.name : e.name;

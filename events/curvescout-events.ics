@@ -1,0 +1,1624 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CurveScout//Motorcycle events//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:CurveScout motorcycle events
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+BEGIN:VEVENT
+UID:santas-on-a-bike-devon-ride-20261212@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Santas on a Bike - Devon ride
+LOCATION:Taunton\, United Kingdom
+GEO:51.015;-3.106
+URL:https://curvescout.com/events/e/santas-on-a-bike-devon-ride.html
+DESCRIPTION:Charity ride. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/santas-on-a-bike-devon-ride.html
+END:VEVENT
+BEGIN:VEVENT
+UID:tulsa-toy-run-20261213@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Tulsa Toy Run
+LOCATION:Tulsa\, United States
+GEO:36.1335;-95.9281
+URL:https://curvescout.com/events/e/tulsa-toy-run.html
+DESCRIPTION:Charity ride. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/tulsa-toy-run.html
+END:VEVENT
+BEGIN:VEVENT
+UID:christmas-eve-meet-on-the-grosser-feldberg-20261224@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Christmas Eve meet on the Grosser Feldberg
+LOCATION:near Frankfurt am Main\, Germany
+GEO:50.232;8.457
+URL:https://curvescout.com/events/e/christmas-eve-meet-on-the-grosser-feldberg.html
+DESCRIPTION:Rider meet. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/christmas-eve-meet-on-the-grosser-feldberg.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ama-supercross-anaheim-1-20270109@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:AMA Supercross Anaheim 1
+LOCATION:Anaheim\, United States
+GEO:33.8333;-117.9167
+URL:https://curvescout.com/events/e/ama-supercross-anaheim-1.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/ama-supercross-anaheim-1.html
+END:VEVENT
+BEGIN:VEVENT
+UID:dakar-rally-motorcycle-category-20270109@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270124
+SUMMARY:Dakar Rally Motorcycle Category
+LOCATION:Loulé\, Portugal
+GEO:37.138;-8.022
+URL:https://curvescout.com/events/e/dakar-rally-motorcycle-category.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/dakar-rally-motorcycle-category.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ama-supercross-san-diego-20270116@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:AMA Supercross San Diego
+LOCATION:San Diego\, United States
+GEO:32.7167;-117.15
+URL:https://curvescout.com/events/e/ama-supercross-san-diego.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/ama-supercross-san-diego.html
+END:VEVENT
+BEGIN:VEVENT
+UID:motor-bike-expo-verona-20270122@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270125
+SUMMARY:Motor Bike Expo Verona
+LOCATION:Verona\, Italy
+GEO:45.422;10.982
+URL:https://curvescout.com/events/e/motor-bike-expo-verona.html
+DESCRIPTION:Custom bike festival. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/motor-bike-expo-verona.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ama-supercross-anaheim-2-20270123@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:AMA Supercross Anaheim 2
+LOCATION:Anaheim\, United States
+GEO:33.8333;-117.9167
+URL:https://curvescout.com/events/e/ama-supercross-anaheim-2.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/ama-supercross-anaheim-2.html
+END:VEVENT
+BEGIN:VEVENT
+UID:elefantentreffen-20270128@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270201
+SUMMARY:Elefantentreffen
+LOCATION:Thurmansbang\, Germany
+GEO:48.775;13.317
+URL:https://curvescout.com/events/e/elefantentreffen.html
+DESCRIPTION:Rally & festival. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/elefantentreffen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:motorradwelt-bodensee-20270129@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+SUMMARY:Motorradwelt Bodensee
+LOCATION:Friedrichshafen\, Germany
+GEO:47.671;9.509
+URL:https://curvescout.com/events/e/motorradwelt-bodensee.html
+DESCRIPTION:Show & expo. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/motorradwelt-bodensee.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ama-supercross-san-antonio-20270130@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:AMA Supercross San Antonio
+LOCATION:San Antonio\, United States
+GEO:29.417;-98.479
+URL:https://curvescout.com/events/e/ama-supercross-san-antonio.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/ama-supercross-san-antonio.html
+END:VEVENT
+BEGIN:VEVENT
+UID:mp-motorcycle-show-20270205@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270208
+SUMMARY:MP Motorcycle Show
+LOCATION:Helsinki\, Finland
+GEO:60.2036;24.9365
+URL:https://curvescout.com/events/e/mp-motorcycle-show.html
+DESCRIPTION:Show & expo. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/mp-motorcycle-show.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ama-supercross-tampa-20270206@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:AMA Supercross Tampa
+LOCATION:Tampa\, United States
+GEO:27.976;-82.503
+URL:https://curvescout.com/events/e/ama-supercross-tampa.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/ama-supercross-tampa.html
+END:VEVENT
+BEGIN:VEVENT
+UID:burt-munro-challenge-20270210@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270215
+SUMMARY:Burt Munro Challenge
+LOCATION:Invercargill\, New Zealand
+GEO:-46.413;168.354
+URL:https://curvescout.com/events/e/burt-munro-challenge.html
+DESCRIPTION:Rally & festival. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/burt-munro-challenge.html
+END:VEVENT
+BEGIN:VEVENT
+UID:salon-du-2-roues-lyon-20270211@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270215
+SUMMARY:Salon du 2 Roues Lyon
+LOCATION:near Lyon\, France
+GEO:45.732;4.947
+URL:https://curvescout.com/events/e/salon-du-2-roues-lyon.html
+DESCRIPTION:Show & expo. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/salon-du-2-roues-lyon.html
+END:VEVENT
+BEGIN:VEVENT
+UID:imot-internationale-motorrad-ausstellung-20270212@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270215
+SUMMARY:IMOT Internationale Motorrad Ausstellung
+LOCATION:near Munich\, Germany
+GEO:48.193;11.605
+URL:https://curvescout.com/events/e/imot-internationale-motorrad-ausstellung.html
+DESCRIPTION:Show & expo. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/imot-internationale-motorrad-ausstellung.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ama-supercross-glendale-20270213@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:AMA Supercross Glendale
+LOCATION:near Phoenix\, United States
+GEO:33.5387;-112.186
+URL:https://curvescout.com/events/e/ama-supercross-glendale.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/ama-supercross-glendale.html
+END:VEVENT
+BEGIN:VEVENT
+UID:motorbeurs-utrecht-20270218@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270222
+SUMMARY:MOTORbeurs Utrecht
+LOCATION:Utrecht\, Netherlands
+GEO:52.088;5.105
+URL:https://curvescout.com/events/e/motorbeurs-utrecht.html
+DESCRIPTION:Rider meet. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/motorbeurs-utrecht.html
+END:VEVENT
+BEGIN:VEVENT
+UID:intermot-20270219@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270222
+SUMMARY:INTERMOT
+LOCATION:Köln\, Germany
+GEO:50.947;6.983
+URL:https://curvescout.com/events/e/intermot.html
+DESCRIPTION:Show & expo. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/intermot.html
+END:VEVENT
+BEGIN:VEVENT
+UID:moto-zurich-20270219@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270222
+SUMMARY:Moto Zürich
+LOCATION:Zurich\, Switzerland
+GEO:47.414;8.553
+URL:https://curvescout.com/events/e/moto-zurich.html
+DESCRIPTION:Show & expo. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/moto-zurich.html
+END:VEVENT
+BEGIN:VEVENT
+UID:worldsbk-australia-round-20270219@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270222
+SUMMARY:WorldSBK Australia Round
+LOCATION:Phillip Island\, Australia
+GEO:-38.49;145.23
+URL:https://curvescout.com/events/e/worldsbk-australia-round.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/worldsbk-australia-round.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ama-supercross-detroit-20270220@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:AMA Supercross Detroit
+LOCATION:Detroit\, United States
+GEO:42.34;-83.046
+URL:https://curvescout.com/events/e/ama-supercross-detroit.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/ama-supercross-detroit.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ama-supercross-arlington-20270227@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:AMA Supercross Arlington
+LOCATION:near Fort Worth\, United States
+GEO:32.7473;-97.0945
+URL:https://curvescout.com/events/e/ama-supercross-arlington.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/ama-supercross-arlington.html
+END:VEVENT
+BEGIN:VEVENT
+UID:mxgp-of-andalucia-20270227@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270301
+SUMMARY:MXGP of Andalucia
+LOCATION:Almonte\, Spain
+GEO:37.262;-6.517
+URL:https://curvescout.com/events/e/mxgp-of-andalucia.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/mxgp-of-andalucia.html
+END:VEVENT
+BEGIN:VEVENT
+UID:motorrader-dortmund-20270304@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270308
+SUMMARY:Motorräder Dortmund
+LOCATION:Dortmund\, Germany
+GEO:51.495;7.457
+URL:https://curvescout.com/events/e/motorrader-dortmund.html
+DESCRIPTION:Show & expo. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/motorrader-dortmund.html
+END:VEVENT
+BEGIN:VEVENT
+UID:daytona-bike-week-20270305@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270315
+SUMMARY:Daytona Bike Week
+LOCATION:Daytona Beach\, United States
+GEO:29.211;-81.023
+URL:https://curvescout.com/events/e/daytona-bike-week.html
+DESCRIPTION:Rally & festival. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/daytona-bike-week.html
+END:VEVENT
+BEGIN:VEVENT
+UID:thai-motorcycle-grand-prix-20270305@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270308
+SUMMARY:Thai Motorcycle Grand Prix
+LOCATION:Buri Ram\, Thailand
+GEO:14.994;103.102
+URL:https://curvescout.com/events/e/thai-motorcycle-grand-prix.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/thai-motorcycle-grand-prix.html
+END:VEVENT
+BEGIN:VEVENT
+UID:daytona-supercross-20270306@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Daytona Supercross
+LOCATION:Daytona Beach\, United States
+GEO:29.2167;-81.0167
+URL:https://curvescout.com/events/e/daytona-supercross.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/daytona-supercross.html
+END:VEVENT
+BEGIN:VEVENT
+UID:motoamerica-daytona-200-20270311@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270314
+SUMMARY:MotoAmerica Daytona 200
+LOCATION:Daytona Beach\, United States
+GEO:29.185;-81.07
+URL:https://curvescout.com/events/e/motoamerica-daytona-200.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/motoamerica-daytona-200.html
+END:VEVENT
+BEGIN:VEVENT
+UID:qatar-motorcycle-grand-prix-20270312@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:Qatar Motorcycle Grand Prix
+LOCATION:near Baladiyat ad Dawhah\, Qatar
+GEO:25.4209;51.4903
+URL:https://curvescout.com/events/e/qatar-motorcycle-grand-prix.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/qatar-motorcycle-grand-prix.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ama-supercross-indianapolis-20270313@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:AMA Supercross Indianapolis
+LOCATION:Indianapolis\, United States
+GEO:39.7667;-86.1667
+URL:https://curvescout.com/events/e/ama-supercross-indianapolis.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/ama-supercross-indianapolis.html
+END:VEVENT
+BEGIN:VEVENT
+UID:mxgp-of-argentina-20270313@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+SUMMARY:MXGP of Argentina
+LOCATION:San Carlos de Bariloche\, Argentina
+GEO:-41.133;-71.31
+URL:https://curvescout.com/events/e/mxgp-of-argentina.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/mxgp-of-argentina.html
+END:VEVENT
+BEGIN:VEVENT
+UID:overland-expo-socal-20270313@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+SUMMARY:Overland Expo SoCal
+LOCATION:Costa Mesa\, United States
+GEO:33.666;-117.9
+URL:https://curvescout.com/events/e/overland-expo-socal.html
+DESCRIPTION:Adventure festival. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/overland-expo-socal.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ktm-adventure-rally-australia-20270314@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270320
+SUMMARY:KTM Adventure Rally Australia
+LOCATION:Ballarat\, Australia
+GEO:-37.562;143.85
+URL:https://curvescout.com/events/e/ktm-adventure-rally-australia.html
+DESCRIPTION:Adventure festival. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/ktm-adventure-rally-australia.html
+END:VEVENT
+BEGIN:VEVENT
+UID:worldsbk-portugal-round-20270319@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270322
+SUMMARY:WorldSBK Portugal Round
+LOCATION:Portimão\, Portugal
+GEO:37.1366;-8.5377
+URL:https://curvescout.com/events/e/worldsbk-portugal-round.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/worldsbk-portugal-round.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ama-supercross-seattle-20270320@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:AMA Supercross Seattle
+LOCATION:Seattle\, United States
+GEO:47.595;-122.332
+URL:https://curvescout.com/events/e/ama-supercross-seattle.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/ama-supercross-seattle.html
+END:VEVENT
+BEGIN:VEVENT
+UID:mxgp-of-italy-montevarchi-20270327@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270329
+SUMMARY:MXGP of Italy Montevarchi
+LOCATION:near Arezzo\, Italy
+GEO:43.523;11.57
+URL:https://curvescout.com/events/e/mxgp-of-italy-montevarchi.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/mxgp-of-italy-montevarchi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:semana-internacional-de-la-moto-mazatl-n-20270331@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270404
+SUMMARY:Semana Internacional de la Moto Mazatlán
+LOCATION:near Mazatlán\, Mexico
+GEO:23.276;-106.454
+URL:https://curvescout.com/events/e/semana-internacional-de-la-moto-mazatl-n.html
+DESCRIPTION:Rally & festival. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/semana-internacional-de-la-moto-mazatl-n.html
+END:VEVENT
+BEGIN:VEVENT
+UID:brazilian-motorcycle-grand-prix-20270402@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270405
+SUMMARY:Brazilian Motorcycle Grand Prix
+LOCATION:Goiânia\, Brazil
+GEO:-16.6869;-49.2648
+URL:https://curvescout.com/events/e/brazilian-motorcycle-grand-prix.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/brazilian-motorcycle-grand-prix.html
+END:VEVENT
+BEGIN:VEVENT
+UID:warsaw-motorcycle-show-20270402@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270405
+SUMMARY:Warsaw Motorcycle Show
+LOCATION:near Warsaw\, Poland
+GEO:52.1386;20.8728
+URL:https://curvescout.com/events/e/warsaw-motorcycle-show.html
+DESCRIPTION:Show & expo. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/warsaw-motorcycle-show.html
+END:VEVENT
+BEGIN:VEVENT
+UID:worldsbk-valencia-round-20270402@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270405
+SUMMARY:WorldSBK Valencia Round
+LOCATION:near Valencia\, Spain
+GEO:39.4851;-0.6283
+URL:https://curvescout.com/events/e/worldsbk-valencia-round.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/worldsbk-valencia-round.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ama-supercross-foxborough-20270403@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:AMA Supercross Foxborough
+LOCATION:near South Boston\, United States
+GEO:42.0654;-71.2478
+URL:https://curvescout.com/events/e/ama-supercross-foxborough.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/ama-supercross-foxborough.html
+END:VEVENT
+BEGIN:VEVENT
+UID:mxgp-of-sardegna-20270403@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+SUMMARY:MXGP of Sardegna
+LOCATION:Riola Sardo\, Italy
+GEO:39.994;8.539
+URL:https://curvescout.com/events/e/mxgp-of-sardegna.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/mxgp-of-sardegna.html
+END:VEVENT
+BEGIN:VEVENT
+UID:24-heures-motos-20270408@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270412
+SUMMARY:24 Heures Motos
+LOCATION:Le Mans\, France
+GEO:47.956;0.208
+URL:https://curvescout.com/events/e/24-heures-motos.html
+DESCRIPTION:Rider meet. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/24-heures-motos.html
+END:VEVENT
+BEGIN:VEVENT
+UID:argentine-motorcycle-grand-prix-20270409@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270412
+SUMMARY:Argentine Motorcycle Grand Prix
+LOCATION:near Buenos Aires F.D.\, Argentina
+GEO:-34.694;-58.459
+URL:https://curvescout.com/events/e/argentine-motorcycle-grand-prix.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/argentine-motorcycle-grand-prix.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ama-supercross-baltimore-20270410@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:AMA Supercross Baltimore
+LOCATION:Baltimore\, United States
+GEO:39.278;-76.623
+URL:https://curvescout.com/events/e/ama-supercross-baltimore.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/ama-supercross-baltimore.html
+END:VEVENT
+BEGIN:VEVENT
+UID:motoamerica-road-atlanta-20270416@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270419
+SUMMARY:MotoAmerica Road Atlanta
+LOCATION:Braselton\, United States
+GEO:34.1093;-83.7627
+URL:https://curvescout.com/events/e/motoamerica-road-atlanta.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/motoamerica-road-atlanta.html
+END:VEVENT
+BEGIN:VEVENT
+UID:worldsbk-dutch-round-20270416@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270419
+SUMMARY:WorldSBK Dutch Round
+LOCATION:near Groningen\, Netherlands
+GEO:52.9967;6.5625
+URL:https://curvescout.com/events/e/worldsbk-dutch-round.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/worldsbk-dutch-round.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ama-supercross-east-rutherford-20270417@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:AMA Supercross East Rutherford
+LOCATION:near Manhattan\, United States
+GEO:40.8339;-74.0976
+URL:https://curvescout.com/events/e/ama-supercross-east-rutherford.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/ama-supercross-east-rutherford.html
+END:VEVENT
+BEGIN:VEVENT
+UID:mxgp-of-extremadura-20270417@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270419
+SUMMARY:MXGP of Extremadura
+LOCATION:Mérida\, Spain
+GEO:38.916;-6.344
+URL:https://curvescout.com/events/e/mxgp-of-extremadura.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/mxgp-of-extremadura.html
+END:VEVENT
+BEGIN:VEVENT
+UID:motobike-istanbul-20270421@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270425
+SUMMARY:Motobike Istanbul
+LOCATION:Bahçelievler\, Turkey
+GEO:40.9906;28.8247
+URL:https://curvescout.com/events/e/motobike-istanbul.html
+DESCRIPTION:Show & expo. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/motobike-istanbul.html
+END:VEVENT
+BEGIN:VEVENT
+UID:grand-prix-of-the-americas-20270423@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270426
+SUMMARY:Grand Prix of the Americas
+LOCATION:Austin\, United States
+GEO:30.2667;-97.75
+URL:https://curvescout.com/events/e/grand-prix-of-the-americas.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/grand-prix-of-the-americas.html
+END:VEVENT
+BEGIN:VEVENT
+UID:leesburg-bikefest-20270423@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270426
+SUMMARY:Leesburg Bikefest
+LOCATION:Leesburg\, United States
+GEO:28.811;-81.878
+URL:https://curvescout.com/events/e/leesburg-bikefest.html
+DESCRIPTION:Rally & festival. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/leesburg-bikefest.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ama-supercross-pittsburgh-20270424@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:AMA Supercross Pittsburgh
+LOCATION:Pittsburgh\, United States
+GEO:40.447;-80.016
+URL:https://curvescout.com/events/e/ama-supercross-pittsburgh.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/ama-supercross-pittsburgh.html
+END:VEVENT
+BEGIN:VEVENT
+UID:mxgp-of-trentino-20270424@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270426
+SUMMARY:MXGP of Trentino
+LOCATION:near Trento\, Italy
+GEO:46.021;10.941
+URL:https://curvescout.com/events/e/mxgp-of-trentino.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/mxgp-of-trentino.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ama-supercross-denver-20270501@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:AMA Supercross Denver
+LOCATION:Denver\, United States
+GEO:39.75;-104.9833
+URL:https://curvescout.com/events/e/ama-supercross-denver.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/ama-supercross-denver.html
+END:VEVENT
+BEGIN:VEVENT
+UID:british-superbike-oulton-park-20270501@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270504
+SUMMARY:British Superbike Oulton Park
+LOCATION:near Warrington\, United Kingdom
+GEO:53.186;-2.601
+URL:https://curvescout.com/events/e/british-superbike-oulton-park.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/british-superbike-oulton-park.html
+END:VEVENT
+BEGIN:VEVENT
+UID:mxgp-of-china-20270501@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270503
+SUMMARY:MXGP of China
+LOCATION:Huangpu\, China
+GEO:31.2333;121.4667
+URL:https://curvescout.com/events/e/mxgp-of-china.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/mxgp-of-china.html
+END:VEVENT
+BEGIN:VEVENT
+UID:myrtle-beach-bike-week-spring-rally-20270507@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270517
+SUMMARY:Myrtle Beach Bike Week Spring Rally
+LOCATION:Myrtle Beach\, United States
+GEO:33.689;-78.887
+URL:https://curvescout.com/events/e/myrtle-beach-bike-week-spring-rally.html
+DESCRIPTION:Rally & festival. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/myrtle-beach-bike-week-spring-rally.html
+END:VEVENT
+BEGIN:VEVENT
+UID:spanish-motorcycle-grand-prix-20270507@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270510
+SUMMARY:Spanish Motorcycle Grand Prix
+LOCATION:Jerez de la Frontera\, Spain
+GEO:36.685;-6.1261
+URL:https://curvescout.com/events/e/spanish-motorcycle-grand-prix.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/spanish-motorcycle-grand-prix.html
+END:VEVENT
+BEGIN:VEVENT
+UID:feria-de-las-2-ruedas-20270513@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270517
+SUMMARY:Feria de las 2 Ruedas
+LOCATION:Colombia
+GEO:6.25;-74.5833
+URL:https://curvescout.com/events/e/feria-de-las-2-ruedas.html
+DESCRIPTION:Show & expo. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/feria-de-las-2-ruedas.html
+END:VEVENT
+BEGIN:VEVENT
+UID:french-motorcycle-grand-prix-20270514@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270517
+SUMMARY:French Motorcycle Grand Prix
+LOCATION:Le Mans\, France
+GEO:48.0061;0.1996
+URL:https://curvescout.com/events/e/french-motorcycle-grand-prix.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/french-motorcycle-grand-prix.html
+END:VEVENT
+BEGIN:VEVENT
+UID:overland-expo-west-20270514@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270517
+SUMMARY:Overland Expo West
+LOCATION:near Flagstaff\, United States
+GEO:35.141;-111.689
+URL:https://curvescout.com/events/e/overland-expo-west.html
+DESCRIPTION:Adventure festival. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/overland-expo-west.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ama-supercross-salt-lake-city-20270515@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:AMA Supercross Salt Lake City
+LOCATION:Salt Lake City\, United States
+GEO:40.75;-111.8833
+URL:https://curvescout.com/events/e/ama-supercross-salt-lake-city.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/ama-supercross-salt-lake-city.html
+END:VEVENT
+BEGIN:VEVENT
+UID:biker-fest-international-20270520@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270524
+SUMMARY:Biker Fest International
+LOCATION:Lignano Sabbiadoro\, Italy
+GEO:45.693;13.14
+URL:https://curvescout.com/events/e/biker-fest-international.html
+DESCRIPTION:Rally & festival. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/biker-fest-international.html
+END:VEVENT
+BEGIN:VEVENT
+UID:british-superbike-donington-park-20270521@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270524
+SUMMARY:British Superbike Donington Park
+LOCATION:near Derby\, United Kingdom
+GEO:52.829;-1.375
+URL:https://curvescout.com/events/e/british-superbike-donington-park.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/british-superbike-donington-park.html
+END:VEVENT
+BEGIN:VEVENT
+UID:worldsbk-aragon-round-20270521@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270524
+SUMMARY:WorldSBK Aragon Round
+LOCATION:Alcañiz\, Spain
+GEO:41.05;-0.133
+URL:https://curvescout.com/events/e/worldsbk-aragon-round.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/worldsbk-aragon-round.html
+END:VEVENT
+BEGIN:VEVENT
+UID:mxgp-of-portugal-20270522@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270524
+SUMMARY:MXGP of Portugal
+LOCATION:Águeda\, Portugal
+GEO:40.574;-8.446
+URL:https://curvescout.com/events/e/mxgp-of-portugal.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/mxgp-of-portugal.html
+END:VEVENT
+BEGIN:VEVENT
+UID:italian-motorcycle-grand-prix-20270528@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270531
+SUMMARY:Italian Motorcycle Grand Prix
+LOCATION:near Prato\, Italy
+GEO:43.997;11.355
+URL:https://curvescout.com/events/e/italian-motorcycle-grand-prix.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/italian-motorcycle-grand-prix.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pre-tt-classic-road-races-20270528@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270531
+SUMMARY:Pre-TT Classic Road Races
+LOCATION:Castletown\, Isle of Man
+GEO:54.075;-4.654
+URL:https://curvescout.com/events/e/pre-tt-classic-road-races.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/pre-tt-classic-road-races.html
+END:VEVENT
+BEGIN:VEVENT
+UID:mxgp-of-france-20270529@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270531
+SUMMARY:MXGP of France
+LOCATION:Saint-Jean-d'Angély\, France
+GEO:45.946;-0.521
+URL:https://curvescout.com/events/e/mxgp-of-france.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/mxgp-of-france.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pro-motocross-fox-raceway-pala-20270529@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Pro Motocross Fox Raceway Pala
+LOCATION:near Temecula\, United States
+GEO:33.364;-117.04
+URL:https://curvescout.com/events/e/pro-motocross-fox-raceway-pala.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/pro-motocross-fox-raceway-pala.html
+END:VEVENT
+BEGIN:VEVENT
+UID:isle-of-man-tt-20270531@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270613
+SUMMARY:Isle of Man TT
+LOCATION:Douglas\, Isle of Man
+GEO:54.167;-4.482
+URL:https://curvescout.com/events/e/isle-of-man-tt.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/isle-of-man-tt.html
+END:VEVENT
+BEGIN:VEVENT
+UID:americade-20270601@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270606
+SUMMARY:Americade
+LOCATION:near Queensbury\, United States
+GEO:43.426;-73.712
+URL:https://curvescout.com/events/e/americade.html
+DESCRIPTION:Rally & festival. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/americade.html
+END:VEVENT
+BEGIN:VEVENT
+UID:8-hours-of-spa-motos-20270604@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270606
+SUMMARY:8 Hours of Spa Motos
+LOCATION:Stavelot\, Belgium
+GEO:50.395;5.931
+URL:https://curvescout.com/events/e/8-hours-of-spa-motos.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/8-hours-of-spa-motos.html
+END:VEVENT
+BEGIN:VEVENT
+UID:motoamerica-road-america-20270604@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270607
+SUMMARY:MotoAmerica Road America
+LOCATION:near Plymouth\, United States
+GEO:43.8333;-88.0179
+URL:https://curvescout.com/events/e/motoamerica-road-america.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/motoamerica-road-america.html
+END:VEVENT
+BEGIN:VEVENT
+UID:worldsbk-czech-round-20270604@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270607
+SUMMARY:WorldSBK Czech Round
+LOCATION:Most\, Czechia
+GEO:50.503;13.636
+URL:https://curvescout.com/events/e/worldsbk-czech-round.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/worldsbk-czech-round.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pro-motocross-hangtown-20270605@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Pro Motocross Hangtown
+LOCATION:near Sacramento\, United States
+GEO:38.56;-121.18
+URL:https://curvescout.com/events/e/pro-motocross-hangtown.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/pro-motocross-hangtown.html
+END:VEVENT
+BEGIN:VEVENT
+UID:european-h-o-g-rally-20270610@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270614
+SUMMARY:European H.O.G. Rally
+LOCATION:near Zadar\, Croatia
+GEO:43.937;15.444
+URL:https://curvescout.com/events/e/european-h-o-g-rally.html
+DESCRIPTION:Brand festival. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/european-h-o-g-rally.html
+END:VEVENT
+BEGIN:VEVENT
+UID:catalan-motorcycle-grand-prix-20270611@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270614
+SUMMARY:Catalan Motorcycle Grand Prix
+LOCATION:near Catalonia\, Spain
+GEO:41.551;2.248
+URL:https://curvescout.com/events/e/catalan-motorcycle-grand-prix.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/catalan-motorcycle-grand-prix.html
+END:VEVENT
+BEGIN:VEVENT
+UID:laconia-motorcycle-week-20270612@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270621
+SUMMARY:Laconia Motorcycle Week
+LOCATION:near Gilford\, United States
+GEO:43.606;-71.462
+URL:https://curvescout.com/events/e/laconia-motorcycle-week.html
+DESCRIPTION:Rally & festival. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/laconia-motorcycle-week.html
+END:VEVENT
+BEGIN:VEVENT
+UID:mxgp-of-latvia-20270612@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270614
+SUMMARY:MXGP of Latvia
+LOCATION:Ķegums\, Latvia
+GEO:56.745;24.725
+URL:https://curvescout.com/events/e/mxgp-of-latvia.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/mxgp-of-latvia.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pro-motocross-thunder-valley-20270612@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Pro Motocross Thunder Valley
+LOCATION:near Denver\, United States
+GEO:39.672;-105.2
+URL:https://curvescout.com/events/e/pro-motocross-thunder-valley.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/pro-motocross-thunder-valley.html
+END:VEVENT
+BEGIN:VEVENT
+UID:bmw-moa-national-rally-20270617@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270621
+SUMMARY:BMW MOA National Rally
+LOCATION:Great Falls\, United States
+GEO:47.509;-111.329
+URL:https://curvescout.com/events/e/bmw-moa-national-rally.html
+DESCRIPTION:Brand festival. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/bmw-moa-national-rally.html
+END:VEVENT
+BEGIN:VEVENT
+UID:indian-riders-fest-20270617@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270621
+SUMMARY:Indian Riders Fest
+LOCATION:Loučovice\, Czechia
+GEO:48.64;14.218
+URL:https://curvescout.com/events/e/indian-riders-fest.html
+DESCRIPTION:Brand festival. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/indian-riders-fest.html
+END:VEVENT
+BEGIN:VEVENT
+UID:british-superbike-knockhill-20270618@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270621
+SUMMARY:British Superbike Knockhill
+LOCATION:near Edinburgh\, United Kingdom
+GEO:56.0717;-3.4523
+URL:https://curvescout.com/events/e/british-superbike-knockhill.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/british-superbike-knockhill.html
+END:VEVENT
+BEGIN:VEVENT
+UID:worldsbk-misano-round-20270618@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270621
+SUMMARY:WorldSBK Misano Round
+LOCATION:near Rimini\, Italy
+GEO:43.9617;12.6836
+URL:https://curvescout.com/events/e/worldsbk-misano-round.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/worldsbk-misano-round.html
+END:VEVENT
+BEGIN:VEVENT
+UID:mxgp-of-germany-20270619@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270621
+SUMMARY:MXGP of Germany
+LOCATION:near Halle (Saale)\, Germany
+GEO:51.449;11.801
+URL:https://curvescout.com/events/e/mxgp-of-germany.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/mxgp-of-germany.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pro-motocross-high-point-20270619@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:Pro Motocross High Point
+LOCATION:United States
+GEO:39.842;-80.15
+URL:https://curvescout.com/events/e/pro-motocross-high-point.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/pro-motocross-high-point.html
+END:VEVENT
+BEGIN:VEVENT
+UID:dutch-tt-20270625@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270628
+SUMMARY:Dutch TT
+LOCATION:near Groningen\, Netherlands
+GEO:52.9967;6.5625
+URL:https://curvescout.com/events/e/dutch-tt.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/dutch-tt.html
+END:VEVENT
+BEGIN:VEVENT
+UID:motoamerica-the-ridge-20270625@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270628
+SUMMARY:MotoAmerica The Ridge
+LOCATION:Shelton\, United States
+GEO:47.2151;-123.1007
+URL:https://curvescout.com/events/e/motoamerica-the-ridge.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/motoamerica-the-ridge.html
+END:VEVENT
+BEGIN:VEVENT
+UID:overland-expo-pacific-northwest-20270625@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270628
+SUMMARY:Overland Expo Pacific Northwest
+LOCATION:Redmond\, United States
+GEO:44.248;-121.163
+URL:https://curvescout.com/events/e/overland-expo-pacific-northwest.html
+DESCRIPTION:Adventure festival. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/overland-expo-pacific-northwest.html
+END:VEVENT
+BEGIN:VEVENT
+UID:mxgp-of-great-britain-20270626@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270628
+SUMMARY:MXGP of Great Britain
+LOCATION:near Swindon\, United Kingdom
+GEO:51.465;-1.71
+URL:https://curvescout.com/events/e/mxgp-of-great-britain.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/mxgp-of-great-britain.html
+END:VEVENT
+BEGIN:VEVENT
+UID:british-superbike-snetterton-20270702@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270705
+SUMMARY:British Superbike Snetterton
+LOCATION:near Norwich\, United Kingdom
+GEO:52.47;0.95
+URL:https://curvescout.com/events/e/british-superbike-snetterton.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/british-superbike-snetterton.html
+END:VEVENT
+BEGIN:VEVENT
+UID:suzuka-8-hours-20270702@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270705
+SUMMARY:Suzuka 8 Hours
+LOCATION:Suzuka\, Japan
+GEO:34.882;136.584
+URL:https://curvescout.com/events/e/suzuka-8-hours.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/suzuka-8-hours.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pro-motocross-redbud-20270703@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Pro Motocross RedBud
+LOCATION:near South Bend\, United States
+GEO:41.835;-86.37
+URL:https://curvescout.com/events/e/pro-motocross-redbud.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/pro-motocross-redbud.html
+END:VEVENT
+BEGIN:VEVENT
+UID:german-motorcycle-grand-prix-20270709@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270712
+SUMMARY:German Motorcycle Grand Prix
+LOCATION:near Chemnitz\, Germany
+GEO:50.8;12.712
+URL:https://curvescout.com/events/e/german-motorcycle-grand-prix.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/german-motorcycle-grand-prix.html
+END:VEVENT
+BEGIN:VEVENT
+UID:motoamerica-laguna-seca-20270709@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270712
+SUMMARY:MotoAmerica Laguna Seca
+LOCATION:near Salinas\, United States
+GEO:36.6002;-121.8947
+URL:https://curvescout.com/events/e/motoamerica-laguna-seca.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/motoamerica-laguna-seca.html
+END:VEVENT
+BEGIN:VEVENT
+UID:worldsbk-uk-round-20270709@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270712
+SUMMARY:WorldSBK UK Round
+LOCATION:near Derby\, United Kingdom
+GEO:52.829;-1.375
+URL:https://curvescout.com/events/e/worldsbk-uk-round.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/worldsbk-uk-round.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pro-motocross-southwick-20270710@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:Pro Motocross Southwick
+LOCATION:near Springfield\, United States
+GEO:42.052;-72.77
+URL:https://curvescout.com/events/e/pro-motocross-southwick.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/pro-motocross-southwick.html
+END:VEVENT
+BEGIN:VEVENT
+UID:concentracao-internacional-de-motos-de-faro-20270715@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270719
+SUMMARY:Concentração Internacional de Motos de Faro
+LOCATION:Faro\, Portugal
+GEO:37.03;-7.96
+URL:https://curvescout.com/events/e/concentracao-internacional-de-motos-de-faro.html
+DESCRIPTION:Rally & festival. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/concentracao-internacional-de-motos-de-faro.html
+END:VEVENT
+BEGIN:VEVENT
+UID:british-superbike-brands-hatch-20270716@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270719
+SUMMARY:British Superbike Brands Hatch
+LOCATION:near London\, United Kingdom
+GEO:51.349;0.257
+URL:https://curvescout.com/events/e/british-superbike-brands-hatch.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/british-superbike-brands-hatch.html
+END:VEVENT
+BEGIN:VEVENT
+UID:czech-motorcycle-grand-prix-20270716@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270719
+SUMMARY:Czech Motorcycle Grand Prix
+LOCATION:near South Moravian\, Czechia
+GEO:49.2167;16.6667
+URL:https://curvescout.com/events/e/czech-motorcycle-grand-prix.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/czech-motorcycle-grand-prix.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pro-motocross-spring-creek-20270717@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:Pro Motocross Spring Creek
+LOCATION:near Rochester\, United States
+GEO:44.26;-92.3
+URL:https://curvescout.com/events/e/pro-motocross-spring-creek.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/pro-motocross-spring-creek.html
+END:VEVENT
+BEGIN:VEVENT
+UID:brasilia-capital-moto-week-20270722@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270801
+SUMMARY:Brasilia Capital Moto Week
+LOCATION:near Brasília\, Brazil
+GEO:-15.712;-47.897
+URL:https://curvescout.com/events/e/brasilia-capital-moto-week.html
+DESCRIPTION:Rally & festival. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/brasilia-capital-moto-week.html
+END:VEVENT
+BEGIN:VEVENT
+UID:mxgp-of-czech-republic-20270724@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270726
+SUMMARY:MXGP of Czech Republic
+LOCATION:Loket\, Czechia
+GEO:50.186;12.754
+URL:https://curvescout.com/events/e/mxgp-of-czech-republic.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/mxgp-of-czech-republic.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pro-motocross-washougal-20270724@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:Pro Motocross Washougal
+LOCATION:near Portland\, United States
+GEO:45.6;-122.3
+URL:https://curvescout.com/events/e/pro-motocross-washougal.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/pro-motocross-washougal.html
+END:VEVENT
+BEGIN:VEVENT
+UID:british-superbike-oulton-park-summer-round-20270730@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270802
+SUMMARY:British Superbike Oulton Park summer round
+LOCATION:near Warrington\, United Kingdom
+GEO:53.178;-2.613
+URL:https://curvescout.com/events/e/british-superbike-oulton-park-summer-round.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/british-superbike-oulton-park-summer-round.html
+END:VEVENT
+BEGIN:VEVENT
+UID:motoamerica-mid-ohio-20270730@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270802
+SUMMARY:MotoAmerica Mid-Ohio
+LOCATION:near Ontario\, United States
+GEO:40.6787;-82.5824
+URL:https://curvescout.com/events/e/motoamerica-mid-ohio.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/motoamerica-mid-ohio.html
+END:VEVENT
+BEGIN:VEVENT
+UID:mxgp-of-flanders-20270731@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270802
+SUMMARY:MXGP of Flanders
+LOCATION:Lommel\, Belgium
+GEO:51.23;5.313
+URL:https://curvescout.com/events/e/mxgp-of-flanders.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/mxgp-of-flanders.html
+END:VEVENT
+BEGIN:VEVENT
+UID:british-superbike-thruxton-20270806@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270809
+SUMMARY:British Superbike Thruxton
+LOCATION:near Basingstoke\, United Kingdom
+GEO:51.2112;-1.4919
+URL:https://curvescout.com/events/e/british-superbike-thruxton.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/british-superbike-thruxton.html
+END:VEVENT
+BEGIN:VEVENT
+UID:sturgis-motorcycle-rally-20270806@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270816
+SUMMARY:Sturgis Motorcycle Rally
+LOCATION:Sturgis\, United States
+GEO:44.41;-103.509
+URL:https://curvescout.com/events/e/sturgis-motorcycle-rally.html
+DESCRIPTION:Rally & festival. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/sturgis-motorcycle-rally.html
+END:VEVENT
+BEGIN:VEVENT
+UID:british-motorcycle-grand-prix-20270813@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270816
+SUMMARY:British Motorcycle Grand Prix
+LOCATION:near Milton Keynes\, United Kingdom
+GEO:52.0786;-1.0169
+URL:https://curvescout.com/events/e/british-motorcycle-grand-prix.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/british-motorcycle-grand-prix.html
+END:VEVENT
+BEGIN:VEVENT
+UID:friday-the-13th-port-dover-motorcycle-rally-20270813@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:Friday the 13th Port Dover Motorcycle Rally
+LOCATION:near Simcoe\, Canada
+GEO:42.786;-80.201
+URL:https://curvescout.com/events/e/friday-the-13th-port-dover-motorcycle-rally.html
+DESCRIPTION:Rider meet. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/friday-the-13th-port-dover-motorcycle-rally.html
+END:VEVENT
+BEGIN:VEVENT
+UID:motoamerica-virginia-20270813@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270816
+SUMMARY:MotoAmerica Virginia
+LOCATION:United States
+GEO:36.5732;-79
+URL:https://curvescout.com/events/e/motoamerica-virginia.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/motoamerica-virginia.html
+END:VEVENT
+BEGIN:VEVENT
+UID:mxgp-of-sweden-20270814@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270816
+SUMMARY:MXGP of Sweden
+LOCATION:Uddevalla\, Sweden
+GEO:58.35;11.933
+URL:https://curvescout.com/events/e/mxgp-of-sweden.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/mxgp-of-sweden.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pro-motocross-unadilla-20270814@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Pro Motocross Unadilla
+LOCATION:United States
+GEO:42.62;-75.33
+URL:https://curvescout.com/events/e/pro-motocross-unadilla.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/pro-motocross-unadilla.html
+END:VEVENT
+BEGIN:VEVENT
+UID:overland-expo-mountain-west-20270820@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270823
+SUMMARY:Overland Expo Mountain West
+LOCATION:near Denver\, United States
+GEO:39.957;-104.802
+URL:https://curvescout.com/events/e/overland-expo-mountain-west.html
+DESCRIPTION:Adventure festival. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/overland-expo-mountain-west.html
+END:VEVENT
+BEGIN:VEVENT
+UID:mxgp-of-the-netherlands-20270821@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270823
+SUMMARY:MXGP of the Netherlands
+LOCATION:Arnhem\, Netherlands
+GEO:51.9851;5.8987
+URL:https://curvescout.com/events/e/mxgp-of-the-netherlands.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/mxgp-of-the-netherlands.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pro-motocross-budds-creek-20270821@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:Pro Motocross Budds Creek
+LOCATION:United States
+GEO:38.39;-76.73
+URL:https://curvescout.com/events/e/pro-motocross-budds-creek.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/pro-motocross-budds-creek.html
+END:VEVENT
+BEGIN:VEVENT
+UID:austrian-motorcycle-grand-prix-20270827@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270830
+SUMMARY:Austrian Motorcycle Grand Prix
+LOCATION:Spielberg bei Knittelfeld\, Austria
+GEO:47.2167;14.7833
+URL:https://curvescout.com/events/e/austrian-motorcycle-grand-prix.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/austrian-motorcycle-grand-prix.html
+END:VEVENT
+BEGIN:VEVENT
+UID:british-superbike-cadwell-park-20270828@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270831
+SUMMARY:British Superbike Cadwell Park
+LOCATION:Louth\, United Kingdom
+GEO:53.3667;-0.004
+URL:https://curvescout.com/events/e/british-superbike-cadwell-park.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/british-superbike-cadwell-park.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pro-motocross-ironman-20270828@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:Pro Motocross Ironman
+LOCATION:Crawfordsville\, United States
+GEO:40.04;-86.9
+URL:https://curvescout.com/events/e/pro-motocross-ironman.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/pro-motocross-ironman.html
+END:VEVENT
+BEGIN:VEVENT
+UID:worldsbk-france-round-20270903@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270906
+SUMMARY:WorldSBK France Round
+LOCATION:Magny-Cours\, France
+GEO:46.883;3.15
+URL:https://curvescout.com/events/e/worldsbk-france-round.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/worldsbk-france-round.html
+END:VEVENT
+BEGIN:VEVENT
+UID:mxgp-of-turkey-20270904@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270906
+SUMMARY:MXGP of Turkey
+LOCATION:Afyonkarahisar\, Turkey
+GEO:38.7578;30.5387
+URL:https://curvescout.com/events/e/mxgp-of-turkey.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/mxgp-of-turkey.html
+END:VEVENT
+BEGIN:VEVENT
+UID:european-bike-week-20270907@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270913
+SUMMARY:European Bike Week
+LOCATION:near Carinthia\, Austria
+GEO:46.576;13.917
+URL:https://curvescout.com/events/e/european-bike-week.html
+DESCRIPTION:Rally & festival. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/european-bike-week.html
+END:VEVENT
+BEGIN:VEVENT
+UID:motoamerica-new-jersey-20270910@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270913
+SUMMARY:MotoAmerica New Jersey
+LOCATION:Millville\, United States
+GEO:39.4021;-75.0393
+URL:https://curvescout.com/events/e/motoamerica-new-jersey.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/motoamerica-new-jersey.html
+END:VEVENT
+BEGIN:VEVENT
+UID:san-marino-and-rimini-riviera-grand-prix-20270910@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270913
+SUMMARY:San Marino and Rimini Riviera Grand Prix
+LOCATION:near Rimini\, Italy
+GEO:43.977;12.696
+URL:https://curvescout.com/events/e/san-marino-and-rimini-riviera-grand-prix.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/san-marino-and-rimini-riviera-grand-prix.html
+END:VEVENT
+BEGIN:VEVENT
+UID:mxgp-of-china-ziyang-20270911@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270913
+SUMMARY:MXGP of China Ziyang
+LOCATION:Ziyang\, China
+GEO:30.122;104.627
+URL:https://curvescout.com/events/e/mxgp-of-china-ziyang.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/mxgp-of-china-ziyang.html
+END:VEVENT
+BEGIN:VEVENT
+UID:bol-dor-20270916@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270920
+SUMMARY:Bol d'Or
+LOCATION:near Marseille\, France
+GEO:43.251;5.792
+URL:https://curvescout.com/events/e/bol-dor.html
+DESCRIPTION:Rider meet. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/bol-dor.html
+END:VEVENT
+BEGIN:VEVENT
+UID:aragon-motorcycle-grand-prix-20270917@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270920
+SUMMARY:Aragon Motorcycle Grand Prix
+LOCATION:near Alcañiz\, Spain
+GEO:41.0816;-0.2046
+URL:https://curvescout.com/events/e/aragon-motorcycle-grand-prix.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/aragon-motorcycle-grand-prix.html
+END:VEVENT
+BEGIN:VEVENT
+UID:british-superbike-assen-20270917@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270920
+SUMMARY:British Superbike Assen
+LOCATION:near Groningen\, Netherlands
+GEO:52.962;6.524
+URL:https://curvescout.com/events/e/british-superbike-assen.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/british-superbike-assen.html
+END:VEVENT
+BEGIN:VEVENT
+UID:mxgp-of-australia-20270918@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270920
+SUMMARY:MXGP of Australia
+LOCATION:Darwin\, Australia
+GEO:-12.4634;130.8456
+URL:https://curvescout.com/events/e/mxgp-of-australia.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/mxgp-of-australia.html
+END:VEVENT
+BEGIN:VEVENT
+UID:motoamerica-utah-west-desert-20270924@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270927
+SUMMARY:MotoAmerica Utah West Desert
+LOCATION:near West Valley City\, United States
+GEO:40.58;-112.38
+URL:https://curvescout.com/events/e/motoamerica-utah-west-desert.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/motoamerica-utah-west-desert.html
+END:VEVENT
+BEGIN:VEVENT
+UID:worldsbk-cremona-round-20270924@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270927
+SUMMARY:WorldSBK Cremona Round
+LOCATION:near Piacenza\, Italy
+GEO:45.133;10.022
+URL:https://curvescout.com/events/e/worldsbk-cremona-round.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/worldsbk-cremona-round.html
+END:VEVENT
+BEGIN:VEVENT
+UID:british-superbike-donington-park-showdown-20271001@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271004
+SUMMARY:British Superbike Donington Park Showdown
+LOCATION:near Derby\, United Kingdom
+GEO:52.829;-1.375
+URL:https://curvescout.com/events/e/british-superbike-donington-park-showdown.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/british-superbike-donington-park-showdown.html
+END:VEVENT
+BEGIN:VEVENT
+UID:grand-prix-of-portugal-20271001@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271004
+SUMMARY:Grand Prix of Portugal
+LOCATION:Portimão\, Portugal
+GEO:37.1366;-8.5377
+URL:https://curvescout.com/events/e/grand-prix-of-portugal.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/grand-prix-of-portugal.html
+END:VEVENT
+BEGIN:VEVENT
+UID:mxgp-of-switzerland-20271002@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271004
+SUMMARY:MXGP of Switzerland
+LOCATION:Payerne\, Switzerland
+GEO:46.82;6.938
+URL:https://curvescout.com/events/e/mxgp-of-switzerland.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/mxgp-of-switzerland.html
+END:VEVENT
+BEGIN:VEVENT
+UID:british-superbike-brands-hatch-finale-20271015@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271018
+SUMMARY:British Superbike Brands Hatch finale
+LOCATION:near London\, United Kingdom
+GEO:51.357;0.263
+URL:https://curvescout.com/events/e/british-superbike-brands-hatch-finale.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/british-superbike-brands-hatch-finale.html
+END:VEVENT
+BEGIN:VEVENT
+UID:japanese-motorcycle-grand-prix-20271015@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271018
+SUMMARY:Japanese Motorcycle Grand Prix
+LOCATION:near Utsunomiya\, Japan
+GEO:36.533;140.183
+URL:https://curvescout.com/events/e/japanese-motorcycle-grand-prix.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/japanese-motorcycle-grand-prix.html
+END:VEVENT
+BEGIN:VEVENT
+UID:motoamerica-las-vegas-20271015@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271018
+SUMMARY:MotoAmerica Las Vegas
+LOCATION:near Las Vegas\, United States
+GEO:36.272;-115.011
+URL:https://curvescout.com/events/e/motoamerica-las-vegas.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/motoamerica-las-vegas.html
+END:VEVENT
+BEGIN:VEVENT
+UID:worldsbk-estoril-round-20271015@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271018
+SUMMARY:WorldSBK Estoril Round
+LOCATION:near Lisbon\, Portugal
+GEO:38.705;-9.397
+URL:https://curvescout.com/events/e/worldsbk-estoril-round.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/worldsbk-estoril-round.html
+END:VEVENT
+BEGIN:VEVENT
+UID:malaysian-motorcycle-grand-prix-20271022@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271025
+SUMMARY:Malaysian Motorcycle Grand Prix
+LOCATION:Sepang\, Malaysia
+GEO:2.691;101.75
+URL:https://curvescout.com/events/e/malaysian-motorcycle-grand-prix.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/malaysian-motorcycle-grand-prix.html
+END:VEVENT
+BEGIN:VEVENT
+UID:indonesian-motorcycle-grand-prix-20271029@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271101
+SUMMARY:Indonesian Motorcycle Grand Prix
+LOCATION:Indonesia
+GEO:-8.894;116.284
+URL:https://curvescout.com/events/e/indonesian-motorcycle-grand-prix.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/indonesian-motorcycle-grand-prix.html
+END:VEVENT
+BEGIN:VEVENT
+UID:worldsbk-china-round-20271029@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271101
+SUMMARY:WorldSBK China Round
+LOCATION:Jiading\, China
+GEO:31.3389;121.2197
+URL:https://curvescout.com/events/e/worldsbk-china-round.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/worldsbk-china-round.html
+END:VEVENT
+BEGIN:VEVENT
+UID:australian-motorcycle-grand-prix-20271112@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271115
+SUMMARY:Australian Motorcycle Grand Prix
+LOCATION:Adelaide\, Australia
+GEO:-34.928;138.617
+URL:https://curvescout.com/events/e/australian-motorcycle-grand-prix.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/australian-motorcycle-grand-prix.html
+END:VEVENT
+BEGIN:VEVENT
+UID:valencian-community-grand-prix-20271126@curvescout.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271129
+SUMMARY:Valencian Community Grand Prix
+LOCATION:near Valencia\, Spain
+GEO:39.494;-0.684
+URL:https://curvescout.com/events/e/valencian-community-grand-prix.html
+DESCRIPTION:Racing. Dates as published by the organiser - check before you ride. https://curvescout.com/events/e/valencian-community-grand-prix.html
+END:VEVENT
+END:VCALENDAR
