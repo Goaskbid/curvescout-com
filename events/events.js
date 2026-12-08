@@ -63,7 +63,7 @@
       var credit = '© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · OpenFreeMap · OpenMapTiles';
       /* r136: marks appear together with the map, not before it */ host.classList.add('csMapWait'); var shownM = false, showM = function () { if (shownM) return; shownM = true; host.classList.remove('csMapWait'); }; setTimeout(showM, 6000);
       try { if (gl && L.maplibreGL) { var gb = L.maplibreGL({ style: 'https://tiles.openfreemap.org/styles/liberty', attribution: credit, interactive: false }).addTo(map); try { var gm = gb.getMaplibreMap(); gm.once('idle', showM); gm.once('error', function () { setTimeout(showM, 1500); }); } catch (x) { showM(); } } else throw 0; }
-      catch (e) { L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: credit }).once('load', showM).addTo(map); }
+      catch (e) { host.style.background = '#1b2027'; showM(); }   /* r136: no third-party raster tiles (legal rule r75) */
       layer = L.layerGroup().addTo(map); paintMap(); paintYou(false);
     }).catch(function () { host.innerHTML = '<p class="fine">The map could not load.</p>'; });
   }

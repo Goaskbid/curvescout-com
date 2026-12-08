@@ -37,10 +37,12 @@
   var gl = webgl(), chain = load('/assets/vendor/leaflet.css', true).then(function () { return load('/assets/vendor/leaflet.js'); });
   if (gl) chain = chain.then(function () { return Promise.all([load('/assets/vendor/maplibre-gl.css', true), load('/assets/vendor/maplibre-gl.js')]); }).then(function () { return load('/assets/vendor/leaflet-maplibre-gl.js'); });
   chain.then(function () {
+    host.classList.add('csMapWait'); var shownM = false, showM = function () { if (shownM) return; shownM = true; host.classList.remove('csMapWait'); }; setTimeout(showM, 6000);
+    if (!document.getElementById('csMapWaitCss')) { var wc = document.createElement('style'); wc.id = 'csMapWaitCss'; wc.textContent = '.leaflet-container .leaflet-map-pane,.leaflet-container .leaflet-control-container{transition:opacity .35s ease}.csMapWait .leaflet-map-pane,.csMapWait .leaflet-control-container{opacity:0}.csMapWait{position:relative}.csMapWait::after{content:"Loading the map\\2026";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#7d8794;font:500 14px system-ui,sans-serif}'; document.head.appendChild(wc); }
     map = L.map(host, { scrollWheelZoom: false }).setView([+la.value, +lo.value], 9);
     var credit = '© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · OpenFreeMap · OpenMapTiles';
-    try { if (gl && L.maplibreGL) L.maplibreGL({ style: 'https://tiles.openfreemap.org/styles/liberty', attribution: credit, interactive: false }).addTo(map); else throw 0; }
-    catch (e) { L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: credit }).addTo(map); }
+    try { if (gl && L.maplibreGL) { var gb = L.maplibreGL({ style: 'https://tiles.openfreemap.org/styles/liberty', attribution: credit, interactive: false }).addTo(map); try { var gm = gb.getMaplibreMap(); gm.once('idle', showM); gm.once('error', function () { setTimeout(showM, 1500); }); } catch (x) { showM(); } } else throw 0; }
+    catch (e) { host.style.background = '#1b2027'; showM(); }   /* r136: no third-party raster tiles (legal rule r75) */
     set(+la.value, +lo.value, 'Faak am See, Austria (example)');
     map.on('click', function (e) { set(e.latlng.lat, e.latlng.lng, 'the place you marked on the map'); });
   }).catch(function () { host.innerHTML = '<p class="fine">The map could not load - use the address search.</p>'; });

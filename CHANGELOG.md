@@ -1,5 +1,15 @@
 # CurveScout changelog (repository record)
 
+## r137 - 8 December 2026
+- Cover page: the shortcut tiles (Biker events, Pass status, Best roads, Countries) and the Open the Atlas / Quick tour
+  links use the CurveScout display font like the main tiles; the Ride button's radar no longer pings and sweeps forever.
+- Maps without blinking everywhere: in the planner too, the route and its marks appear together with the streets the
+  first time a map opens. The find bar uses the site fonts.
+- The display font everywhere: four old font rules sent bold display text (tiles, buttons, links) to the system font
+  on the home page and to Barlow elsewhere; removed, so it is Bricolage Condensed throughout.
+- New page scripts reach every visitor at once (the service worker asks the server first for them).
+- No third-party raster tiles anywhere (legal rule r75): a browser without WebGL sees the marks on neutral ground.
+
 ## r136 - 8 December 2026
 - Maps: nothing appears until the base map has drawn - then the map, the route and the numbered marks appear together
   (no marks blinking on an empty grey box); the same on the events calendar and the pass-status map. Ride pages read the

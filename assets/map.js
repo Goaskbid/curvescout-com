@@ -34,7 +34,7 @@
   /* the box: on a pass page where its sketch was, elsewhere right under the heading and its first paragraph */
   var box = document.createElement('section'); box.className = 'csMapBox'; box.setAttribute('aria-label', 'Map');
   box.innerHTML = '<div class="csMapEl"></div><p class="csMapKey"></p>';
-  var st = document.createElement('style'); st.textContent = '.csMapBox{margin:16px 0 20px}.csMapEl{position:relative;z-index:0;isolation:isolate;height:380px;border-radius:14px;overflow:hidden;border:1px solid #2a2e35;background:#161a1f}.csMapEl .leaflet-map-pane,.csMapEl .leaflet-control-container{transition:opacity .35s ease}.csMapWait .leaflet-map-pane,.csMapWait .leaflet-control-container{opacity:0}.csMapWait::after{content:"Loading the map…";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#7d8794;font:500 14px system-ui,sans-serif}.csMapKey{margin:8px 0 0;font-size:13px;color:#aab3bd;line-height:1.5}.csMapKey i{display:inline-block;width:10px;height:10px;border-radius:50%;margin:0 5px 0 0;vertical-align:-1px}' +
+  var st = document.createElement('style'); st.textContent = '.csMapBox{margin:16px 0 20px}.csMapEl{position:relative;z-index:0;isolation:isolate;height:380px;border-radius:14px;overflow:hidden;border:1px solid #2a2e35;background:#161a1f}.csMapEl .leaflet-map-pane,.csMapEl .leaflet-control-container{transition:opacity .35s ease}.csMapWait .leaflet-map-pane,.csMapWait .leaflet-control-container{opacity:0}.csMapWait::after{content:"Loading the map…";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#7d8794;font:500 14px \'Public Sans\',system-ui,sans-serif}.csMapKey{margin:8px 0 0;font-size:13px;color:#aab3bd;line-height:1.5}.csMapKey i{display:inline-block;width:10px;height:10px;border-radius:50%;margin:0 5px 0 0;vertical-align:-1px}' +
     '.csMapNum{display:flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:#ff9f43;color:#111;font:700 12px/1 system-ui,sans-serif;border:2px solid #0b0c0e;box-shadow:0 1px 4px rgba(0,0,0,.5)}.csMapNum.s{background:#e11b2b;color:#fff;border-color:#fff}' +
     '.csMapPop b{display:block}.csMapPop a{display:inline-block;margin-top:4px}@media(max-width:640px){.csMapEl{height:280px}}';
   document.head.appendChild(st);
@@ -79,7 +79,7 @@
     var map = L.map(host, { worldCopyJump: true, scrollWheelZoom: false, fadeAnimation: false, zoomAnimation: false, markerZoomAnimation: false }), pts = [];
     var credit = '© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · OpenFreeMap · OpenMapTiles', base = null;
     try { if (gl && L.maplibreGL) base = L.maplibreGL({ style: 'https://tiles.openfreemap.org/styles/liberty', attribution: credit, interactive: false }); else throw 0; }
-    catch (e) { base = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: credit }); }
+    catch (e) { base = L.layerGroup(); host.style.background = '#1b2027'; }   /* r136: no third-party raster tiles (legal rule r75) - neutral ground without WebGL */
     var pop = function (w, extra) { return '<div class="csMapPop"><b>' + esc(w.n) + '</b>' + esc(w.sub || '') + (extra || '') + (w.u && w.u !== location.pathname ? '<br><a href="' + esc(w.u) + '">Open →</a>' : '') + '</div>'; };
     var num = function (n, s) { return L.divIcon({ className: '', html: '<span class="csMapNum' + (s ? ' s' : '') + '">' + n + '</span>', iconSize: [24, 24], iconAnchor: [12, 12] }); };
     var keyTxt = [];
@@ -106,7 +106,7 @@
       } }
     if (pts.length > 1) map.fitBounds(L.latLngBounds(pts).pad(0.12), { maxZoom: 11, animate: false }); else map.setView(pts[0], 9, { animate: false });
     base.addTo(map);
-    try { if (base.getMaplibreMap) { var gm = base.getMaplibreMap(); if (gm.loaded && gm.loaded() && gm.areTilesLoaded && gm.areTilesLoaded()) show(); else { gm.once('idle', show); gm.once('error', function () { setTimeout(show, 1500); }); } } else base.once('load', show); } catch (e) { show(); }
+    try { if (!base.getMaplibreMap && !base.once) show(); else if (base.getMaplibreMap) { var gm = base.getMaplibreMap(); if (gm.loaded && gm.loaded() && gm.areTilesLoaded && gm.areTilesLoaded()) show(); else { gm.once('idle', show); gm.once('error', function () { setTimeout(show, 1500); }); } } else show(); } catch (e) { show(); }
     setTimeout(show, 6000);
     key.innerHTML = keyTxt.join(' · ') + '. Tap a mark for details.';
     if (sketch) sketch.style.display = 'none';
