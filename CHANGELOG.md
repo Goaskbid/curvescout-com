@@ -1,5 +1,12 @@
 # CurveScout changelog (repository record)
 
+## r136 - 8 December 2026
+- Maps: nothing appears until the base map has drawn - then the map, the route and the numbered marks appear together
+  (no marks blinking on an empty grey box); the same on the events calendar and the pass-status map. Ride pages read the
+  planner's own ride files, so stop names on the map are the planner's; the r135 copy data/map (5.7 MB) is removed.
+- Road network: the job works the regions it left out at the size limit - Finland (77 squares), the rest of Nord-Norge
+  (54 squares) and Svalbard. The two Russian regions stay out: Russia is held for travel advice, like its rides.
+
 ## r135 - 8 December 2026
 - A map on every content page: the page's own ride (route and numbered stops), pass or event in red, everything the page
   recommends - rides, passes, biker events - numbered in orange in page order, and on ride, pass and event pages the
