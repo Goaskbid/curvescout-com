@@ -1,5 +1,15 @@
 # CurveScout changelog (repository record)
 
+## r134 - 8 December 2026
+- Easier to find: biker events, pass status today, best roads and rides by country one tap from the home screen and in
+  the top bar; a find bar under the header of every content page with the main destinations and one search box over
+  passes (with today's state), biker events (live feed), countries, rankings, guides and roadbooks.
+- Pass status today now covers all 388 passes worldwide, not only the 9 with a live feed: a live report where an open
+  feed covers the pass, otherwise its usual season for the month in its own hemisphere (closed for winter, opening or
+  closing now, in season, open with winter conditions, permits or controls), clearly labelled as the usual season.
+  Filters by state and country, search, near me and a map. Every pass page shows the same line; data/passes-today.json
+  carries it for the app and the search.
+
 ## r133 - 7 December 2026
 - One click to put CurveScout on another website: every ride, pass, event and country-events page has a prominent
   "Put this on your website" box (button copies the card code, three-step explainer); the calendar and partner pages

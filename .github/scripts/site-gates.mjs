@@ -170,6 +170,22 @@ try { const TD = new Date().toISOString().slice(0, 10), G = '23-events';
       byId[id] && (f === r.logo ? EB.logoMatches(byId[id].name, t) : EB.titleMatches(byId[id].name, t)) ? pass(G) : fail(G, f.file + ' does not name the event "' + (byId[id] || {}).name + '" (' + t.slice(0, 60) + ')'); } }
   bytes <= 18 * 1048576 ? pass(G) : fail(G, 'event photographs take ' + (bytes / 1048576).toFixed(1) + ' MiB (cap 18)'); }
 catch (e) { fail('23-events', 'check could not run: ' + e.message); }
+/* 25 find bar and pass status (r134): every pass has today's state, a summer-only pass is never shown open in its closed
+   months, the state is from this month, and the find bar, its index and the home shortcuts are in place */
+try { const G = '25-find-and-pass-status', PP = await import(path.join(path.dirname(new URL(import.meta.url).pathname), 'pass-page.mjs'));
+  const reg = JSON.parse(rd('data/passes.json')).passes || [], pt = JSON.parse(rd('data/passes-today.json')), m = new Date().getUTCMonth() + 1;
+  pt.passes.length === reg.length ? pass(G) : fail(G, 'data/passes-today.json has ' + pt.passes.length + ' passes, the register ' + reg.length);
+  pt.month === m ? pass(G) : fail(G, 'data/passes-today.json is for month ' + pt.month + ', not this month (' + m + ') - the pass status job is not running');
+  const sl = PP.slugs(reg), bySlug = Object.fromEntries(reg.map((p, i) => [sl[i], p]));
+  for (const x of pt.passes) { const p = bySlug[x[0]]; if (!p) { fail(G, 'passes-today names an unknown pass ' + x[0]); continue; }
+    (x[4].startsWith('live') || x[4] === PP.seasonState(p, pt.month)) ? pass(G) : fail(G, x[1] + ' shown as ' + x[4] + ', its usual season says ' + PP.seasonState(p, pt.month)); }
+  const st = P.get('passes/status.html'); if (!st || !st.idx) fail(G, 'passes/status.html missing or not indexable'); else { const n = (st.s.match(/<tr data-s=/g) || []).length; n === reg.length ? pass(G) : fail(G, 'passes/status.html lists ' + n + ' passes, the register ' + reg.length); }
+  const fi = JSON.parse(rd('data/find.json')); fi.items.length > 50 ? pass(G) : fail(G, 'data/find.json holds only ' + fi.items.length + ' entries');
+  for (const i of fi.items) { const r = i[3] === '/#/' ? 'index.html' : relOf(HOST + i[3]); r && ex(r) ? pass(G) : fail(G, 'find index links a missing page ' + i[3]); }
+  ex('assets/find.js') ? pass(G) : fail(G, 'assets/find.js missing');
+  const home = rd('index.html'); /class="heroFind"/.test(home) && /id="evBtnTop"/.test(home) ? pass(G) : fail(G, 'home shortcuts to events and pass status missing');
+  for (const f of ['assets/content-prime.js', 'assets/pass-policy.js', 'events/events.js']) rd(f).includes('/assets/find.js') ? pass(G) : fail(G, f + ' no longer loads the find bar'); }
+catch (e) { fail('25-find-and-pass-status', 'check could not run: ' + e.message); }
 /* 20 performance and GitHub budget: page weight, no file over 10 MB, site under the release budget */
 let total = 0, big = [];
 (function sz(d) { for (const e of fs.readdirSync(path.join(ROOT, d), { withFileTypes: true })) { if (d === '' && /^(\.git|inbox)$/.test(e.name)) continue; const r = d ? d + '/' + e.name : e.name;
