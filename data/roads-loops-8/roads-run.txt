@@ -39,3 +39,6 @@
 06:51:32 network coverage svalbard-janmayen 70_-11 70_-10 70_-9 70_-8 70_-7 70_-6 70_-5 70_-4 71_-10 71_-9 71_-8 71_-7 71_-6 71_-5 71_-4 71_-3 71_-2 71_-1 71_0 71_1 71_2 71_3 71_4 71_5 71_6 71_7 71_8
 06:51:34 network (coverage): 0 squares written, 0 capped, 0 ways refused (access/class/direction), 2 turn restrictions kept, 0 via-way restrictions not encoded
 06:51:38 saved on disk - committed and pushed with the next 2-hourly push
+06:51:45 network coverage complete - the rides follow {"regionsWanted":189,"untouched":0,"squaresCovered":949,"cappedSquares":0,"partlyCapped":0,"complete":true,"done":188,"empty":1,"retry":0,"failed":0,"capped":0,"held":2}
+06:51:45 0 router builds planned (0 single regions, 0 border crossings), 0 rides not yet done, 0 rides fit no region
+06:51:45 second pass: 0 rides without a stored road - routed in small boxes cut from their region
