@@ -1,5 +1,12 @@
 # CurveScout changelog (repository record)
 
+## r138 - 8 December 2026
+- Ride page on phones: the tabs Overview, Roadbook, Briefing and Tools switched the part of the page below the map, the
+  profile and the figures - a full screen down - so a tap changed nothing visible. A tap now goes straight to the start of
+  the chosen part, right under the tab bar (Overview: the top of the ride with its map).
+- Ride maps: the stop photographs no longer blink in. Each picture is loaded before it replaces the numbered dot, and the
+  rotating pictures load the next one before they change, so there is never an empty frame; the same for pass summits.
+
 ## r137 - 8 December 2026
 - Cover page: the shortcut tiles (Biker events, Pass status, Best roads, Countries) and the Open the Atlas / Quick tour
   links use the CurveScout display font like the main tiles; the Ride button's radar no longer pings and sweeps forever.
