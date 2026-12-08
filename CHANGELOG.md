@@ -1,5 +1,15 @@
 # CurveScout changelog (repository record)
 
+## r135 - 8 December 2026
+- A map on every content page: the page's own ride (route and numbered stops), pass or event in red, everything the page
+  recommends - rides, passes, biker events - numbered in orange in page order, and on ride, pass and event pages the
+  other passes and events nearby in grey. Rankings, country pages, roadbooks, ride pages, pass pages, event pages,
+  calendars, guides and place write-ups. Data: data/map/r (rides, 256 small files), data/passes-today.json, data/events.json.
+- Tidier buttons: the find bar is one aligned row of equal tiles (three columns on phones) lined up with the page text;
+  the home screen shortcuts are four equal tiles in one row.
+- Events calendar: the empty space under the map is gone (the hidden globe still took room); the buttons sit in a tidy
+  grid on phones; event cards without underlined text.
+
 ## r134 - 8 December 2026
 - Easier to find: biker events, pass status today, best roads and rides by country one tap from the home screen and in
   the top bar; a find bar under the header of every content page with the main destinations and one search box over

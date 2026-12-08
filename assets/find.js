@@ -8,27 +8,35 @@
   if (window.__csFind) return; window.__csFind = 1;
   try { if (window.top !== window) return; } catch (e) { return; }
   if (/^\/(widget|embed)\//.test(location.pathname) || document.getElementById('searchCard')) return;
-  var LINKS = [['/events/', '🏍', 'Biker events'], ['/passes/status.html', '⛰', 'Pass status today'], ['/rankings/', '🏆', 'Best roads'], ['/rides.html', '🌍', 'Rides by country'], ['/passes/', '🗻', 'All passes', 1], ['/calendar/', '📅', 'Road calendars', 1], ['/#/', '➜', 'Plan a ride']];
+  var LINKS = [['/events/', '🏍', 'Biker events calendar', 'Biker events'], ['/passes/status.html', '⛰', 'Pass status today', 'Pass status'], ['/rankings/', '🏆', 'Best roads', 'Best roads'], ['/rides.html', '🌍', 'Rides by country', 'Countries'], ['/passes/', '🗻', 'All passes', 'All passes'], ['/calendar/', '📅', 'Road calendars', 'Calendars', 1], ['/#/', '➜', 'Plan a ride', 'Plan a ride']];
   var TYPE = { country: 'Country', pass: 'Pass', event: 'Event', ranking: 'Ranking', guide: 'Guide', roadbook: 'Roadbook', season: 'Calendar', page: 'Page' };
   var ORDER = { page: 0, country: 1, pass: 2, event: 3, ranking: 4, roadbook: 5, guide: 6, season: 7 };
   var css = '.csFind{background:#101216;border-bottom:1px solid rgba(255,255,255,.08);color:#eef0f3;font:15px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif}' +
-    '.csFindIn{max-width:1180px;margin:0 auto;padding:10px 18px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}' +
-    '.csFind form{flex:1 1 260px;min-width:0;margin:0;display:flex}.csFind input{flex:1;min-width:0;min-height:42px;border-radius:10px;border:1px solid #353941;background:#0b0c0e;color:#eef0f3;padding:0 12px;font-size:15px}' +
-    '.csFind input:focus{outline:2px solid #ff9f43;outline-offset:1px}.csFindL{display:flex;flex-wrap:wrap;gap:6px;flex:2 1 420px;min-width:0}' +
-    '.csFindL a{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:0 11px;border-radius:999px;border:1px solid #2c3139;background:#15181d;color:#eef0f3!important;text-decoration:none!important;font-size:14px;white-space:nowrap}' +
-    '.csFindL a:hover,.csFindL a[aria-current]{border-color:#ff9f43;background:rgba(255,159,67,.12)}' +
-    '.csFindR{flex:1 1 100%;margin:0;padding:0;list-style:none;border:1px solid #2c3139;border-radius:12px;overflow:hidden}.csFindR[hidden]{display:none}' +
+    '.csFindIn{max-width:1180px;margin:0 auto;padding:12px 18px;display:grid;grid-template-columns:minmax(220px,300px) repeat(7,minmax(0,1fr));gap:8px;align-items:stretch}' +
+    '.csFind form{margin:0;display:flex;min-width:0}.csFind input{flex:1;min-width:0;min-height:54px;border-radius:12px;border:1px solid #353941;background:#0b0c0e;color:#eef0f3;padding:0 14px;font-size:15px}' +
+    '.csFind input:focus{outline:2px solid #ff9f43;outline-offset:1px}.csFindL{display:contents}' +
+    '.csFindL a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:54px;min-width:0;padding:6px 4px;border-radius:12px;border:1px solid #2c3139;background:#15181d;color:#eef0f3!important;text-decoration:none!important;font-size:13px;font-weight:600;line-height:1.15;text-align:center}' +
+    '.csFindL a .i{font-size:18px;line-height:1}.csFindL a .l{display:none}.csFindL a:hover,.csFindL a[aria-current]{border-color:#ff9f43;background:rgba(255,159,67,.12)}' +
+    '.csFindR{grid-column:1/-1;margin:0;padding:0;list-style:none;border:1px solid #2c3139;border-radius:12px;overflow:hidden}.csFindR[hidden]{display:none}' +
     '.csFindR li+li{border-top:1px solid #23272e}.csFindR a{display:flex;gap:10px;align-items:baseline;padding:10px 12px;color:#eef0f3!important;text-decoration:none!important}.csFindR a:hover,.csFindR a.on{background:#1a1e24}' +
     '.csFindR i{font-style:normal;flex:0 0 auto;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#ff9f43;min-width:64px}.csFindR b{font-weight:600;overflow-wrap:anywhere}.csFindR span{color:#aab3bd;font-size:13px;overflow-wrap:anywhere}.csFindR p{margin:0;padding:10px 12px;color:#aab3bd;font-size:14px}' +
-    '@media(max-width:640px){.csFindL a.x{display:none}.csFindL a{font-size:13px;padding:0 9px;min-height:34px}.csFindR a{flex-wrap:wrap;gap:2px 10px}}';
+    '@media(max-width:1100px){.csFindIn{grid-template-columns:repeat(7,minmax(0,1fr))}.csFind form{grid-column:1/-1}}' +
+    '@media(max-width:640px){.csFindIn{grid-template-columns:repeat(3,minmax(0,1fr));padding:10px 14px;gap:6px}.csFindL a.x{display:none}.csFindL a{min-height:50px;font-size:12.5px}.csFind input{min-height:46px}.csFindR a{flex-wrap:wrap;gap:2px 10px}}';
   var st = document.createElement('style'); st.id = 'csFindCss'; st.textContent = css; document.head.appendChild(st);
   var here = location.pathname.replace(/index\.html$/, '');
   var nav = document.createElement('nav'); nav.className = 'csFind'; nav.setAttribute('aria-label', 'Find on CurveScout');
   nav.innerHTML = '<div class="csFindIn"><form role="search" action="/passes/status.html"><input type="search" name="q" placeholder="Search passes, biker events, countries…" aria-label="Search CurveScout" autocomplete="off" enterkeyhint="go"></form>' +
-    '<div class="csFindL">' + LINKS.map(function (l) { return '<a href="' + l[0] + '"' + (l[3] ? ' class="x"' : '') + (here === l[0] ? ' aria-current="page"' : '') + '><span aria-hidden="true">' + l[1] + '</span>' + l[2] + '</a>'; }).join('') + '</div>' +
+    '<div class="csFindL">' + LINKS.map(function (l) { return '<a href="' + l[0] + '"' + (l[4] ? ' class="x"' : '') + (here === l[0] ? ' aria-current="page"' : '') + ' title="' + l[2] + '"><span class="i" aria-hidden="true">' + l[1] + '</span><span class="l">' + l[2] + '</span><span class="s">' + l[3] + '</span></a>'; }).join('') + '</div>' +
     '<ul class="csFindR" hidden aria-live="polite"></ul></div>';
   var hd = document.querySelector('body > header, header.top, header.cs-top');
   if (hd && hd.parentNode) hd.parentNode.insertBefore(nav, hd.nextSibling); else document.body.insertBefore(nav, document.body.firstChild);
+  /* line the bar up with the page's own text column */
+  function align() { try { var m = document.querySelector('main') || document.querySelector('.wrap, .w'), inn = nav.firstChild; if (!m) return;
+    var r = m.getBoundingClientRect(), cs = getComputedStyle(m), l = r.left + parseFloat(cs.paddingLeft || 0), w = r.width - parseFloat(cs.paddingLeft || 0) - parseFloat(cs.paddingRight || 0);
+    if (w > 300) { inn.style.maxWidth = w + 'px'; inn.style.paddingLeft = inn.style.paddingRight = '0'; inn.style.marginLeft = l + 'px'; inn.style.marginRight = 'auto'; } } catch (e) {} }
+  align(); addEventListener('resize', align);
+  /* r135: the map with the page's recommendations */
+  try { if (!document.getElementById('csMapJs')) { var ms = document.createElement('script'); ms.id = 'csMapJs'; ms.src = '/assets/map.js'; ms.defer = true; document.head.appendChild(ms); } } catch (e) {}
   var inp = nav.querySelector('input'), out = nav.querySelector('.csFindR'), form = nav.querySelector('form');
   var IDX = null, loading = null, cur = 0, hits = [];
   var norm = function (s) { return String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); };

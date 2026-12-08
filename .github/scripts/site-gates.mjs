@@ -184,7 +184,15 @@ try { const G = '25-find-and-pass-status', PP = await import(path.join(path.dirn
   for (const i of fi.items) { const r = i[3] === '/#/' ? 'index.html' : relOf(HOST + i[3]); r && ex(r) ? pass(G) : fail(G, 'find index links a missing page ' + i[3]); }
   ex('assets/find.js') ? pass(G) : fail(G, 'assets/find.js missing');
   const home = rd('index.html'); /class="heroFind"/.test(home) && /id="evBtnTop"/.test(home) ? pass(G) : fail(G, 'home shortcuts to events and pass status missing');
-  for (const f of ['assets/content-prime.js', 'assets/pass-policy.js', 'events/events.js']) rd(f).includes('/assets/find.js') ? pass(G) : fail(G, f + ' no longer loads the find bar'); }
+  for (const f of ['assets/content-prime.js', 'assets/pass-policy.js', 'events/events.js']) rd(f).includes('/assets/find.js') ? pass(G) : fail(G, f + ' no longer loads the find bar');
+  /* r135 maps: the find bar loads the map, every ride page has its map data, hub pages carry their rides inline */
+  ex('assets/map.js') && rd('assets/find.js').includes('/assets/map.js') ? pass(G) : fail(G, 'the find bar no longer loads assets/map.js');
+  pt.passes.every(x => isFinite(x[6]) && isFinite(x[7])) ? pass(G) : fail(G, 'data/passes-today.json lacks pass positions');
+  { const RM = {}; let nsh = 0; if (ex('data/map/r')) for (const f of fs.readdirSync(path.join(ROOT, 'data/map/r'))) { Object.assign(RM, JSON.parse(rd('data/map/r/' + f))); nsh++; }
+    nsh === 256 ? pass(G) : fail(G, 'data/map/r holds ' + nsh + ' files, expected 256');
+    let miss = 0, first = ''; for (const [f, p] of P) { const m = f.match(/^rides\/([a-z0-9-]+)\.html$/); if (!m || p.stub || /^motorcycle-r(oad|ide)s-/.test(m[1])) continue; if (!RM[m[1]]) { miss++; first = first || f; } }
+    miss ? fail(G, miss + ' ride pages have no map data, e.g. ' + first) : pass(G); }
+  /<script type="application\/json" id="csMapRides">/.test(rd('rides.html')) ? pass(G) : fail(G, 'rides.html carries no ride positions for its map'); }
 catch (e) { fail('25-find-and-pass-status', 'check could not run: ' + e.message); }
 /* 20 performance and GitHub budget: page weight, no file over 10 MB, site under the release budget */
 let total = 0, big = [];

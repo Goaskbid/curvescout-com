@@ -234,3 +234,5 @@ table{font-variant-numeric:tabular-nums}
 pre.cite{border-radius:12px}
 ::selection{background:rgba(255,74,92,.35);color:#fff}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* r135 header */.w.topIn{padding-left:18px;padding-right:18px}
