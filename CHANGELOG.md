@@ -1,5 +1,11 @@
 # CurveScout changelog (repository record)
 
+## r139 - 8 December 2026
+- Phones: the ride page blinked. Two parts of the page both wanted the place right under the ride's title - the map and
+  the tab bar - and moved past each other twice a second; every move re-attached the map. The map now takes its place
+  under the tab bar and stays there. A second loop (the nearby-places block rewriting the same text eight times a second)
+  is gone too, and the Ride it now button's radar no longer pings and sweeps.
+
 ## r138 - 8 December 2026
 - Ride page on phones: the tabs Overview, Roadbook, Briefing and Tools switched the part of the page below the map, the
   profile and the figures - a full screen down - so a tap changed nothing visible. A tap now goes straight to the start of
