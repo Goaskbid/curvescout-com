@@ -1,2 +1,0 @@
-# r136: the page maps read data/ride; this r135 copy is no longer used
-data/map
