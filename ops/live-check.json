@@ -1,15 +1,15 @@
 {
- "at": "2026-12-08T06:48:15.046Z",
- "version": "curvescout-app-r136-20261208",
+ "at": "2026-12-08T07:22:49.743Z",
+ "version": "curvescout-app-r137-20261208",
  "offline": {
   "exit": 0,
   "pages": 44818,
   "indexable": 6165,
-  "siteMiB": 923,
+  "siteMiB": 927.9,
   "failed": []
  },
  "live": {
-  "versionServed": "curvescout-app-r136-20261208",
+  "versionServed": "curvescout-app-r137-20261208",
   "versionMatches": true,
   "checks": [
    {
@@ -114,7 +114,7 @@
     "ok": true
    },
    {
-    "url": "https://curvescout.com/this-page-does-not-exist-1796712608342.html",
+    "url": "https://curvescout.com/this-page-does-not-exist-1796714714093.html",
     "status": 404,
     "ok": true
    }
