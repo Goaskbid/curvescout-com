@@ -1,15 +1,15 @@
 {
- "at": "2026-12-08T05:23:34.294Z",
- "version": "curvescout-app-r134-20261208",
+ "at": "2026-12-08T06:20:56.904Z",
+ "version": "curvescout-app-r135-20261208",
  "offline": {
   "exit": 0,
   "pages": 44818,
   "indexable": 6165,
-  "siteMiB": 919.1,
+  "siteMiB": 928.5,
   "failed": []
  },
  "live": {
-  "versionServed": "curvescout-app-r134-20261208",
+  "versionServed": "curvescout-app-r135-20261208",
   "versionMatches": true,
   "checks": [
    {
@@ -114,7 +114,7 @@
     "ok": true
    },
    {
-    "url": "https://curvescout.com/this-page-does-not-exist-1796707556562.html",
+    "url": "https://curvescout.com/this-page-does-not-exist-1796710987446.html",
     "status": 404,
     "ok": true
    }
@@ -122,6 +122,7 @@
   "failed": []
  },
  "actions": [
+  "deployed parts left behind: CurveScout-r135-part-2.zip, CurveScout-r135-part-3.zip (site 929 MiB)",
   "events calendar rebuilt (2 files)",
   "sitemap rebuilt and published"
  ],
