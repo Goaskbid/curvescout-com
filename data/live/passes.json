@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08T19:02:58.787Z",
+ "updated": "2026-12-09T11:58:50.210Z",
  "feed": "ok",
  "providers": 1,
  "providersFailed": 0,
- "records": 100,
- "checked": "2026-12-08T19:02Z",
+ "records": 101,
+ "checked": "2026-12-09T11:58Z",
  "validFor": "6h",
  "sources": [
   {
