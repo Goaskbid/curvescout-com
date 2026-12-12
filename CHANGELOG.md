@@ -1,5 +1,11 @@
 # CurveScout changelog (repository record)
 
+## r143 - 2026-12-12 - motorcycle rules by country (audit task CS-03)
+
+- New page /rules/: vignettes and tolls, filtering in traffic, noise rules, speed-camera warners and other rider rules for Switzerland, Germany, Austria, France, Italy, Belgium, the Netherlands, the UK and Slovenia. Every rule names its source and the day it was checked; countries not yet checked say so instead of guessing.
+- One data file (data/rules/riders.json) feeds the page and a new "Rules on this ride" box on every ride page, built from the countries the ride crosses.
+- Linked from the guides hub, llms.txt and the core sitemap. App version r143.
+
 ## r142 - 12 December 2026
 - Atlas on phones: the one-line key widened the whole page to almost 950 px, so the page slid sideways and the bottom
   bar ran off the screen. The key now scrolls inside its own line and the page stays put.

@@ -67,3 +67,39 @@
       }).catch(function () { svc.innerHTML = '<h2>Rider services along the way</h2><p class="rxNote">The map service did not answer just now. Reload the page in a minute to see fuel, workshops and parking near the stops.</p>'; });
   }
 })();
+/* r143 (audit task CS-03): "Rules on this ride" - for every country the ride crosses, the rules that change how you ride
+   there (vignette, filtering, noise, camera warnings), each linked to the sourced, dated entry on /rules/. */
+(function rules() {
+  'use strict';
+  if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', rules); return; }
+  var m = /^\/rides\/([a-z0-9][a-z0-9-]*)\.html$/.exec(location.pathname); if (!m || document.getElementById('csRideRules')) return;
+  var ID = m[1];
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function bucket(id) { var h = 0x811c9dc5; for (var i = 0; i < id.length; i++) { h ^= id.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; } var b = h % 2048; return ('0' + (b >> 5).toString(16)).slice(-2) + '/' + ('0' + (b & 31).toString(16)).slice(-2); }
+  function gz(u) { return fetch(u).then(function (r) { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); }).then(function (b) { var a = new Uint8Array(b);
+      if (a[0] === 0x1f && a[1] === 0x8b) return new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).json(); return JSON.parse(new TextDecoder().decode(a)); }); }
+  var MON = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  function day(s) { var d = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(s || '')); return d ? (+d[3]) + ' ' + MON[+d[2] - 1] + ' ' + d[1] : ''; }
+  var once = false;
+  function go() {
+    if (once) return; once = true;
+    Promise.all([gz('/data/ride/' + bucket(ID) + '.json.gz'), fetch('/data/rules/riders.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })]).then(function (x) {
+      var ride = (x[0].rides || {})[ID]; var seq = ride && ride.countrySeq || []; if (!seq.length) return;
+      var by = {}; (x[1].countries || []).forEach(function (c) { by[c.cc] = c; });
+      var seen = {}, cs = seq.map(function (c) { return String(c).toLowerCase(); }).filter(function (c) { if (seen[c]) return false; seen[c] = 1; return true; });
+      var known = cs.filter(function (c) { return by[c]; }); if (!known.length) return;
+      var flag = function (cc) { return cc.replace(/./g, function (ch) { return String.fromCodePoint(0x1F1E6 + ch.charCodeAt(0) - 97); }); };
+      var html = '<style>#csRideRules .rrC{padding:12px 14px;border-radius:12px;border:1px solid #2f3440;margin:10px 0}#csRideRules h3{margin:0 0 6px;font-size:16px}#csRideRules ul{margin:0;padding-left:18px}#csRideRules li{margin:3px 0;line-height:1.45;overflow-wrap:anywhere}#csRideRules .rrN{font-size:13px;color:#aab3bd}#csRideRules a{color:inherit}</style>' +
+        '<h2>Rules on this ride</h2>' + known.map(function (cc) { var c = by[cc];
+          return '<div class="rrC"><h3>' + flag(cc) + ' ' + esc(c.name) + '</h3><ul>' + c.rules.map(function (r) { return '<li><b>' + esc(r.title) + '.</b> ' + esc(r.text) + '</li>'; }).join('') + '</ul><p class="rrN"><a href="/rules/#' + cc + '">Sources and dates for ' + esc(c.name) + '</a></p></div>'; }).join('') +
+        (known.length < cs.length ? '<p class="rrN">This ride also crosses countries we have not checked yet - see <a href="/rules/">the rules register</a>.</p>' : '') +
+        '<p class="rrN">Checked ' + esc(day(x[1].checked)) + '. A planning aid, not legal advice: signs, police and the law decide.</p>';
+      box.innerHTML = html; box.hidden = false;
+    }).catch(function () {});
+  }
+  var box = document.createElement('section'); box.id = 'csRideRules'; box.className = 'cs-copy'; box.hidden = true;
+  var near = document.getElementById('csRideSvc') || document.getElementById('nearby-rides');
+  if (near) near.parentNode.insertBefore(box, near); else { var a = document.querySelector('main'); if (!a) return; a.appendChild(box); }
+  if ('IntersectionObserver' in window) { var io = new IntersectionObserver(function (e) { if (e.some(function (v) { return v.isIntersecting; })) { io.disconnect(); go(); } }, { rootMargin: '600px' }); io.observe(box); box.hidden = false; box.style.minHeight = '1px'; }
+  else go();
+})();
