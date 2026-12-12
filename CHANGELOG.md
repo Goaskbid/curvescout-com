@@ -1,5 +1,20 @@
 # CurveScout changelog (repository record)
 
+## r142 - 12 December 2026
+- Atlas on phones: the one-line key widened the whole page to almost 950 px, so the page slid sideways and the bottom
+  bar ran off the screen. The key now scrolls inside its own line and the page stays put.
+- Atlas: biker-event date pins no longer write over each other - a pin that would cover a sooner event waits until you
+  zoom in. Cluster circles no longer grow past their own area, so neighbouring clusters do not pile up.
+- Maps on ride, ranking, country, event and pass pages: numbered marks no longer sit on top of each other; a mark that
+  would cover a lower number appears when you zoom in.
+- Speed: compressed data files are no longer shadowed by a request for a plain twin that never exists - one failed
+  request less for every road square, ride and height file a page loads.
+- Road-status calendar: "Status not verified" and "No current official observation covers this instant" were robot
+  language. Now: "No live report" and "No official live report right now - the season bar below shows when the road is
+  usually open."
+- Every ride page now tells search engines and AI assistants what it is: a schema.org TouristTrip with its stops in
+  order (names and coordinates), distance, riding time and Curve Score - all taken from the ride record.
+
 ## r141 - 12 December 2026
 - CurveScout Ride knows the road better. Besides hazard signs, level crossings, fords, speed bumps, gravel, road works,
   winter closures and speed limits, it now reads from OpenStreetMap and warns about: rough road (potholes and patches),

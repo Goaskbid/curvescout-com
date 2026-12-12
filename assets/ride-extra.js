@@ -32,6 +32,14 @@
     if (r.altitudeSource) f.push('<li>Heights: <b>' + (/estimate/.test(r.altitudeSource) ? 'estimated from terrain data' : 'measured') + '</b></li>');
     if (r.score) f.push('<li>Curve Score: <b>' + esc(r.score) + ' / 100</b> <a href="/curve-score.html">how</a></li>');
     if (f.length) box.innerHTML = '<style>' + CSS + '</style><h2>How we know</h2><ul class="rxProv">' + f.join('') + '</ul>' + (r.provenance ? '<p class="rxNote">' + esc(r.provenance) + '</p>' : '');
+    /* r142: the ride as a schema.org TouristTrip for search engines and AI assistants (they read structured data that a
+       page adds): its stops in order with coordinates, distance and riding time, who it is for. Facts from the record only. */
+    try { if (!document.getElementById('csTripLd')) { var wps = (r.waypoints || []).filter(function (w) { return isFinite(w.lat) && w.name; }).slice(0, 20);
+      var ld = { '@context': 'https://schema.org', '@type': 'TouristTrip', '@id': location.origin + location.pathname + '#trip', name: r.title, description: r.slogan || r.story || undefined, url: location.origin + location.pathname,
+        touristType: 'Motorcyclists', provider: { '@type': 'Organization', name: 'CurveScout', url: location.origin + '/' },
+        itinerary: { '@type': 'ItemList', numberOfItems: wps.length, itemListElement: wps.map(function (w, i) { return { '@type': 'ListItem', position: i + 1, item: { '@type': 'Place', name: w.name, geo: { '@type': 'GeoCoordinates', latitude: +(+w.lat).toFixed(5), longitude: +(+w.lon).toFixed(5) } } }; }) } };
+      if (r.km) ld.additionalProperty = [{ '@type': 'PropertyValue', name: 'distance', value: Math.round(+r.km), unitText: 'km' }].concat(r.minutes ? [{ '@type': 'PropertyValue', name: 'riding time', value: Math.round(+r.minutes), unitText: 'min' }] : []).concat(r.score ? [{ '@type': 'PropertyValue', name: 'Curve Score', value: +r.score, maxValue: 100 }] : []);
+      var sc = document.createElement('script'); sc.type = 'application/ld+json'; sc.id = 'csTripLd'; sc.textContent = JSON.stringify(ld); document.head.appendChild(sc); } } catch (e) {}
     var stops = (r.waypoints || []).filter(function (w) { return isFinite(w.lat) && isFinite(w.lon); }).slice(0, 12); if (!stops.length) { svc.remove(); return; }
     var go = function () { services(stops); };
     if ('IntersectionObserver' in window) { var io = new IntersectionObserver(function (en) { if (en.some(function (x) { return x.isIntersecting; })) { io.disconnect(); go(); } }, { rootMargin: '600px' }); io.observe(svc); } else go();

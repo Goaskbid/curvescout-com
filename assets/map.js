@@ -106,6 +106,15 @@
       } }
     if (pts.length > 1) map.fitBounds(L.latLngBounds(pts).pad(0.12), { maxZoom: 11, animate: false }); else map.setView(pts[0], 9, { animate: false });
     base.addTo(map);
+    /* r142 (UX audit 12 Dec 2026: numbered marks piled on top of each other on the overview maps): a mark that would sit
+       on a mark with a smaller number waits until you zoom in - never two numbers on top of each other. The ride's own
+       stops win over the places around it. */
+    var declutter = function () { try { var c = map.getContainer(), els = [].slice.call(c.querySelectorAll('.csMapNum')), kept = [];
+      els.sort(function (a, b) { var sa = /\bs\b/.test(a.className) ? 0 : 1, sb = /\bs\b/.test(b.className) ? 0 : 1; return sa - sb || (+a.textContent || 0) - (+b.textContent || 0); });
+      els.forEach(function (e) { var m = e.parentElement; if (!m) return; m.style.visibility = ''; var r = e.getBoundingClientRect();
+        var hit = kept.some(function (k) { return r.left < k.right - 3 && k.left < r.right - 3 && r.top < k.bottom - 3 && k.top < r.bottom - 3; });
+        if (hit) m.style.visibility = 'hidden'; else kept.push(r); }); } catch (e) {} };
+    map.on('zoomend moveend resize', declutter); setTimeout(declutter, 60); setTimeout(declutter, 700);
     try { if (!base.getMaplibreMap && !base.once) show(); else if (base.getMaplibreMap) { var gm = base.getMaplibreMap(); if (gm.loaded && gm.loaded() && gm.areTilesLoaded && gm.areTilesLoaded()) show(); else { gm.once('idle', show); gm.once('error', function () { setTimeout(show, 1500); }); } } else show(); } catch (e) { show(); }
     setTimeout(show, 6000);
     key.innerHTML = keyTxt.join(' · ') + '. Tap a mark for details.';
