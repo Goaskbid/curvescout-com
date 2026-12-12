@@ -5689,3 +5689,12 @@ html body #rideDetail .abtn,html body .abtn{letter-spacing:0!important;font-size
 
 /* r139 calm */
 #rideDetail .cpGoI,#rideDetail .cpFreeI,#rideDetail .wmLogo .wmSweep,#rideDetail .wmLogo .wmBlip,#csWall .wmLogo .wmSweep,#csWall .wmLogo .wmBlip{animation:none!important}
+
+/* r141 intro (owner 12 Dec 2026: "the curvy road from the intro looks like a road that goes off piste on the welcome pic -
+   can be taken very very bad"): the drawn road and the photograph are never on screen together. The road draws on black,
+   is gone by 2.2 s; only then does the photograph fade in. Skipping removes the road at once, before anything else fades. */
+#csIntro .ciRoad{transition:opacity .4s ease 1.8s}
+#csIntro .ciPic{transition:opacity 1.1s ease 2.35s}
+#csIntro:not(.go) .ciPic{opacity:0}
+#csIntro.out .ciRoad{opacity:0!important;transition:opacity .12s linear 0s!important}
+

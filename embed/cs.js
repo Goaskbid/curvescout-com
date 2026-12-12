@@ -90,6 +90,7 @@
     '.f{display:flex;justify-content:space-between;gap:10px;padding:9px 16px;font-size:12px;color:var(--mut);border-top:1px solid var(--line)}.f a{color:inherit;white-space:nowrap}.e{padding:16px;color:var(--mut)}.sk1{height:220px;background:linear-gradient(90deg,var(--soft),var(--line),var(--soft));background-size:200% 100%;animation:p 1.4s ease infinite}@keyframes p{to{background-position:-200% 0}}' +
     '.cmp .hero{aspect-ratio:auto;height:0;display:none}.cmp .row{display:grid;grid-template-columns:112px 1fr;gap:12px;padding:12px 14px;align-items:center}.cmp .row .th{width:112px;height:76px}.cmp .body{padding:0 14px 14px}' +
     '.w{container-type:inline-size}@container (max-width:430px){.l a{grid-template-columns:68px 1fr auto;gap:10px;padding:10px 12px}.l .th{width:68px;height:50px}.cmp .row{grid-template-columns:84px 1fr auto!important}.cmp .row .th{width:84px;height:60px}.shade h3{font-size:19px}}' +
+    '.mms{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:0 0 12px}.mm{margin:0;padding:8px 8px 6px;border-radius:12px;background:var(--soft);min-width:0}.mm svg{display:block;width:100%;height:auto;font-family:inherit}.mm figcaption{font-size:11px;color:var(--mut);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}' +
     '@media (prefers-reduced-motion:reduce){.sk1{animation:none}.hero img{transition:none}}';
   function shell(el, opts) {
     var th = (el.getAttribute('data-theme') || 'light').toLowerCase(), dark = th === 'dark' || (th === 'auto' && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
@@ -123,6 +124,34 @@
     return pass || ((hi.alt || hi.altEst) ? hi : w[Math.floor(w.length / 2)]); }
   function stateOf(code, states) { var lab = (states || {})[code] || ''; return { lab: lab, k: /closed/i.test(lab) ? 'c' : /usually open|in season|^open/i.test(lab) ? 'o' : lab ? 'a' : '' }; }
 
+  /* r141 (owner 12 Dec 2026: "add a map to the widget or some more eye candy"): two small panels under the photograph -
+     the stops on a little map (a smooth line through them, numbered, start and finish marked; the panel says the roadbook
+     has the exact road) and the height profile from the stops' heights. Drawn here: no map tiles, nothing extra loaded. */
+  function smoothPath(xy) { if (xy.length < 3) return 'M' + xy.map(function (q) { return q[0].toFixed(1) + ' ' + q[1].toFixed(1); }).join(' L');
+    var d = 'M' + xy[0][0].toFixed(1) + ' ' + xy[0][1].toFixed(1);
+    for (var i = 0; i < xy.length - 1; i++) { var p0 = xy[i - 1] || xy[i], p1 = xy[i], p2 = xy[i + 1], p3 = xy[i + 2] || p2;
+      d += ' C' + (p1[0] + (p2[0] - p0[0]) / 6).toFixed(1) + ' ' + (p1[1] + (p2[1] - p0[1]) / 6).toFixed(1) + ' ' + (p2[0] - (p3[0] - p1[0]) / 6).toFixed(1) + ' ' + (p2[1] - (p3[1] - p1[1]) / 6).toFixed(1) + ' ' + p2[0].toFixed(1) + ' ' + p2[1].toFixed(1); }
+    return d; }
+  function miniMap(w, loop) { var pts = w.filter(function (p) { return isFinite(p.lat) && isFinite(p.lon); }); if (pts.length < 2) return '';
+    var la = pts.map(function (p) { return p.lat; }), lo = pts.map(function (p) { return p.lon; }), k = Math.cos(((Math.max.apply(0, la) + Math.min.apply(0, la)) / 2) * Math.PI / 180);
+    var x0 = Math.min.apply(0, lo) * k, x1 = Math.max.apply(0, lo) * k, y0 = Math.min.apply(0, la), y1 = Math.max.apply(0, la), W = 200, H = 120, P = 18, sc = Math.min((W - 2 * P) / ((x1 - x0) || 1e-6), (H - 2 * P) / ((y1 - y0) || 1e-6));
+    var xy = pts.map(function (p) { return [W / 2 - (x1 - x0) * sc / 2 + (p.lon * k - x0) * sc, H / 2 + (y1 - y0) * sc / 2 - (p.lat - y0) * sc]; });
+    var line = smoothPath(loop ? xy.concat([xy[0]]) : xy), g = '';
+    for (var i = 0; i < 7; i++) g += '<path d="M-10 ' + (10 + i * 18) + ' C50 ' + (2 + i * 18) + ' 140 ' + (22 + i * 18) + ' 210 ' + (8 + i * 18) + '" fill="none" stroke="var(--line)" stroke-width="1"/>';
+    var km = (Math.max(x1 - x0, 1e-6) / k) * 111.32, bar = km > 60 ? 20 : km > 25 ? 10 : km > 8 ? 5 : 1, bw = bar / 111.32 * k * sc;
+    return '<figure class="mm"><svg viewBox="0 0 200 120" role="img" aria-label="Stops of the ride on a small map">' + g +
+      '<path d="' + line + '" fill="none" stroke="rgba(0,0,0,.18)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="' + line + '" fill="none" stroke="var(--a)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>' +
+      xy.slice(0, 9).map(function (q, n) { var first = n === 0, last = n === xy.length - 1 && !loop; return '<g><circle cx="' + q[0].toFixed(1) + '" cy="' + q[1].toFixed(1) + '" r="' + (first || last ? 7 : 6) + '" fill="' + (first ? '#1e7a45' : last ? '#14171c' : '#fff') + '" stroke="' + (first || last ? '#fff' : 'var(--a)') + '" stroke-width="2"/>' +
+        '<text x="' + q[0].toFixed(1) + '" y="' + (q[1] + 3).toFixed(1) + '" text-anchor="middle" font-size="8" font-weight="700" fill="' + (first || last ? '#fff' : 'var(--fg)') + '">' + (first ? 'S' : last ? 'F' : n) + '</text></g>'; }).join('') +
+      (bw > 6 && bw < 120 ? '<path d="M8 112 h' + bw.toFixed(1) + '" stroke="var(--mut)" stroke-width="2"/><text x="' + (12 + bw).toFixed(1) + '" y="115" font-size="8" fill="var(--mut)">' + bar + ' km</text>' : '') +
+      '<path d="M190 6 l4 9 h-8z" fill="var(--mut)"/><text x="190" y="24" text-anchor="middle" font-size="7" fill="var(--mut)">N</text></svg><figcaption>Stops \u00b7 the exact road is in the roadbook</figcaption></figure>'; }
+  function profile(w) { var h = w.map(function (p) { return +(p.alt || p.altEst || 0); }).filter(function (v) { return v > 0; }); if (h.length < 3) return '';
+    var mn = Math.min.apply(0, h), mx = Math.max.apply(0, h); if (mx - mn < 60) return ''; var W = 200, top = 22, bot = 100,
+      xy = h.map(function (v, i) { return [8 + i * (W - 16) / (h.length - 1), bot - (v - mn) / (mx - mn) * (bot - top)]; }), line = smoothPath(xy), hi = h.indexOf(mx);
+    return '<figure class="mm"><svg viewBox="0 0 200 120" role="img" aria-label="Height profile from ' + Math.round(mn) + ' to ' + Math.round(mx) + ' metres"><defs><linearGradient id="csPg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--a)" stop-opacity=".45"/><stop offset="1" stop-color="var(--a)" stop-opacity="0"/></linearGradient></defs>' +
+      '<path d="' + line + ' L' + (W - 8) + ' ' + bot + ' L8 ' + bot + ' Z" fill="url(#csPg)"/><path d="' + line + '" fill="none" stroke="var(--a)" stroke-width="2.5" stroke-linejoin="round"/>' +
+      '<circle cx="' + xy[hi][0].toFixed(1) + '" cy="' + xy[hi][1].toFixed(1) + '" r="3.5" fill="var(--a)" stroke="#fff" stroke-width="1.5"/><text x="' + Math.min(165, Math.max(35, xy[hi][0])).toFixed(1) + '" y="' + Math.max(12, xy[hi][1] - 8).toFixed(1) + '" text-anchor="middle" font-size="9" font-weight="700" fill="var(--fg)">' + Math.round(mx).toLocaleString('en') + ' m</text>' +
+      '<path d="M8 ' + bot + ' H192" stroke="var(--line)"/><text x="8" y="115" font-size="8" fill="var(--mut)">low ' + Math.round(mn).toLocaleString('en') + ' m</text></svg><figcaption>Height along the stops</figcaption></figure>'; }
   /* ---- ONE RIDE: photograph, Curve Score, figures, today's weather at its start ---- */
   function rideOfTheDay() { return get('/data/embed/rides.json').then(function (j) { var top = (j.rides || []).filter(function (r) { return r[6]; }).sort(function (a, b) { return b[5] - a[5]; }).slice(0, 60); return top.length ? top[day() % top.length][0] : null; }); }
   function ride(el) { var S = shell(el, { label: 'Motorcycle ride by CurveScout' }), id = el.getAttribute('data-ride');
@@ -133,7 +162,7 @@
       S.box.innerHTML = (S.size === 'compact' ? '' : top(S.title || (el.getAttribute('data-ride') ? 'Motorcycle ride' : 'Ride of the day'), url)) +
         (S.size === 'compact' ? '<div class="row" style="grid-template-columns:112px 1fr auto"><div class="th">' + sketch(w.map(function (p) { return [p.lat, p.lon]; }), 1) + '</div><div class="t"><b>' + esc(x.title) + '</b><span>' + esc(chips.slice(0, 2).join(' \u00b7 ')) + '</span><span class="cwx"></span></div>' + (x.score ? '<span class="n" title="Curve Score">' + x.score + '</span>' : '') + '</div>' :
         '<div class="hero">' + sketch(w.map(function (p) { return [p.lat, p.lon]; })) + (x.score ? '<div class="score"><b>' + x.score + '</b>Curve Score</div>' : '') + '<div class="shade"><h3>' + esc(x.title) + '</h3><p>' + esc(x.region || '') + '</p></div></div>') +
-        '<div class="body">' + (S.size === 'compact' ? '' : '<a class="credit" target="_blank" rel="noopener" hidden></a><ul class="chips">' + chips.map(function (c) { return '<li>' + esc(c) + '</li>'; }).join('') + '</ul>') + '<div class="wxh"></div>' +
+        '<div class="body">' + (S.size === 'compact' ? '' : '<a class="credit" target="_blank" rel="noopener" hidden></a><ul class="chips">' + chips.map(function (c) { return '<li>' + esc(c) + '</li>'; }).join('') + '</ul>' + (function () { var a = miniMap(w, /circuit|loop/i.test(x.shape || '')), b = profile(w); return a || b ? '<div class="mms">' + a + b + '</div>' : ''; })()) + '<div class="wxh"></div>' +
         (S.size === 'expanded' ? '<ol class="stops">' + w.slice(0, 8).map(function (p) { return '<li>' + esc(p.name) + '</li>'; }).join('') + '</ol>' : '') +
         '<a class="go" href="' + esc(url) + '" target="_blank" rel="noopener">Roadbook, map and GPX <span aria-hidden="true">\u2192</span></a></div>' + foot('Rides by CurveScout', url);
       if (hi) photoFor(hi.name, hi.lat, hi.lon).then(function (p) { if (S.size === 'compact') { if (p) { var t = S.box.querySelector('.th'); t.innerHTML = ''; var im = new Image(); im.alt = ''; im.src = p.url; t.appendChild(im); } } else putPhoto(S.box.querySelector('.hero'), p); });

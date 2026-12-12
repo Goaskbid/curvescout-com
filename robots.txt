@@ -57,6 +57,19 @@ Disallow: /
 User-agent: ImagesiftBot
 Disallow: /
 
+# Search and answer services may read the site and send riders to it; this is not permission to train models.
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Allow: /
+Disallow: /ops/
+Disallow: /docs/
+Disallow: /AGENTS.md
+Disallow: /CHANGELOG.md
+
 User-agent: *
 Allow: /
 Disallow: /ops/

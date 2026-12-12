@@ -1,5 +1,29 @@
 # CurveScout changelog (repository record)
 
+## r141 - 12 December 2026
+- CurveScout Ride knows the road better. Besides hazard signs, level crossings, fords, speed bumps, gravel, road works,
+  winter closures and speed limits, it now reads from OpenStreetMap and warns about: rough road (potholes and patches),
+  cobbles and setts (slippery when wet), tram rails along or across the road, cattle grids, narrow roads, steep
+  sections, and the usual traffic - rush hours on town arteries on weekday mornings and evenings, and busy pass roads on
+  summer weekends. Usual traffic is said as "usual", never as live traffic.
+- A road report for each stretch ahead, shown and spoken once in the rider's language ("Auf den nächsten 28 Kilometern:
+  1,2 km Schotter, 3 Bodenschwellen, 1 Bahnübergang, Hauptverkehrszeit.").
+- One language on screen too: the safety line under the map was English in German and French, and destinations showed
+  the country in English ("Rapperswil, Switzerland"). Both now follow the rider's language.
+- The start button that stays at the bottom of the planning screen now sits on its own solid band, so the status lines
+  no longer show through around it while the page scrolls.
+- Start intro: the drawn road and the photograph are never on screen together any more. The road draws on black and is
+  gone before the photograph fades in; skipping removes the road at once. Before, the road could sit on the welcome
+  photo for a moment and look like a road running off a cliff or across a field.
+- Partner cards: under the photograph, a small map of the ride's stops (start and finish marked, numbered, with a scale)
+  and the height profile with the highest point - drawn in the card, no map tiles loaded.
+- robots.txt names the AI search and answer services explicitly (OpenAI search, ChatGPT on a user's request, Claude
+  search and user requests, Perplexity) as allowed to read and link; model-training crawlers stay blocked as before.
+- Every ride page says how we know: how the distance was measured, when the route was last checked, when the roadbook
+  was reviewed, whether heights are measured or estimated, and the Curve Score with a link to how it is worked out.
+- "Rider services along the way" on every ride page: the nearest fuel, motorcycle shop or workshop, tyre shop,
+  motorcycle parking and charging point at each stop, with phone, website and map, from OpenStreetMap.
+
 ## r140 - 12 December 2026
 - Public contact address is now info@curvescout.com everywhere: Impressum, privacy and rights pages, the app's legal
   page, the organisation data search engines read, humans.txt and security.txt. Nothing else changed there; the

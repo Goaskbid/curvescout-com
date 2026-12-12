@@ -3,3 +3,5 @@
 /* r133 */!function(){try{var s=document.createElement("script");s.src="/embed/add.js";s.defer=!0;document.head.appendChild(s)}catch(e){}}();
 
 /* r134 find bar */!function(){try{if(document.getElementById("csFindJs"))return;var s=document.createElement("script");s.id="csFindJs";s.src="/assets/find.js";s.defer=!0;document.head.appendChild(s)}catch(e){}}();
+
+/* r141 */!function(){try{if(!/^\/rides\/[a-z0-9-]+\.html$/.test(location.pathname))return;var s=document.createElement("script");s.src="/assets/ride-extra.js";s.defer=!0;document.head.appendChild(s)}catch(e){}}();
