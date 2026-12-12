@@ -1,5 +1,10 @@
 # CurveScout changelog (repository record)
 
+## r144 - 2026-12-12 - rules register: Spain, Czechia, Slovakia, Hungary, Croatia
+
+- /rules/ now covers 14 countries and 32 rules: Spain (AP tolls, hard shoulder in jams since 1 October 2026 on signed stretches at 30 km/h and not in Catalonia, gloves/shoes/hi-vis vest, radar warners banned), Czechia and Slovakia (no vignette for motorcycles), Hungary (D1M e-vignette 2026 prices), Croatia (distance toll, e-toll changeover).
+- The ride-page box "Rules on this ride" picks the new countries up automatically. App version r144.
+
 ## r143 - 2026-12-12 - motorcycle rules by country (audit task CS-03)
 
 - New page /rules/: vignettes and tolls, filtering in traffic, noise rules, speed-camera warners and other rider rules for Switzerland, Germany, Austria, France, Italy, Belgium, the Netherlands, the UK and Slovenia. Every rule names its source and the day it was checked; countries not yet checked say so instead of guessing.
