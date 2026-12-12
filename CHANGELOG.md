@@ -1,5 +1,18 @@
 # CurveScout changelog (repository record)
 
+## r145 - 2026-12-12 - one header, navigator zoom and voices, pass map, fewer and stronger ride pages (CS-06)
+
+- One header on every page: the app's mark and wordmark, the same links (Roadbooks, Best roads, Countries, Biker events, Pass status, All passes, Calendars, Rules), search behind one button, the red "Plan a ride" pill; on phones a menu. It replaces eight different page headers and the second row of tiles.
+- Navigator map: pinch and zoom work again (a site-wide rule had switched off every touch on the navigator's map), and a zoom made with the fingers is kept while the map follows; the centre button returns to the automatic zoom.
+- Pass status map: the map always moves to what the filters show; bigger dots with a finger-sized hit area; a dot opens a card and marks its row; a row shows its pass on the map; cards keep clear of the zoom buttons; chip colours match the dots.
+- Studio voice (natural neural English voice on the phone) now also starts by itself where the browser does not report its connection (iPhones, desktop), never on reported mobile data or "save data".
+
+- Voices: novelty and joke voices (Bad News, Organ, Cellos, Whisper, Albert ...) are now recognised by their system address and by their English, German and French names, in the navigator, its mixed-language picker and the read-aloud. On a phone set to German with no English voice downloaded, one of them could win and read the greeting in a slow, dark voice. When no proper voice is left, the phone's default voice for the language speaks.
+
+- The top 3,000 rides (already offered to search engines, then the best of the release plan) carry their facts in the page itself: "How we know", "Rules on this ride" and the TouristTrip data - readable without scripts by search engines and AI crawlers.
+- The weekly release offers only these 3,000; near-duplicates among them were dropped from the plan. All other rides stay reachable and in the app, held from search engines until enriched.
+- ride-extra.js uses the written-in facts where present and adds the live rider services as before. App version r145.
+
 ## r144 - 2026-12-12 - rules register: Spain, Czechia, Slovakia, Hungary, Croatia
 
 - /rules/ now covers 14 countries and 32 rules: Spain (AP tolls, hard shoulder in jams since 1 October 2026 on signed stretches at 30 km/h and not in Catalonia, gloves/shoes/hi-vis vest, radar warners banned), Czechia and Slovakia (no vignette for motorcycles), Hungary (D1M e-vignette 2026 prices), Croatia (distance toll, e-toll changeover).

@@ -7,7 +7,7 @@
 (function boot() {
   'use strict';
   if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', boot); return; }
-  var m = /^\/rides\/([a-z0-9][a-z0-9-]*)\.html$/.exec(location.pathname); if (!m || document.getElementById('csRideX')) return;
+  var m = /^\/rides\/([a-z0-9][a-z0-9-]*)\.html$/.exec(location.pathname); if (!m || window.__csRX) return; window.__csRX = 1; /*r145*/ var STATIC = document.querySelector('#csRideX[data-static]');
   var ID = m[1];
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function bucket(id) { var h = 0x811c9dc5; for (var i = 0; i < id.length; i++) { h ^= id.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; } var b = h % 2048; return ('0' + (b >> 5).toString(16)).slice(-2) + '/' + ('0' + (b & 31).toString(16)).slice(-2); }
@@ -21,7 +21,7 @@
     '#csRideSvc .rxGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;list-style:none;margin:12px 0;padding:0}.rxStop{padding:12px 14px;border-radius:12px;border:1px solid #2f343c;background:#16191e;min-width:0}.rxStop h3{margin:0 0 6px;font-size:16px;overflow-wrap:anywhere}' +
     '.rxStop ul{list-style:none;margin:0;padding:0}.rxStop li{font-size:14px;padding:3px 0;overflow-wrap:anywhere}.rxStop li span{color:#aab3bd;font-size:13px}.rxStop a{color:inherit}.rxNote{font-size:13px;color:#aab3bd}';
   var anchor = document.querySelector('.cs-prime-panel') || document.querySelector('main section'); if (!anchor) return;
-  var box = document.createElement('section'); box.id = 'csRideX'; box.className = 'cs-copy'; box.innerHTML = '<style>' + CSS + '</style>'; anchor.parentNode.insertBefore(box, anchor.nextSibling);
+  var box = STATIC; if (!box) { box = document.createElement('section'); box.id = 'csRideX'; box.className = 'cs-copy'; box.innerHTML = '<style>' + CSS + '</style>'; anchor.parentNode.insertBefore(box, anchor.nextSibling); } else { var st0 = document.createElement('style'); st0.textContent = CSS.replace(/#csRideX\{[^}]*\}/, ''); document.head.appendChild(st0); }
   var svc = document.createElement('section'); svc.id = 'csRideSvc'; svc.className = 'cs-copy'; svc.innerHTML = '<h2>Rider services along the way</h2><p class="rxNote">Looking up fuel, workshops and parking near the stops…</p>';
   var near = document.getElementById('nearby-rides'); if (near) near.parentNode.insertBefore(svc, near); else box.parentNode.insertBefore(svc, box.nextSibling);
   getRide().then(function (r) {
@@ -31,7 +31,7 @@
     var rev = r.contentIntegrity && r.contentIntegrity.reviewedOn; if (rev) f.push('<li>Roadbook reviewed: <b>' + esc(day(rev)) + '</b></li>');
     if (r.altitudeSource) f.push('<li>Heights: <b>' + (/estimate/.test(r.altitudeSource) ? 'estimated from terrain data' : 'measured') + '</b></li>');
     if (r.score) f.push('<li>Curve Score: <b>' + esc(r.score) + ' / 100</b> <a href="/curve-score.html">how</a></li>');
-    if (f.length) box.innerHTML = '<style>' + CSS + '</style><h2>How we know</h2><ul class="rxProv">' + f.join('') + '</ul>' + (r.provenance ? '<p class="rxNote">' + esc(r.provenance) + '</p>' : '');
+    if (f.length && !STATIC) box.innerHTML = '<style>' + CSS + '</style><h2>How we know</h2><ul class="rxProv">' + f.join('') + '</ul>' + (r.provenance ? '<p class="rxNote">' + esc(r.provenance) + '</p>' : '');
     /* r142: the ride as a schema.org TouristTrip for search engines and AI assistants (they read structured data that a
        page adds): its stops in order with coordinates, distance and riding time, who it is for. Facts from the record only. */
     try { if (!document.getElementById('csTripLd')) { var wps = (r.waypoints || []).filter(function (w) { return isFinite(w.lat) && w.name; }).slice(0, 20);
@@ -43,7 +43,7 @@
     var stops = (r.waypoints || []).filter(function (w) { return isFinite(w.lat) && isFinite(w.lon); }).slice(0, 12); if (!stops.length) { svc.remove(); return; }
     var go = function () { services(stops); };
     if ('IntersectionObserver' in window) { var io = new IntersectionObserver(function (en) { if (en.some(function (x) { return x.isIntersecting; })) { io.disconnect(); go(); } }, { rootMargin: '600px' }); io.observe(svc); } else go();
-  }).catch(function () { box.remove(); svc.remove(); });
+  }).catch(function () { if (!STATIC) box.remove(); svc.remove(); });
   function ask(urls, q) { var u = urls.shift(); if (!u) return Promise.reject(new Error('no answer'));
     return fetch(u, { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: 'data=' + encodeURIComponent(q) }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function (j) { return j.elements || []; }).catch(function () { return ask(urls, q); }); }

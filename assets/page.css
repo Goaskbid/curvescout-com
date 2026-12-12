@@ -236,3 +236,4 @@ pre.cite{border-radius:12px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 
 /* r135 header */.w.topIn{padding-left:18px;padding-right:18px}
+/*csHead r145: until find.js swaps in the one header, every old header looks like it*/header.top:not(.csHead){min-height:64px;box-sizing:border-box}header.cs-top,header.topline,header.tb{min-height:64px;box-sizing:border-box;background:#0b0c0e}header.cs-top .cs-brand,header.top .brand,header.topline .wordmark,header.tb .brand{font:700 17px/1 "Bricolage Condensed","Arial Narrow",Arial,sans-serif!important;letter-spacing:.02em!important;text-transform:uppercase!important;color:#f4f5f7!important;text-decoration:none!important}header.cs-top .cs-brand span,header.top .brand b,header.top .brand span,header.topline .wordmark span{color:#ff3b47!important}

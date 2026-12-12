@@ -27,7 +27,7 @@
   if (Q) Q.addEventListener('input', paint); if (C) C.addEventListener('change', paint);
   try { var h = new URLSearchParams(location.search); if (h.get('q') && Q) Q.value = h.get('q'); if (h.get('cc') && C) C.value = h.get('cc'); } catch (e) {}
   function setLoc(l) { loc = l; rows.forEach(function (tr) { tr._km = hav(l.lat, l.lon, tr._lat, tr._lon); });
-    if (NB) NB.textContent = '📍 Nearest first'; paint(); if (map) { if (you) map.removeLayer(you); you = L.circleMarker([l.lat, l.lon], { radius: 7, color: '#fff', weight: 2, fillColor: '#2d8cff', fillOpacity: 1 }).addTo(map); map.setView([l.lat, l.lon], 6); } }
+    if (NB) NB.textContent = '📍 Nearest first'; paint(); if (map) { if (you) map.removeLayer(you); you = L.circleMarker([l.lat, l.lon], { radius: 7, color: '#fff', weight: 2, fillColor: '#2d8cff', fillOpacity: 1 }).bindTooltip('You').addTo(map); fit(); } }
   if (NB) NB.addEventListener('click', function () {
     if (!navigator.geolocation) { NB.textContent = '📍 Location not available'; return; } NB.textContent = 'Finding you…';
     navigator.geolocation.getCurrentPosition(function (p) { setLoc({ lat: p.coords.latitude, lon: p.coords.longitude }); }, function () { NB.textContent = '📍 Location not shared'; }, { maximumAge: 6e5, timeout: 15000 });
@@ -49,13 +49,30 @@
       layer = L.layerGroup().addTo(map); paint(); if (loc) setLoc(loc);
     }).catch(function () { host.innerHTML = '<p class="k" style="padding:12px">The map could not load - the list below has every pass.</p>'; });
   }
+  /*r145*/ var lastVis = [], mk = new Map();
+  (function () { var st = document.createElement('style'); st.textContent = Object.keys(COL).map(function (k) { return '#pstF .dot.s-' + k + '{background:' + COL[k] + '!important}'; }).join('') +
+    '#pstT tr.pstOn td{background:rgba(255,159,67,.14)}#pstT tr[data-ll]{cursor:pointer}#pstT tr[data-ll] td:first-child a{cursor:pointer}.pstPop b{display:block;font-size:14px}.pstPop span{display:block;color:#555;margin:2px 0}.pstPop a{display:inline-block;margin-top:6px;font-weight:600}.pstPop button{margin-top:6px;margin-left:10px;border:0;background:none;color:#0a66c2;cursor:pointer;padding:0;font:inherit;text-decoration:underline}';
+    document.head.appendChild(st); })();
+  function esc(x) { return String(x || '').replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function fit() { if (!map) return; var pts = lastVis.map(function (tr) { return [tr._lat, tr._lon]; }).filter(function (x) { return isFinite(x[0]) && isFinite(x[1]); });
+    var filtered = !!(f || (C && C.value) || (Q && Q.value && Q.value.trim()));
+    if (!filtered && loc) { var near = lastVis.slice().sort(function (a, b) { return a._km - b._km; }).slice(0, 8).map(function (tr) { return [tr._lat, tr._lon]; }); pts = near.concat([[loc.lat, loc.lon]]); }
+    if (!pts.length) return;
+    try { if (pts.length === 1) map.setView(pts[0], 9); else map.fitBounds(L.latLngBounds(pts).pad(0.15), { maxZoom: 9, padding: [24, 24] }); } catch (e) {} }
+  function mark(tr, open) { rows.forEach(function (r) { r.classList.toggle('pstOn', r === tr); }); var m = mk.get(tr); if (m && open) { map.setView(m.getLatLng(), Math.max(map.getZoom(), 8)); m.openPopup(); } }
   function paintMap(vis) {
-    if (!map || !layer) return; layer.clearLayers(); var pts = [];
-    vis.forEach(function (tr) { var s = tr.getAttribute('data-s'), a = tr.querySelector('a'), tag = tr.querySelector('.tag');
-      L.circleMarker([tr._lat, tr._lon], { radius: 6, weight: 1, color: '#0b0c0e', fillColor: COL[s] || '#9aa7b6', fillOpacity: 0.95 })
-        .bindPopup('<b>' + a.textContent.replace(/</g, '&lt;') + '</b><br>' + tag.textContent + '<br><a href="' + a.getAttribute('href') + '">Height, season and rides →</a>').addTo(layer); pts.push([tr._lat, tr._lon]); });
-    if ((C && C.value || (Q && Q.value)) && pts.length) { try { map.fitBounds(L.latLngBounds(pts).pad(0.2), { maxZoom: 8 }); } catch (e) {} }
+    lastVis = vis; if (!map || !layer) return; layer.clearLayers(); mk.clear();
+    vis.forEach(function (tr) { if (!isFinite(tr._lat) || !isFinite(tr._lon)) return; var s = tr.getAttribute('data-s'), a = tr.querySelector('a'), tag = tr.querySelector('.tag'), k = tr.querySelector('.k'), cells = tr.cells;
+      var html = '<div class="pstPop"><b>' + esc(a.textContent) + '</b><span>' + esc(tag ? tag.textContent : '') + (k ? ' · ' + esc(k.textContent) : '') + '</span>' + (cells[2] ? '<span>' + esc(cells[2].textContent) + '</span>' : '') +
+        '<a href="' + esc(a.getAttribute('href')) + '">Height, season and rides →</a><button type="button" data-row>Show in the list</button></div>';
+      var dot = L.circleMarker([tr._lat, tr._lon], { radius: 7, weight: 1.5, color: '#0b0c0e', fillColor: COL[s] || '#9aa7b6', fillOpacity: 0.95 }).bindPopup(html, { maxWidth: 260, autoPanPaddingTopLeft: L.point(60, 14), autoPanPaddingBottomRight: L.point(14, 30) }).addTo(layer);
+      var hit = L.circleMarker([tr._lat, tr._lon], { radius: 15, stroke: false, fillColor: '#000', fillOpacity: 0.001 }).addTo(layer);
+      hit.on('click', function () { dot.openPopup(); });
+      dot.on('popupopen', function (ev) { mark(tr, false); var b = ev.popup.getElement && ev.popup.getElement().querySelector('[data-row]'); if (b) b.onclick = function () { tr.scrollIntoView({ behavior: 'smooth', block: 'center' }); }; });
+      mk.set(tr, dot); });
+    fit();
   }
+  T.addEventListener('click', function (e) { var tr = e.target.closest('tr[data-ll]'); if (!tr || e.target.closest('a') || !map) return; var h = document.getElementById('pstMap'); if (h) h.scrollIntoView({ behavior: 'smooth', block: 'center' }); mark(tr, true); });
   var host = document.getElementById('pstMap');
   if (host && 'IntersectionObserver' in window) { var io = new IntersectionObserver(function (es) { if (es.some(function (e) { return e.isIntersecting; })) { io.disconnect(); startMap(); } }, { rootMargin: '300px' }); io.observe(host); } else startMap();
   paint();
