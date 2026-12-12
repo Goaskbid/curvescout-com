@@ -1,7 +1,7 @@
 /* TEAM */
 Founder, rides and code: Torsten Sauter
 Location: Meilen, Switzerland
-Contact: torsten.sauter@icloud.com
+Contact: info@curvescout.com
 
 /* THANKS */
 OpenStreetMap contributors (road data, ODbL)

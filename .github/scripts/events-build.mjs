@@ -478,44 +478,132 @@ export async function build(root = '.', { today = null, withPhotos = false, stag
     write(root, 'data/embed/rides.json', JSON.stringify({ updated: today, licence: '© CurveScout. For the CurveScout cards only. https://curvescout.com/legal.html#use', fields: ['id', 'name', 'lat', 'lon', 'km', 'score', 'page'], rides: pick.map(r => [r.i, r.t || r.i, +r.la.toFixed(3), +r.lo.toFixed(3), Math.round(r.km || 0), r.s || 0, r.page ? 1 : 0]) }), changed); }
   write(root, 'data/embed/passes.json', JSON.stringify({ updated: today, licence: '© CurveScout. For the CurveScout cards only. https://curvescout.com/legal.html#use', fields: ['id', 'name', 'lat', 'lon', 'alt', 'season', 'page'], passes: passes.map(p => [slug(p.n), p.n, +(+p.at[0]).toFixed(4), +(+p.at[1]).toFixed(4), p.alt || null, p.season || '', passPage(p)]) }), changed);
   write(root, 'partners/index.html', partnersPage(sh, upcoming, today), changed);
-  if (stage && changed.length) { try { execFileSync('git', ['add', '-A', '--', 'events', 'de/motorradtreffen.html', 'data/events.json', 'data/events', 'assets/events'], { cwd: root }); } catch (e) {} }
+  for (const k of Object.keys(SEGS)) write(root, 'partners/' + k + '/index.html', partnerSegPage(sh, k, today), changed);
+  if (stage && changed.length) { try { execFileSync('git', ['add', '-A', '--', 'events', 'partners', 'de/motorradtreffen.html', 'data/events.json', 'data/events', 'assets/events'], { cwd: root }); } catch (e) {} }
   return { today, events: all.length, upcoming: upcoming.length, exact: nExact, pages: ids.size, countries: Object.keys(cpage).length, dach: dach.length, changed: changed.length, photos: photoRun };
 }
+/* r140: the partner kit as a product - one maker page, four pages for the people who use it, and install steps for the
+   website builders they actually have. The cards arrive filled (photo, Curve Score, today's weather, pass state). */
+const PCSS = '<style>.pLab{display:block;font-weight:600;margin:6px 0}.pFind{display:flex;gap:8px;flex-wrap:wrap}.pFind input{flex:1 1 240px;font:inherit;font-size:16px;min-height:44px;padding:0 12px;border-radius:10px;border:1px solid rgba(255,255,255,.25);background:#14171c;color:inherit}' +
+  '.pFind button{font:inherit;font-weight:600;min-height:44px;padding:0 18px;border-radius:10px;border:0;background:#e11b2b;color:#fff;cursor:pointer}.pHits{list-style:none;margin:8px 0;padding:0;border:1px solid rgba(255,255,255,.15);border-radius:10px;overflow:hidden}' +
+  '.pHits button{display:block;width:100%;text-align:left;font:inherit;padding:10px 12px;min-height:44px;background:transparent;color:inherit;border:0;border-bottom:1px solid rgba(255,255,255,.08);cursor:pointer}.pHits button:hover,.pHits button:focus{background:rgba(255,255,255,.06)}.pHits small{display:block;color:#a9adb3}' +
+  '.pSteps{font-size:16px;line-height:1.55;padding-left:22px}.pSteps li{margin:4px 0}.evBtns a.pBig{min-height:56px;font-size:18px;padding:0 24px}.pMap{position:relative;z-index:0;isolation:isolate;height:320px;border-radius:12px;overflow:hidden;margin:8px 0 14px;background:#12151a}' +
+  '.pOpt{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:8px 0 14px}.pOpt label{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:600}.pOpt select,.pOpt input{font:inherit;font-size:16px;min-height:44px;padding:0 10px;border-radius:10px;border:1px solid rgba(255,255,255,.25);background:#14171c;color:inherit;width:100%;box-sizing:border-box}.pOpt input[type=color]{padding:4px}' +
+  '#pPrev,.pDemo{padding:18px;border-radius:14px;background:#eef0f3;max-width:600px;overflow:hidden}#pPrev.pvDark{background:#0b0d10}.pDemo.d{background:#0b0d10}.pDemoCap{font-size:13px;color:#a9adb3;margin:6px 0 18px}' +
+  '.pSeg{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:10px 0 20px}.pSeg a{display:block;padding:16px;border-radius:14px;border:1px solid rgba(255,255,255,.14);text-decoration:none;color:inherit;background:rgba(255,255,255,.03)}.pSeg a:hover{border-color:#e11b2b}.pSeg b{display:block;font-size:17px;margin-bottom:4px}.pSeg span{color:#a9adb3;font-size:14px;line-height:1.45}' +
+  '.pHow details{border:1px solid rgba(255,255,255,.14);border-radius:12px;margin:8px 0;padding:0 14px}.pHow summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}.pHow ol{margin:0 0 12px;padding-left:20px;line-height:1.55}' +
+  '.pFaq dt{font-weight:700;margin-top:14px}.pFaq dd{margin:4px 0 0;line-height:1.6;color:#d4d7db}@media(max-width:600px){#pPrev,.pDemo{padding:8px}}</style>';
+const SEGS = {
+  hotels: { name: 'Hotels, guesthouses and campsites', short: 'Hotels & stays', card: 'around', lat: 46.6363, lon: 8.5939, where: 'Andermatt',
+    title: 'Motorcycle rides for your hotel website - free card for biker-friendly stays | CurveScout',
+    desc: 'A free card for biker-friendly hotels, guesthouses and campsites: the best rides from your door, passes open today and the weather - on your own website, updated daily.',
+    h1: 'The best rides from your door, on your hotel website',
+    lede: 'Riders choose where to sleep by the roads around it. Show them those roads - the best-scored rides that start near you, which passes are open today, the riding weather right now, and the rallies within a day\'s ride. Free, no account, no cookies.',
+    why: ['<b>Answer the first question guests ask.</b> "Which pass tomorrow?" is the conversation at every biker breakfast table. The card answers it before they book, and again at the reception screen.',
+      '<b>Stay current without lifting a finger.</b> Pass states follow the season and the road reports we publish every few hours. Past events drop off by themselves. You never edit anything.',
+      '<b>Look like part of your site.</b> Light or dark, your own accent colour, three sizes. The card sits in its own frame and never changes your fonts or layout.',
+      '<b>Send guests to a proper roadbook.</b> Every ride opens with its map, height profile, stops and GPX download - free for your guests, no app to install.'],
+    place: '<p>Most hotels put the card on the page riders read before booking - usually "Motorcyclists welcome", "Activities" or "Location". It also works full-screen on a reception display: open your own page on the screen and leave it there.</p><p>Writing your biker page anyway? Tell riders what you actually offer - a lockable garage, a drying room for wet kit, an early breakfast, a pressure washer - and let the card handle the roads.</p>',
+    faq: [['We are not in the mountains. Does it still work?', 'Yes. The card looks up to 80 km around you; flat-country rides along rivers, coasts and lakes are in CurveScout too. If nothing scores near you, it says so plainly instead of showing filler.'],
+      ['Can I show one particular ride?', 'Yes - choose "One ride" in the maker. It picks the best-scored ride near you, and you can swap the ride id in the code for any ride on CurveScout.'],
+      ['Our booking site is on a booking platform, not our own site.', 'Then use the plain link at the bottom of the maker in your property description, or put the card on your own small website or blog.']] },
+  tourism: { name: 'Tourism boards, regions and pass roads', short: 'Tourism & regions', card: 'rides-near', lat: 46.4973, lon: 11.8736, where: 'Arabba, Dolomites',
+    title: 'Motorcycle touring content for tourism websites - free ride and pass cards | CurveScout',
+    desc: 'Free cards for tourism boards and regions: the best motorcycle rides, mountain pass status and biker events in your area - on your website, kept up to date automatically.',
+    h1: 'Motorcycle touring on your tourism website - kept current for you',
+    lede: 'Riders plan a region by its roads, its passes and its weekend events. Put all three on your motorcycling page without writing or maintaining a word of it: the best-scored rides in your area, the passes and their state today, and the events within reach.',
+    why: ['<b>Season-aware without editors.</b> When a pass closes for winter or opens in spring, the card shows it. Your page is never the one still advertising a closed road.',
+      '<b>Real routes, measured.</b> Every ride is routed on OpenStreetMap roads with distance, riding time and height measured - not a copywriter\'s guess.',
+      '<b>Fits several pages.</b> One card per valley, pass or town: set the place in the maker and paste. Each card only shows what is near its own place.',
+      '<b>Your colours.</b> Pick your accent colour so the card reads as part of your page.'],
+    place: '<p>A good pattern for a region: one "around" card on the motorcycling landing page, one "passes nearby" card on the mountain-roads page, and one "events near" card on the events calendar. Town pages can each carry a "best rides" card set to that town.</p><p>Running a pass road association or a toll road? Use the single-pass card: name, height, today\'s state, the weather at the top, and the rides that cross it.</p>',
+    faq: [['Can we correct a route or an event in our area?', 'Yes, and we welcome it - send it through the corrections page. Local knowledge beats any map.'],
+      ['Is the content licensed for our use?', 'Yes, free on your own website with the link back the code already contains. Copying the data out of the cards is not allowed - see the terms of use.'],
+      ['Do you offer the cards in German, French or Italian?', 'The cards are in English today. Ride names and places appear as they are known locally.']] },
+  'motorcycle-events': { name: 'Event organisers and clubs', short: 'Events & clubs', card: 'event', ev: 'european-bike-week', lat: 46.576, lon: 13.917, where: 'Faak am See',
+    title: 'Free card for motorcycle event organisers and clubs - your event, the rides around it | CurveScout',
+    desc: 'Free cards for rally, festival and race organisers and motorcycle clubs: your next dates, the best rides on the way and the biker events nearby - on your website.',
+    h1: 'Your event and the roads to it - on your own website',
+    lede: 'Most of your visitors arrive on two wheels, and many make a tour of it. Give them your next dates in a clean card, plus the best rides within reach of your venue - so the ride there becomes part of the weekend.',
+    why: ['<b>Your dates, everywhere.</b> Your event appears on CurveScout\'s calendar, in the calendar feed riders subscribe to, and on your own site with the same card.',
+      '<b>The weekend around it.</b> A "best rides near" card set to your venue shows the routes your visitors can do on the Saturday morning or on the way home.',
+      '<b>Clubs:</b> put the "events near" card on your club page and your members always see what is on within 200 km - no one has to update a list.',
+      '<b>Corrections are quick.</b> New date, moved venue, cancelled year: tell us once and every card follows.'],
+    place: '<p>Put the event card on your home page or tickets page, and a "best rides near" card on the travel or camping page. Clubs usually place "events near" on the member area or the news page.</p><p>Your event is not listed yet? Send it through the corrections page with the organiser\'s link - we add events with published dates and a real organiser.</p>',
+    faq: [['Our dates are not fixed yet.', 'The card then shows the usual month and says the date is to be confirmed. As soon as you publish the dates, tell us and they appear everywhere.'],
+      ['Can you list our event if we are small?', 'Yes. Rallies of every size are on CurveScout - what matters is that it is a real, public event with an organiser.'],
+      ['Do you sell tickets?', 'No. The card links to your own page for tickets and details.']] },
+  dealers: { name: 'Dealers, rental shops and tour operators', short: 'Dealers & rentals', card: 'ride', lat: 47.2669, lon: 8.6447, where: 'Meilen, Lake Zurich',
+    title: 'Ride of the day for motorcycle dealers, rentals and tour operators - free card | CurveScout',
+    desc: 'A free card for motorcycle dealers, rental shops and tour operators: a ride of the day from your shop with photo, Curve Score and today\'s weather, or the best rides around you.',
+    h1: 'A ride of the day from your shop door',
+    lede: 'Give riders a reason to come back to your website - and to pick up the bike. The ride card shows one great route near you with a photograph, its Curve Score, distance and riding time, and the weather at the start right now.',
+    why: ['<b>Rental shops:</b> customers ask where to go. Put the "best rides near" card on the booking page and the answer is there before they arrive.',
+      '<b>Dealers:</b> a ride of the day on your home page gives returning visitors something new, and test-ride weekends a route to suggest.',
+      '<b>Tour operators:</b> use the single-ride card to show a day of your tour, with the real distance and height measured on the road.',
+      '<b>No upkeep.</b> Weather, photographs and pass states refresh by themselves.'],
+    place: '<p>Home page or "Rentals" page for the ride card; the "best rides near" list works well on a "Routes from our shop" page. If you print route sheets for customers, the roadbook behind each card prints cleanly too.</p>',
+    faq: [['Can I advertise my bikes in the card?', 'No - the card stays neutral, which is why riders trust it. Your own page around it is yours.'],
+      ['Can I link to a ride from my newsletter?', 'Yes. Every ride has its own page; copy its address from the card\'s button.'],
+      ['Is there a fee or a catch?', 'No fee, no account, no tracking. The card carries a small "Rides by CurveScout" link - that is the whole deal.']] }
+};
+function pInstall() {
+  const s = (h, b) => '<details><summary>' + h + '</summary><ol>' + b.map(x => '<li>' + x + '</li>').join('') + '</ol></details>';
+  return '<h2 id="install">Put it on your website</h2><div class="pHow">' +
+    s('WordPress', ['Edit the page and click <b>+</b> to add a block.', 'Choose <b>Custom HTML</b> and paste the code.', 'Click <b>Update</b>. In the classic editor, switch to the <b>Text</b> tab and paste there.']) +
+    s('Wix', ['In the editor choose <b>Add Elements → Embed Code → Embed HTML</b>.', 'Click <b>Enter Code</b>, keep "Code" selected and paste.', 'Click <b>Update</b> and drag the box to about 600 × 640 px (the card fits inside; a list with photos needs about 760 px of height).']) +
+    s('Squarespace', ['Edit the page, click <b>Add block</b> and choose <b>Code</b>.', 'Paste the code and leave "Display source" off.', 'Save. On plans without custom code, use the iframe code below in an <b>Embed</b> block instead.']) +
+    s('Jimdo, Webflow, Shopify and others', ['Jimdo: <b>Add element → Widget/HTML</b>. Webflow: drag in an <b>Embed</b> element. Shopify: a <b>Custom liquid</b> or <b>Custom HTML</b> section.', 'Paste the code and publish.']) +
+    s('Plain HTML, or a builder that blocks scripts', ['Paste the code where the card should appear - it works anywhere.', 'If your builder refuses scripts, use the iframe code from the maker: it shows the same card inside a frame.']) +
+    '</div>';
+}
+function pDemo(seg, dark) { const g = SEGS[seg];
+  const a = g.card === 'event' ? ' data-event="' + g.ev + '"' : g.card === 'ride' ? '' : ' data-lat="' + g.lat + '" data-lon="' + g.lon + '"';
+  return '<div class="pDemo' + (dark ? ' d' : '') + '"><div class="curvescout-embed" data-type="' + g.card + '"' + a + (dark ? ' data-theme="dark"' : '') + '><a href="' + B + '/">Rides by CurveScout</a></div></div>'; }
 function partnersPage(sh, upcoming, today) {
   const ex = upcoming.find(e => e.id === 'european-bike-week') || upcoming[0];
-  const code = (t, a) => '<div class="curvescout-embed" data-type="' + t + '"' + a + '><a href="' + B + '/">CurveScout - motorcycle rides, passes and events</a></div>\n<script src="' + B + '/embed/cs.js" async></script>';
-  const body = '<nav class="crumb"><a href="/">CurveScout</a> › For partners</nav><h1>Free CurveScout cards for hotels, touring clubs, organisers and rental shops</h1>' +
-    '<p class="lede">Show your guests and members the best motorcycle rides from your door, the next biker events around you and the mountain passes nearby - on your own website, kept up to date by us. Free, no account, no cookies, no tracking.</p>' +
-    '<ol class="pSteps"><li><b>Find your place</b> - type your address, hotel or town, or tap it on the map.</li><li><b>Click “Copy the code”</b> - one click.</li><li><b>Paste it</b> into your website editor (WordPress: “Custom HTML”, Wix: “Embed code”, Squarespace: “Code”, Jimdo: “Widget/HTML”). Done - it keeps itself up to date.</li></ol>' +
-    '<h2>Make your card</h2><div class="evTools"><select id="pT" aria-label="Card"><option value="rides-near">Best rides near a place</option><option value="events-near">Biker events near a place</option><option value="passes-near">Mountain passes near a place</option><option value="event">One event</option></select>' +
+  const opt = (v, l) => '<option value="' + v + '">' + l + '</option>';
+  const body = '<nav class="crumb"><a href="/">CurveScout</a> › For partners</nav><h1>Free CurveScout cards for hotels, regions, organisers and shops</h1>' +
+    '<p class="lede">A small card on your own website that shows riders what they came for: the best rides from your door with a photograph and their Curve Score, the riding weather right now, which mountain passes are open today and the next biker events nearby. We keep it up to date. Free, no account, no cookies, no tracking.</p>' +
+    '<div class="pSeg">' + Object.entries(SEGS).map(([k, g]) => '<a href="/partners/' + k + '/"><b>' + g.name + '</b><span>' + esc(g.lede.split('. ')[0]) + '.</span></a>').join('') + '</div>' +
+    '<h2>What a card looks like</h2>' + pDemo('dealers') + '<p class="pDemoCap">The ride card, as it appears on a light page: today\'s ride near Meilen with its photograph, Curve Score and the weather at the start.</p>' +
+    '<ol class="pSteps"><li><b>Choose a card and your place</b> - type your address or tap the map.</li><li><b>Pick size and colours</b> to match your page.</li><li><b>Copy the code and paste it</b> into your website editor - steps for each builder are below.</li></ol>' +
+    '<h2>Make your card</h2><div class="pOpt"><label>Card<select id="pT">' + opt('around', 'Rides, passes and events around you') + opt('ride', 'One ride - the best near you') + opt('rides-near', 'Best rides near a place') + opt('pass', 'One mountain pass - nearest to you') + opt('passes-near', 'Mountain passes near a place') + opt('events-near', 'Biker events near a place') + opt('event', 'One event') + '</select></label>' +
+    '<label>Size<select id="pSz">' + opt('standard', 'Standard') + opt('compact', 'Compact - for a sidebar') + opt('expanded', 'Large - with the stops') + '</select></label>' +
+    '<label>Your page<select id="pTh"><option value="">Light background</option><option value="dark">Dark background</option><option value="auto">Follow the visitor\'s setting</option></select></label>' +
+    '<label>Accent colour<input type="color" id="pAc" value="#e11b2b"></label></div>' +
     '<input type="hidden" id="pLat" value="46.576"><input type="hidden" id="pLon" value="13.917">' +
-    '<select id="pE" aria-label="Event">' + upcoming.slice().sort((a, b) => a.name.localeCompare(b.name)).map(e => '<option value="' + e.id + '"' + (e === ex ? ' selected' : '') + '>' + esc(e.name) + '</option>').join('') + '</select>' +
-    '<select id="pTh" aria-label="Colours"><option value="">Light page</option><option value="dark">Dark page</option></select></div>' +
+    '<select id="pE" aria-label="Event" hidden>' + upcoming.slice().sort((a, b) => a.name.localeCompare(b.name)).map(e => '<option value="' + e.id + '"' + (e === ex ? ' selected' : '') + '>' + esc(e.name) + '</option>').join('') + '</select>' +
     '<div id="pWhere"><label class="pLab" for="pAddr">Where are you? Type your address, hotel, club or town</label><div class="pFind"><input id="pAddr" type="search" autocomplete="off" placeholder="e.g. Hotel Sonnegg, Faak am See" aria-describedby="pSel"><button type="button" id="pGo">Find</button></div>' +
     '<ul id="pHits" class="pHits" hidden></ul><p class="fine" id="pSel" aria-live="polite">Selected: Faak am See, Austria (example). Or tap the map to set your place - drag the pin to fine-tune.</p><div id="pMap" class="pMap"></div></div>' +
-    '<textarea class="evCode" id="pCode" readonly aria-label="Code to paste">' + esc(code('rides-near', ' data-lat="46.576" data-lon="13.917"')) + '</textarea>' +
+    '<textarea class="evCode" id="pCode" readonly aria-label="Code to paste"></textarea>' +
     '<div class="evBtns"><a class="p pBig" href="#" id="pCopy">📋 Copy the code for my website</a></div><h2>Preview</h2><div id="pPrev"></div>' +
-    '<h2>What the cards show</h2><ul class="evList"><li><b>Best rides near a place</b><span>The highest-scoring CurveScout rides that start within 60 km, with distance and Curve Score. Each opens the full roadbook.</span></li>' +
-    '<li><b>Biker events near a place</b><span>Rallies, festivals, races and shows within 200 km, next first, with confirmed dates or the usual month. Past editions drop off by themselves.</span></li>' +
-    '<li><b>Mountain passes nearby</b><span>Height, usual season and a link to the live closure status we publish where road authorities report it.</span></li>' +
-    '<li><b>One event</b><span>For organisers: your event, its next dates and the rides around it.</span></li></ul>' +
-    '<h2>Just a link</h2><p>No script at all? A plain link works for everyone:</p><textarea class="evCode" readonly aria-label="Link code">' + esc('<a href="' + B + '/events/">Motorcycle events, rides and passes on CurveScout</a>') + '</textarea>' +
+    '<p class="fine">Builder that refuses scripts? Use this iframe instead (same card): <code id="pIf"></code></p>' + pInstall() +
+    '<h2>What each card shows</h2><ul class="evList"><li><b>Around you</b><span>Three tabs - best rides, passes today and events - with the weather where you are. The all-round card for hotels and regions.</span></li>' +
+    '<li><b>One ride</b><span>A large photograph, the Curve Score, distance, riding time, highest point and the weather at the start right now. Without a ride chosen it shows a ride of the day from the best-scored rides.</span></li>' +
+    '<li><b>Best rides near a place</b><span>The highest-scoring rides that start within 80 km, with photographs, distance and Curve Score.</span></li>' +
+    '<li><b>One pass / passes nearby</b><span>Height, today\'s state (open, winter-closed, check before you go), and the weather at the top.</span></li>' +
+    '<li><b>Events</b><span>Rallies, festivals, races and shows within 200 km, next first, with "in 12 days" or "on now" when the dates are confirmed.</span></li></ul>' +
+    '<h2>Just a link</h2><p>No code at all? A plain link works for everyone:</p><textarea class="evCode" readonly aria-label="Link code">' + esc('<a href="' + B + '/events/">Motorcycle events, rides and passes on CurveScout</a>') + '</textarea>' +
     '<h2>Open feeds</h2><ul class="evList"><li><b><a href="/events/curvescout-events.ics">Calendar feed (.ics)</a></b><span>Every confirmed event date for the next twelve months. Subscribe in Google Calendar, Apple Calendar or Outlook.</span></li>' +
     '<li><b><a href="/data/events/upcoming.json">Upcoming events (JSON)</a></b><span>Next edition of each event, rebuilt several times a day.</span></li>' +
-    '<li><b><a href="/datasets.html">All CurveScout datasets</a></b><span>Rides and roads, with their licences.</span></li></ul>' +
-    '<p class="fine">© 2026 CurveScout. The cards and their content stay ours: use is free on your own website with the link back that the code already contains; copying the data out of the cards or the feeds is not allowed (<a href="/legal.html#use">terms of use</a>). Road data © OpenStreetMap contributors (ODbL). Questions or a correction for your event: <a href="/corrections.html">write to us</a>. Journalists: <a href="/press.html">press and citation</a>.</p>' +
-    '<style>.pLab{display:block;font-weight:600;margin:6px 0}.pFind{display:flex;gap:8px;flex-wrap:wrap}.pFind input{flex:1 1 240px;font:inherit;font-size:16px;min-height:44px;padding:0 12px;border-radius:10px;border:1px solid rgba(255,255,255,.25);background:#14171c;color:inherit}' +
-    '.pFind button{font:inherit;font-weight:600;min-height:44px;padding:0 18px;border-radius:10px;border:0;background:#e11b2b;color:#fff;cursor:pointer}.pHits{list-style:none;margin:8px 0;padding:0;border:1px solid rgba(255,255,255,.15);border-radius:10px;overflow:hidden}' +
-    '.pHits button{display:block;width:100%;text-align:left;font:inherit;padding:10px 12px;min-height:44px;background:transparent;color:inherit;border:0;border-bottom:1px solid rgba(255,255,255,.08);cursor:pointer}.pHits button:hover,.pHits button:focus{background:rgba(255,255,255,.06)}.pHits small{display:block;color:#a9adb3}' +
-    '.pSteps{font-size:16px;line-height:1.55;padding-left:22px}.pSteps li{margin:4px 0}.evBtns a.pBig{min-height:56px;font-size:18px;padding:0 24px}.pMap{position:relative;z-index:0;isolation:isolate;height:320px;border-radius:12px;overflow:hidden;margin:8px 0 14px;background:#12151a}</style>' +
-    '<script src="/embed/cs.js"></script><script src="/partners/partners.js" defer></script><script>(function(){var t=document.getElementById("pT"),la=document.getElementById("pLat"),lo=document.getElementById("pLon"),ev=document.getElementById("pE"),th=document.getElementById("pTh"),out=document.getElementById("pCode"),pv=document.getElementById("pPrev");' +
-    'function code(){var x=t.value,a=x==="event"?\' data-event="\'+ev.value+\'"\':\' data-lat="\'+(+la.value||0)+\'" data-lon="\'+(+lo.value||0)+\'"\';if(th.value)a+=\' data-theme="dark"\';' +
-    'return \'<div class="curvescout-embed" data-type="\'+x+\'"\'+a+\'><a href="' + B + '/">CurveScout - motorcycle rides, passes and events</a></div>\\n<script src="' + B + '/embed/cs.js" async></\'+\'script>\'}' +
-    'function upd(){var c=code();out.value=c;ev.hidden=t.value!=="event";document.getElementById("pWhere").hidden=t.value==="event";pv.innerHTML=c.split("\\n")[0];if(window.CurveScoutCards)CurveScoutCards.refresh()}' +
-    'window.csPartnerUpd=upd;[t,la,lo,ev,th].forEach(function(e){e.addEventListener("change",upd);e.addEventListener("input",upd)});document.getElementById("pCopy").addEventListener("click",function(e){e.preventDefault();out.select();try{navigator.clipboard.writeText(out.value)}catch(x){document.execCommand("copy")}this.textContent="✓ Copied - now paste it into your website"});upd()})();</script>';
+    '<li><b><a href="/datasets.html">All CurveScout datasets</a></b><span>Rides and roads, with their licences.</span></li></ul>' + pFine() + PCSS +
+    '<script src="/embed/cs.js"></script><script src="/partners/partners.js" defer></script><script src="/partners/maker.js" defer></script>';
   return page(sh, { url: B + '/partners/', title: 'Free motorcycle ride, pass and event cards for your website | CurveScout',
-    desc: 'Free cards for hotels, touring clubs, event organisers and rental shops: the best motorcycle rides from your door, biker events and mountain passes nearby - updated automatically.', body,
+    desc: 'Free cards for hotels, tourism regions, event organisers and shops: the best motorcycle rides from your door with photos and Curve Score, today\'s weather, pass status and biker events - updated automatically.', body,
     img: B + '/assets/og/page/events-index-html.png', ld: { '@context': 'https://schema.org', '@type': 'WebPage', url: B + '/partners/', name: 'CurveScout cards for partners', dateModified: today } });
+}
+function pFine() { return '<p class="fine">© 2026 CurveScout. Pictures in the cards come from Wikimedia Commons and carry their author and licence; weather data from MET Norway (CC BY 4.0); road data © OpenStreetMap contributors (ODbL). The cards and their content stay ours: use is free on your own website with the link back the code already contains; copying the data out of the cards or the feeds is not allowed (<a href="/legal.html#use">terms of use</a>). CurveScout has no paid placements - if that ever changes, paid links will be marked and carry rel="sponsored". Questions or a correction: <a href="/corrections.html">write to us</a>.</p>'; }
+function partnerSegPage(sh, seg, today) { const g = SEGS[seg], url = B + '/partners/' + seg + '/';
+  const body = '<nav class="crumb"><a href="/">CurveScout</a> › <a href="/partners/">For partners</a> › ' + g.short + '</nav><h1>' + g.h1 + '</h1><p class="lede">' + g.lede + '</p>' +
+    '<h2>Live example - ' + esc(g.where) + '</h2>' + pDemo(seg) + '<p class="pDemoCap">This is the real card, live, exactly as it would sit on a light page.</p>' +
+    '<div class="evBtns"><a class="p pBig" href="/partners/?card=' + g.card + '#pT">Make the card for my place</a></div>' +
+    '<h2>Why it helps</h2><ul class="evList">' + g.why.map(w => '<li><span>' + w + '</span></li>').join('') + '</ul>' +
+    '<h2>Where to put it</h2>' + g.place + '<h2>On a dark page</h2>' + pDemo(seg, true) + pInstall() +
+    '<h2>Questions</h2><dl class="pFaq">' + [...g.faq, ['Does it slow my page down?', 'No. The script is small, loads after your page and draws the card in its own frame. Photos load last and only for the card that is on screen.'], ['Cookies and privacy?', 'The card sets no cookies and tracks no one. Visitors\' browsers fetch the card from curvescout.com, the photo from Wikimedia and the weather from MET Norway - mention these three in your privacy notice under embedded content.']].map(([q, a]) => '<dt>' + q + '</dt><dd>' + a + '</dd>').join('') + '</dl>' +
+    '<h2>Other partners</h2><div class="pSeg">' + Object.entries(SEGS).filter(([k]) => k !== seg).map(([k, x]) => '<a href="/partners/' + k + '/"><b>' + x.name + '</b><span>' + esc(x.desc.split(': ')[0]) + '.</span></a>').join('') + '</div>' + pFine() + PCSS + '<script src="/embed/cs.js"></script>';
+  return page(sh, { url, title: g.title, desc: g.desc, body, img: B + '/assets/og/page/events-index-html.png',
+    ld: { '@context': 'https://schema.org', '@type': 'WebPage', url, name: g.h1, dateModified: today, isPartOf: B + '/partners/' } });
 }
 function icsOf(list) {
   const f = d => iso(d).replace(/-/g, ''), now = new Date().toISOString().replace(/[-:]/g, '').slice(0, 15) + 'Z';

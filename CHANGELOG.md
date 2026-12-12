@@ -1,5 +1,24 @@
 # CurveScout changelog (repository record)
 
+## r140 - 12 December 2026
+- Public contact address is now info@curvescout.com everywhere: Impressum, privacy and rights pages, the app's legal
+  page, the organisation data search engines read, humans.txt and security.txt. Nothing else changed there; the
+  advertising set-up (ads.txt, publisher id) is untouched.
+- Partner cards arrive filled: a photograph of the ride or pass (Wikimedia Commons, credited, chosen by the same filter
+  as the app), the Curve Score, today's riding weather at the start or the top (MET Norway), and the pass state. A ride
+  of the day when no ride is chosen; a new "around you" card with rides, passes and events in tabs; three sizes, light,
+  dark or automatic, your own accent colour; an iframe version for builders that block scripts. Four new pages for
+  hotels, tourism regions, event organisers and dealers, each with a live example and install steps for WordPress, Wix,
+  Squarespace, Jimdo, Webflow and Shopify.
+- CurveScout Ride: a turn instruction that interrupted a story could be swallowed by Safari and some Android phones (they
+  drop speech that starts right after a cancel). It now waits a quarter second, and if the phone still does not start
+  speaking, says it again. Downloaded Premium and Enhanced voices are now recognised and preferred; novelty voices never speak.
+- Contacts as destinations on iPhone: paste an address copied in Contacts, or pick a contact card as before. Android
+  keeps the direct contact picker.
+- Read-aloud on ride pages uses the best voice on the device instead of the default one.
+- Saved data sticks: a copy in IndexedDB (no 5 MB limit, survives a full localStorage), and the browser is asked to keep
+  it permanently when you first save something of your own. Erase everything still erases everything.
+
 ## r139 - 8 December 2026
 - Phones: the ride page blinked. Two parts of the page both wanted the place right under the ride's title - the map and
   the tab bar - and moved past each other twice a second; every move re-attached the map. The map now takes its place
