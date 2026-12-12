@@ -1,5 +1,10 @@
 # CurveScout changelog (repository record)
 
+## r146 - 2026-12-12 - voices like Stoffknacker's; rules for Poland, Portugal, Norway
+
+- Navigator and read-aloud use the best voice the device has (Premium, Enhanced, Siri or neural first - also when the phone calls them "Erweitert" or "amélioré"), with a calm, natural delivery and no pitch shift; read-aloud guides speak with a voice of their own gender. The studio voice stays one tap away and starts by itself only on reported Wi-Fi.
+- Rules register: 17 countries, 35 rules (Poland, Portugal, Norway added). App version r146.
+
 ## r145 - 2026-12-12 - one header, navigator zoom and voices, pass map, fewer and stronger ride pages (CS-06)
 
 - One header on every page: the app's mark and wordmark, the same links (Roadbooks, Best roads, Countries, Biker events, Pass status, All passes, Calendars, Rules), search behind one button, the red "Plan a ride" pill; on phones a menu. It replaces eight different page headers and the second row of tiles.
