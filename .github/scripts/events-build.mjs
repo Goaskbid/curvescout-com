@@ -492,7 +492,7 @@ const PCSS = '<style>.pLab{display:block;font-weight:600;margin:6px 0}.pFind{dis
   '#pPrev,.pDemo{padding:18px;border-radius:14px;background:#eef0f3;max-width:600px;overflow:hidden}#pPrev.pvDark{background:#0b0d10}.pDemo.d{background:#0b0d10}.pDemoCap{font-size:13px;color:#a9adb3;margin:6px 0 18px}' +
   '.pSeg{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:10px 0 20px}.pSeg a{display:block;padding:16px;border-radius:14px;border:1px solid rgba(255,255,255,.14);text-decoration:none;color:inherit;background:rgba(255,255,255,.03)}.pSeg a:hover{border-color:#e11b2b}.pSeg b{display:block;font-size:17px;margin-bottom:4px}.pSeg span{color:#a9adb3;font-size:14px;line-height:1.45}' +
   '.pHow details{border:1px solid rgba(255,255,255,.14);border-radius:12px;margin:8px 0;padding:0 14px}.pHow summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}.pHow ol{margin:0 0 12px;padding-left:20px;line-height:1.55}' +
-  '.pFaq dt{font-weight:700;margin-top:14px}.pFaq dd{margin:4px 0 0;line-height:1.6;color:#d4d7db}@media(max-width:600px){#pPrev,.pDemo{padding:8px}}</style>';
+  '.pFaq dt{font-weight:700;margin-top:14px}.pFaq dd{margin:4px 0 0;line-height:1.6;color:#d4d7db}.pFrame{min-height:560px}@media(max-width:600px){#pPrev,.pDemo{padding:8px}}</style>';
 const SEGS = {
   hotels: { name: 'Hotels, guesthouses and campsites', short: 'Hotels & stays', card: 'around', lat: 46.6363, lon: 8.5939, where: 'Andermatt',
     title: 'Motorcycle rides for your hotel website - free card for biker-friendly stays | CurveScout',
@@ -557,16 +557,18 @@ function pInstall() {
     s('Plain HTML, or a builder that blocks scripts', ['Paste the code where the card should appear - it works anywhere.', 'If your builder refuses scripts, use the iframe code from the maker: it shows the same card inside a frame.']) +
     '</div>';
 }
+/* r140: the card shown inside a partner's web page (embed/frame.js draws the page around the live card) */
 function pDemo(seg, dark) { const g = SEGS[seg];
   const a = g.card === 'event' ? ' data-event="' + g.ev + '"' : g.card === 'ride' ? '' : ' data-lat="' + g.lat + '" data-lon="' + g.lon + '"';
-  return '<div class="pDemo' + (dark ? ' d' : '') + '"><div class="curvescout-embed" data-type="' + g.card + '"' + a + (dark ? ' data-theme="dark"' : '') + '><a href="' + B + '/">Rides by CurveScout</a></div></div>'; }
+  const card = '<div class="curvescout-embed" data-type="' + g.card + '"' + a + (dark ? ' data-theme="dark"' : '') + '><a href="' + B + '/">Rides by CurveScout</a></div>';
+  return '<div class="csFrameMount pFrame" data-type="' + g.card + '"' + (dark ? ' data-dark' : '') + ' data-card="' + esc(card) + '"></div>'; }
 function partnersPage(sh, upcoming, today) {
   const ex = upcoming.find(e => e.id === 'european-bike-week') || upcoming[0];
   const opt = (v, l) => '<option value="' + v + '">' + l + '</option>';
   const body = '<nav class="crumb"><a href="/">CurveScout</a> › For partners</nav><h1>Free CurveScout cards for hotels, regions, organisers and shops</h1>' +
     '<p class="lede">A small card on your own website that shows riders what they came for: the best rides from your door with a photograph and their Curve Score, the riding weather right now, which mountain passes are open today and the next biker events nearby. We keep it up to date. Free, no account, no cookies, no tracking.</p>' +
     '<div class="pSeg">' + Object.entries(SEGS).map(([k, g]) => '<a href="/partners/' + k + '/"><b>' + g.name + '</b><span>' + esc(g.lede.split('. ')[0]) + '.</span></a>').join('') + '</div>' +
-    '<h2>What a card looks like</h2>' + pDemo('dealers') + '<p class="pDemoCap">The ride card, as it appears on a light page: today\'s ride near Meilen with its photograph, Curve Score and the weather at the start.</p>' +
+    '<h2>What a card looks like</h2>' + pDemo('dealers') + '<p class="pDemoCap">The ride card on a sample hotel page: today\'s ride with its photograph, Curve Score and the weather at the start - live, click it.</p>' +
     '<ol class="pSteps"><li><b>Choose a card and your place</b> - type your address or tap the map.</li><li><b>Pick size and colours</b> to match your page.</li><li><b>Copy the code and paste it</b> into your website editor - steps for each builder are below.</li></ol>' +
     '<h2>Make your card</h2><div class="pOpt"><label>Card<select id="pT">' + opt('around', 'Rides, passes and events around you') + opt('ride', 'One ride - the best near you') + opt('rides-near', 'Best rides near a place') + opt('pass', 'One mountain pass - nearest to you') + opt('passes-near', 'Mountain passes near a place') + opt('events-near', 'Biker events near a place') + opt('event', 'One event') + '</select></label>' +
     '<label>Size<select id="pSz">' + opt('standard', 'Standard') + opt('compact', 'Compact - for a sidebar') + opt('expanded', 'Large - with the stops') + '</select></label>' +
@@ -588,7 +590,7 @@ function partnersPage(sh, upcoming, today) {
     '<h2>Open feeds</h2><ul class="evList"><li><b><a href="/events/curvescout-events.ics">Calendar feed (.ics)</a></b><span>Every confirmed event date for the next twelve months. Subscribe in Google Calendar, Apple Calendar or Outlook.</span></li>' +
     '<li><b><a href="/data/events/upcoming.json">Upcoming events (JSON)</a></b><span>Next edition of each event, rebuilt several times a day.</span></li>' +
     '<li><b><a href="/datasets.html">All CurveScout datasets</a></b><span>Rides and roads, with their licences.</span></li></ul>' + pFine() + PCSS +
-    '<script src="/embed/cs.js"></script><script src="/partners/partners.js" defer></script><script src="/partners/maker.js" defer></script>';
+    '<script src="/embed/cs.js"></script><script src="/embed/frame.js"></script><script src="/partners/partners.js" defer></script><script src="/partners/maker.js" defer></script>';
   return page(sh, { url: B + '/partners/', title: 'Free motorcycle ride, pass and event cards for your website | CurveScout',
     desc: 'Free cards for hotels, tourism regions, event organisers and shops: the best motorcycle rides from your door with photos and Curve Score, today\'s weather, pass status and biker events - updated automatically.', body,
     img: B + '/assets/og/page/events-index-html.png', ld: { '@context': 'https://schema.org', '@type': 'WebPage', url: B + '/partners/', name: 'CurveScout cards for partners', dateModified: today } });
@@ -596,12 +598,12 @@ function partnersPage(sh, upcoming, today) {
 function pFine() { return '<p class="fine">© 2026 CurveScout. Pictures in the cards come from Wikimedia Commons and carry their author and licence; weather data from MET Norway (CC BY 4.0); road data © OpenStreetMap contributors (ODbL). The cards and their content stay ours: use is free on your own website with the link back the code already contains; copying the data out of the cards or the feeds is not allowed (<a href="/legal.html#use">terms of use</a>). CurveScout has no paid placements - if that ever changes, paid links will be marked and carry rel="sponsored". Questions or a correction: <a href="/corrections.html">write to us</a>.</p>'; }
 function partnerSegPage(sh, seg, today) { const g = SEGS[seg], url = B + '/partners/' + seg + '/';
   const body = '<nav class="crumb"><a href="/">CurveScout</a> › <a href="/partners/">For partners</a> › ' + g.short + '</nav><h1>' + g.h1 + '</h1><p class="lede">' + g.lede + '</p>' +
-    '<h2>Live example - ' + esc(g.where) + '</h2>' + pDemo(seg) + '<p class="pDemoCap">This is the real card, live, exactly as it would sit on a light page.</p>' +
+    '<h2>Live example - ' + esc(g.where) + '</h2>' + pDemo(seg) + '<p class="pDemoCap">The real card, live, on a sample page - this is what your guests see.</p>' +
     '<div class="evBtns"><a class="p pBig" href="/partners/?card=' + g.card + '#pT">Make the card for my place</a></div>' +
     '<h2>Why it helps</h2><ul class="evList">' + g.why.map(w => '<li><span>' + w + '</span></li>').join('') + '</ul>' +
     '<h2>Where to put it</h2>' + g.place + '<h2>On a dark page</h2>' + pDemo(seg, true) + pInstall() +
     '<h2>Questions</h2><dl class="pFaq">' + [...g.faq, ['Does it slow my page down?', 'No. The script is small, loads after your page and draws the card in its own frame. Photos load last and only for the card that is on screen.'], ['Cookies and privacy?', 'The card sets no cookies and tracks no one. Visitors\' browsers fetch the card from curvescout.com, the photo from Wikimedia and the weather from MET Norway - mention these three in your privacy notice under embedded content.']].map(([q, a]) => '<dt>' + q + '</dt><dd>' + a + '</dd>').join('') + '</dl>' +
-    '<h2>Other partners</h2><div class="pSeg">' + Object.entries(SEGS).filter(([k]) => k !== seg).map(([k, x]) => '<a href="/partners/' + k + '/"><b>' + x.name + '</b><span>' + esc(x.desc.split(': ')[0]) + '.</span></a>').join('') + '</div>' + pFine() + PCSS + '<script src="/embed/cs.js"></script>';
+    '<h2>Other partners</h2><div class="pSeg">' + Object.entries(SEGS).filter(([k]) => k !== seg).map(([k, x]) => '<a href="/partners/' + k + '/"><b>' + x.name + '</b><span>' + esc(x.desc.split(': ')[0]) + '.</span></a>').join('') + '</div>' + pFine() + PCSS + '<script src="/embed/cs.js"></script><script src="/embed/frame.js"></script>';
   return page(sh, { url, title: g.title, desc: g.desc, body, img: B + '/assets/og/page/events-index-html.png',
     ld: { '@context': 'https://schema.org', '@type': 'WebPage', url, name: g.h1, dateModified: today, isPartOf: B + '/partners/' } });
 }

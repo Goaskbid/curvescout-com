@@ -26,3 +26,5 @@ window.CSPassPolicy={instant:csPassInstant,fresh:csPassSnapshotFresh,phase:csPas
 /* r133 */!function(){try{var s=document.createElement("script");s.src="/embed/add.js";s.defer=!0;document.head.appendChild(s)}catch(e){}}();
 
 /* r134 find bar */!function(){try{if(document.getElementById("csFindJs"))return;var s=document.createElement("script");s.id="csFindJs";s.src="/assets/find.js";s.defer=!0;document.head.appendChild(s)}catch(e){}}();
+
+/* r140 */!function(){try{if(!/^\/passes\/(?!index|status)[^\/]+\.html$/.test(location.pathname))return;var s=document.createElement("script");s.src="/passes/top.js";s.defer=!0;document.head.appendChild(s)}catch(e){}}();

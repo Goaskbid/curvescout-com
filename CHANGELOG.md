@@ -10,9 +10,24 @@
   dark or automatic, your own accent colour; an iframe version for builders that block scripts. Four new pages for
   hotels, tourism regions, event organisers and dealers, each with a live example and install steps for WordPress, Wix,
   Squarespace, Jimdo, Webflow and Shopify.
+- See it before you copy it: the partner pages, the card maker and every "Put this on your website" box now show the live
+  card inside a sample partner web page (browser frame, a hotel's page, light or dark), so a hotel or club sees exactly
+  what their guests will get.
 - CurveScout Ride: a turn instruction that interrupted a story could be swallowed by Safari and some Android phones (they
   drop speech that starts right after a cancel). It now waits a quarter second, and if the phone still does not start
   speaking, says it again. Downloaded Premium and Enhanced voices are now recognised and preferred; novelty voices never speak.
+- CurveScout Ride speaks one language: English role words in ride and stop names ("warm-up", "Short Alpine") are not
+  read out in German or French, and destination countries are said in the rider's language ("Rapperswil, Schweiz").
+- "Follow the road": at the start and after every turn, when the next turn is more than 2.5 km away, the navigator says
+  how far to follow the road ("Der Strasse 5 Kilometer folgen.") instead of staying silent for kilometres.
+- Lane advice where the router knows the lanes: "In 700 Metern links abbiegen, linke Spur benutzen."
+- Every mountain pass page now shows what is at the top: restaurants, cafes and huts within 2 km with their opening hours
+  in plain words (open now, closes at, season), website, menu, phone and map; beds within 8 km; and biker hotels (places
+  that say on the map or in their name that they welcome riders) within 30 km. From OpenStreetMap, nothing invented.
+- Multi-day trips: hotels that welcome riders are marked and listed first for every night, with biker hotels within 25 km
+  added when the town itself has none.
+- Long rides: the hotel list at the evening checkpoints of a ride ("Somewhere to sleep") was never shown because two
+  functions had the same name - fixed.
 - Contacts as destinations on iPhone: paste an address copied in Contacts, or pick a contact card as before. Android
   keeps the direct contact picker.
 - Read-aloud on ride pages uses the best voice on the device instead of the default one.
